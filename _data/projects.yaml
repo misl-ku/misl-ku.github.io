@@ -1,47 +1,96 @@
-- title: Cool Dataset
-  subtitle: a subtitle
-  group: featured
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
-  tags:
-    - resource
+# 원본: http://misl.korea.ac.kr/research.php 의 ONGOING PROJECTS / COMPLETED PROJECTS 목록 (2026-12-01 확인)
+# 원본에는 과제명만 있고 지원 기관, 기간, 설명, 그림, 링크가 없습니다. 확인되면 subtitle(기관, 기간)·description을 채우세요.
 
-- title: Cool Package
-  subtitle: a subtitle
-  group: featured
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
-  tags:
-    - resource
+# ongoing
 
-- title: Cool Tutorial
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+- title: 신속 사고 대응을 위한 격납건물 내부 방사선원 계측 시스템
+  subtitle: Ongoing
+  group: ongoing
   tags:
-    - resource
-    - publication
+    - ongoing
 
-- title: Cool Web App
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+- title: 테라노스틱 융합 영상 플랫폼을 이용한 정밀 암치료 한미 혁신 연구
+  subtitle: Ongoing
+  group: ongoing
   tags:
-    - software
+    - ongoing
 
-- title: Cool Web Server
-  subtitle: a subtitle
-  image: images/photo.jpg
-  link: https://github.com/
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  repo: greenelab/lab-website-template
+- title: 최소침습 정밀 수술용 초소형 초음파-핵의학 융합 영상 내시경 개발
+  subtitle: Ongoing
+  group: ongoing
   tags:
-    - software
+    - ongoing
+
+- title: 최소침습 로봇 암 수술용 초소형 감마선 영상 프로브 상용화
+  subtitle: Ongoing
+  group: ongoing
+  tags:
+    - ongoing
+
+- title: "중성자 검출용 Cs<sub>2</sub>LiYCl<sub>6</sub> 무기 섬광결정 성장기술 개발 및 성능개선에 관한 연구"
+  subtitle: Ongoing
+  group: ongoing
+  tags:
+    - ongoing
+
+# completed
+
+- title: 초음파-핵의학 (US-NM) 휴대용 융합 영상기기 개발
+  subtitle: Completed
+  group: completed
+  tags:
+    - completed
+
+- title: 방사선 검출기를 이용한 원자로 방사선원 위치 판별 기술개발
+  subtitle: Completed
+  group: completed
+  tags:
+    - completed
+
+- title: 노심손상 상태 감시를 위한 방사선 계측소자 평가 기술개발
+  subtitle: Completed
+  group: completed
+  tags:
+    - completed
+
+- title: Brain PET용 신호처리 아날로그 회로 ASIC 개발
+  subtitle: Completed
+  group: completed
+  tags:
+    - completed
+
+- title: 저선량 고해상도 TOF·DOI 분자영상 플랫폼 최적화 및 다목적 Gd-based 섬광결정 성장
+  subtitle: Completed
+  group: completed
+  tags:
+    - completed
+
+- title: 노심/원자로 손상 감시 계측기 평가 및 내방사선 집적회로 개발
+  subtitle: Completed
+  group: completed
+  tags:
+    - completed
+
+- title: 점막절제술 및 점막하박리술용 핵의학 베타-핵종 유도 내시경 개발
+  subtitle: Completed
+  group: completed
+  tags:
+    - completed
+
+- title: 원전 중대사고 및 핵안보 대비 집적회로 연구 개발
+  subtitle: Completed
+  group: completed
+  tags:
+    - completed
+
+- title: ICT 기반 의료기기의 사전 및 사후 안전관리 방안 마련 연구
+  subtitle: Completed
+  group: completed
+  tags:
+    - completed
+
+- title: 다목적 초고해상도 (검출기 분해능 0.5 mm) 분자영상 플랫폼 개발
+  subtitle: Completed
+  group: completed
+  tags:
+    - completed

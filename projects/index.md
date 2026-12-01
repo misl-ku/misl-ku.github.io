@@ -1,27 +1,20 @@
 ---
 title: Projects
 nav:
-  order: 2
-  tooltip: Software, datasets, and more
+  order: 4
+  tooltip: Research projects
 ---
 
 # {% include icon.html icon="fa-solid fa-wrench" %}Projects
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+{% include section.html %}
 
-{% include tags.html tags="publication, resource, website" %}
+## Ongoing Projects
 
-{% include search-info.html %}
+{% include list.html component="card" data="projects" filter="group == 'ongoing'" style="small" %}
 
 {% include section.html %}
 
-## Featured
+## Completed Projects
 
-{% include list.html component="card" data="projects" filter="group == 'featured'" %}
-
-{% include section.html %}
-
-## More
-
-{% include list.html component="card" data="projects" filter="!group" style="small" %}
+{% include list.html component="card" data="projects" filter="group == 'completed'" style="small" %}

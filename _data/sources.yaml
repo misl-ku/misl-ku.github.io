@@ -1,23 +1,940 @@
-- id: doi:10.1371/journal.pcbi.1007128
-  type: paper
-  description: Lorem ipsum _dolor_ **sit amet**, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  date: 2020-12-4
-  image: https://journals.plos.org/ploscompbiol/article/figure/image?size=inline&id=info:doi/10.1371/journal.pcbi.1007128.g001&rev=2
-  buttons:
-    - type: manubot
-      link: https://greenelab.github.io/meta-review/
-    - type: source
-      text: Manuscript Source
-      link: https://github.com/greenelab/meta-review
-    - type: website
-      link: http://manubot.org/
+# Publications converted from http://misl.korea.ac.kr/publication.php (checked 2026-12-01).
+# The old site has a single section, "JOURNALS"; order below is the old site's order.
+# Entries with `id` are completed by Manubot; the manual fields below are kept as a fallback
+# (authors/publisher/date taken from the DOI registry record, title from the old site).
+# "# old site:" comments keep the original citation text from the old page.
+
+# Journals
+
+# old site: Park, Chansun, et al. "Scintillation characteristics of chemically processed Ce:GAGG single crystals." PLoS ONE 18(3) (2023): e0281262.
+- id: doi:10.1371/journal.pone.0281262
+  title: "Scintillation characteristics of chemically processed Ce:GAGG single crystals"
+  authors:
+    - "Chansun Park"
+    - "Sangsu Kim"
+    - "Alima Melis"
+    - "Wonhi Lee"
+    - "Abdallah Elmughrabi"
+    - "Shinhaeng Cho"
+    - "Jung-Yeol Yeom"
+  publisher: "PLOS ONE 18(3), e0281262"
+  date: 2023-03-07
+  link: https://doi.org/10.1371/journal.pone.0281262
   tags:
-    - open science
-    - collaboration
-  repo: greenelab/meta-review
+    - journal
 
-- id: doi:10.1016/j.csbj.2020.05.017
-  image: https://ars.els-cdn.com/content/image/1-s2.0-S2001037020302804-gr1.jpg
+# old site: Kim Sangsu, et al. "Electron‐radiation effect on Freon‐gas‐treated CdTe solar cells." INTERNATIONAL JOURNAL OF ENERGY RESEARCH 46(15) (2022):1099-114X.
+- id: doi:10.1002/er.8714
+  title: "Electron‐radiation effect on Freon‐gas‐treated CdTe solar cells"
+  authors:
+    - "Sangsu Kim"
+    - "Ju‐Young Song"
+    - "Deok Kim"
+    - "Jinki Hong"
+    - "Yong H. Kim"
+    - "Jae‐Uk Jeong"
+    - "Mee S. Yoon"
+    - "Sung‐Ja Ahn"
+    - "Taek‐Keun Nam"
+    - "Jung‐Yeol Yeom"
+    - "Chansun Park"
+    - "Shinhaeng Cho"
+  publisher: "International Journal of Energy Research 46(15), 24120-24129"
+  date: 2022-09-06
+  link: https://doi.org/10.1002/er.8714
+  tags:
+    - journal
 
-- id: doi:10.7554/eLife.32822
-  image: https://iiif.elifesciences.org/lax:32822%2Felife-32822-fig8-v3.tif/full/863,/0/default.webp
+# old site: Kim, Chanho, et al. "Development of an energy and efficiency calibration method for stilbene scintillators." Nuclear Engineering and Technology 54.10 (2022): 3833-3840.
+# old link: https://www.sciencedirect.com/science/article/pii/S1738573322002984?via%3Dihub
+- id: doi:10.1016/j.net.2022.06.016
+  title: "Development of an energy and efficiency calibration method for stilbene scintillators"
+  authors:
+    - "Chanho Kim"
+    - "Jaehyo Kim"
+    - "Wooseong Hong"
+    - "Jung-Yeol Yeom"
+    - "Geehyun Kim"
+  publisher: "Nuclear Engineering and Technology 54(10), 3833-3840"
+  date: 2022-10-01
+  link: https://doi.org/10.1016/j.net.2022.06.016
+  tags:
+    - journal
+
+# old site: Kim Sangsu, et al. "Performance Comparison of CdTe:Na, CdTe:As, and CdTe:P Single Crystals for Solar Cell Applications." Materials 15(4) (2022):1996-1944.
+# old link: https://www.mdpi.com/1996-1944/15/4/1408
+- id: doi:10.3390/ma15041408
+  title: "Performance Comparison of CdTe:Na, CdTe:As, and CdTe:P Single Crystals for Solar Cell Applications"
+  authors:
+    - "Sangsu Kim"
+    - "Deok Kim"
+    - "Jinki Hong"
+    - "Abdallah Elmughrabi"
+    - "Alima Melis"
+    - "Jung-Yeol Yeom"
+    - "Chansun Park"
+    - "Shinhaeng Cho"
+  publisher: "Materials 15(4), 1408"
+  date: 2022-02-14
+  link: https://doi.org/10.3390/ma15041408
+  tags:
+    - journal
+
+# old site: Kim, Chanho, et al. "Radiation resistance and temperature dependence of Ce: GPS scintillation crystal." Radiation Physics and Chemistry 183 (2021): 109396.
+- id: doi:10.1016/j.radphyschem.2021.109396
+  title: "Radiation resistance and temperature dependence of Ce:GPS scintillation crystal"
+  authors:
+    - "Chanho Kim"
+    - "Dongyoung Kim"
+    - "Yeeeun Lee"
+    - "Chansun Park"
+    - "Muhammad Nasir Ullah"
+    - "Duckhyun Kim"
+    - "Inyong Kwon"
+    - "Seop Hur"
+    - "Jung-Yeol Yeom"
+  publisher: "Radiation Physics and Chemistry 183, 109396"
+  date: 2021-06-01
+  link: https://doi.org/10.1016/j.radphyschem.2021.109396
+  tags:
+    - journal
+
+# old site: Park, Chansun, et al. "Enhancement of the luminescent and optical properties of ceramic Ce: GAGG after surface treatment with phosphoric acid." Optics Express 29.2 (2021): 751-760.
+- id: doi:10.1364/oe.414620
+  title: "Enhancement of the luminescent and optical properties of ceramic Ce:GAGG after surface treatment with phosphoric acid"
+  authors:
+    - "Chansun Park"
+    - "Sangsu Kim"
+    - "Wonhi Lee"
+    - "Chanho Kim"
+    - "Shinhaeng Cho"
+    - "Jung-Yeol Yeom"
+  publisher: "Optics Express 29(2), 751"
+  date: 2021-01-04
+  link: https://doi.org/10.1364/oe.414620
+  tags:
+    - journal
+
+# old site: Kim, Chanho, et al. "A Review of Inorganic Scintillation Crystals for Extreme Environments." Crystals 11.6 (2021): 669.
+- id: doi:10.3390/cryst11060669
+  title: "A Review of Inorganic Scintillation Crystals for Extreme Environments"
+  authors:
+    - "Chanho Kim"
+    - "Wonhi Lee"
+    - "Alima Melis"
+    - "Abdallah Elmughrabi"
+    - "Kisung Lee"
+    - "Chansun Park"
+    - "Jung-Yeol Yeom"
+  publisher: "Crystals 11(6), 669"
+  date: 2021-06-10
+  link: https://doi.org/10.3390/cryst11060669
+  tags:
+    - journal
+
+# old site: Ullah, Muhammad Nasir, et al. "Simultaneous Acquisition of Ultrasound and Gamma Signals with a Single-Channel Readout." Sensors 21.4 (2021): 1048.
+# old link: https://www.mdpi.com/1424-8220/21/4/1048
+- id: doi:10.3390/s21041048
+  title: "Simultaneous Acquisition of Ultrasound and Gamma Signals with a Single-Channel Readout"
+  authors:
+    - "Muhammad Nasir Ullah"
+    - "Yuseung Park"
+    - "Gyeong Beom Kim"
+    - "Chanho Kim"
+    - "Chansun Park"
+    - "Hojong Choi"
+    - "Jung-Yeol Yeom"
+  publisher: "Sensors 21(4), 1048"
+  date: 2021-02-04
+  link: https://doi.org/10.3390/s21041048
+  tags:
+    - journal
+
+# old site: Pratiwi, Eva, et al. "Collimators for Gamma Dual Energy CT Arch-Detector: A Simulation Study." Journal of the Korean Physical Society 76.1 (2020): 79-85.
+- id: doi:10.3938/jkps.76.79
+  title: "Collimators for Gamma Dual Energy CT Arch-Detector: A Simulation Study"
+  authors:
+    - "Eva Pratiwi"
+    - "Seungbin Bae"
+    - "Hakjee Lee"
+    - "Muhammad Nasir Ullah"
+    - "Boram Lee"
+    - "Kisung Lee"
+    - "Jungyeol Yeom"
+  publisher: "Journal of the Korean Physical Society 76(1), 79-85"
+  date: 2020-01-01
+  link: https://doi.org/10.3938/jkps.76.79
+  tags:
+    - journal
+
+# old site: Ullah, Muhammad Nasir, et al. "Wavelength discrimination (WLD) TOF-PET detector with DOI information." Physics in Medicine & Biology 65.5 (2020): 055003.
+- id: doi:10.1088/1361-6560/ab6579
+  title: "Wavelength discrimination (WLD) TOF-PET detector with DOI information"
+  authors:
+    - "Muhammad Nasir Ullah"
+    - "Eva Pratiwi"
+    - "Jin Ho Park"
+    - "Kisung Lee"
+    - "Hojong Choi"
+    - "Jung-Yeol Yeom"
+  publisher: "Physics in Medicine & Biology 65(5), 055003"
+  date: 2020-02-28
+  link: https://doi.org/10.1088/1361-6560/ab6579
+  tags:
+    - journal
+
+# old site: Park, Chansun, et al. "Investigation of Optical Properties of Ceramic Ce: GAGG by High Temperature Annealing." Journal of the Korean Physical Society 75.12 (2019): 962-967.
+- id: doi:10.3938/jkps.75.962
+  title: "Investigation of Optical Properties of Ceramic Ce:GAGG by High Temperature Annealing"
+  authors:
+    - "Chansun Park"
+    - "Muhammad Nasir Ullah"
+    - "Chanho Kim"
+    - "Shinhaeng Cho"
+    - "Jung-Yeol Yeom"
+  publisher: "Journal of the Korean Physical Society 75(12), 962-967"
+  date: 2019-12-01
+  link: https://doi.org/10.3938/jkps.75.962
+  tags:
+    - journal
+
+# old site: Ullah, Muhammad Nasir, et al. "A new positron-gamma discriminating phoswich detector based on wavelength discrimination (WLD)." Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 946 (2019): 162631.
+# old link: https://www.sciencedirect.com/science/article/pii/S0168900219311283
+- id: doi:10.1016/j.nima.2019.162631
+  title: "A new positron-gamma discriminating phoswich detector based on wavelength discrimination (WLD)"
+  authors:
+    - "Muhammad Nasir Ullah"
+    - "Chansun Park"
+    - "Eva Pratiwi"
+    - "Chanho Kim"
+    - "Hojong Choi"
+    - "Jung-Yeol Yeom"
+  publisher: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 946, 162631"
+  date: 2019-12-01
+  link: https://doi.org/10.1016/j.nima.2019.162631
+  tags:
+    - journal
+
+# old site: Choi, Hojong, et al. "Ultrawide-angle optical system design for light-emitting diode-based ophthalmology and dermatology applications." Technology and Health Care 27.S1 (2019): 133-142.
+# old link: https://content.iospress.com/articles/technology-and-health-care/thc199013
+- id: doi:10.3233/thc-199013
+  title: "Ultrawide-angle optical system design for light-emitting diode-based ophthalmology and dermatology applications"
+  authors:
+    - "Hojong Choi"
+    - "Joohyun Jo"
+    - "Jae-Myung Ryu"
+    - "Jung-Yeol Yeom"
+  publisher: "Technology and Health Care 27(1_suppl), 133-142"
+  date: 2019-01-01
+  link: https://doi.org/10.3233/thc-199013
+  tags:
+    - journal
+
+# old site: Kim, Chanho, Jung-Yeol Yeom, and Geehyun Kim. "Digital n-γ pulse shape discrimination in organic scintillators with a high-speed digitizer." Journal of Radiation Protection and Research 44.2 (2019): 53-63.
+# old link: http://www.jrpr.org/journal/view.php?number=1030
+- id: doi:10.14407/jrpr.2019.44.2.53
+  title: "Digital n-γ pulse shape discrimination in organic scintillators with a high-speed digitizer"
+  authors:
+    - "Chanho Kim"
+    - "Jung-Yeol Yeom"
+    - "Geehyun Kim"
+  publisher: "Journal of Radiation Protection and Research 44(2), 53-63"
+  date: 2019-06-30
+  link: https://doi.org/10.14407/jrpr.2019.44.2.53
+  tags:
+    - journal
+
+# old site: Ullah, Muhammad Nasir, et al. "Studies on sub-millimeter LYSO: Ce, Ce: GAGG, and a new Ce: GFAG block detector for PET using digital silicon photomultiplier." Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 911 (2018): 115-122.
+# old link: https://www.sciencedirect.com/science/article/pii/S0168900218311744
+- id: doi:10.1016/j.nima.2018.09.029
+  title: "Studies on sub-millimeter LYSO:Ce, Ce:GAGG, and a new Ce:GFAG block detector for PET using digital silicon photomultiplier"
+  authors:
+    - "Muhammad Nasir Ullah"
+    - "Eva Pratiwi"
+    - "Jin Ho Park"
+    - "Seiichi Yamamoto"
+    - "Kei Kamada"
+    - "Akira Yoshikawa"
+    - "Jung-Yeol Yeom"
+  publisher: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 911, 115-122"
+  date: 2018-12-01
+  link: https://doi.org/10.1016/j.nima.2018.09.029
+  tags:
+    - journal
+
+# old site: Choi, Hojong, Jung-Yeol Yeom, and Jae-Myung Ryu. "Development of a Multiwavelength Visible-Range-Supported Opto–Ultrasound Instrument Using a Light-Emitting Diode and Ultrasound Transducer." Sensors 18.10 (2018): 3324.
+# old link: https://www.mdpi.com/1424-8220/18/10/3324
+- id: doi:10.3390/s18103324
+  title: "Development of a Multiwavelength Visible-Range-Supported Opto–Ultrasound Instrument Using a Light-Emitting Diode and Ultrasound Transducer"
+  authors:
+    - "Hojong Choi"
+    - "Jung-Yeol Yeom"
+    - "Jae-Myung Ryu"
+  publisher: "Sensors 18(10), 3324"
+  date: 2018-10-03
+  link: https://doi.org/10.3390/s18103324
+  tags:
+    - journal
+
+# old site: Yoshino, Masao, et al. "Li+, Na+ and K+ co-doping effects on scintillation properties of Ce: Gd3Ga3Al2O12 single crystals." Journal of Crystal Growth 491 (2018): 1-5.
+# old link: https://www.sciencedirect.com/science/article/pii/S0022024818300964
+- id: doi:10.1016/j.jcrysgro.2018.03.004
+  title: "Li+, Na+ and K+ co-doping effects on scintillation properties of Ce:Gd3Ga3Al2O12 single crystals"
+  authors:
+    - "Masao Yoshino"
+    - "Kei Kamada"
+    - "Vladimir V. Kochurikhin"
+    - "Mikhail Ivanov"
+    - "Martin Nikl"
+    - "Satoshi Okumura"
+    - "Seiichi Yamamoto"
+    - "Jung Yeol Yeom"
+    - "Yasuhiro Shoji"
+    - "Shunsuke Kurosawa"
+    - "Yuui Yokota"
+    - "Yuji Ohashi"
+    - "Akira Yoshikawa"
+  publisher: "Journal of Crystal Growth 491, 1-5"
+  date: 2018-06-01
+  link: https://doi.org/10.1016/j.jcrysgro.2018.03.004
+  tags:
+    - journal
+
+# old site: Choi, Hojong, Jaemyung Ryu, and Jung-Yeol Yeom. "A Cost-effective Light Emitting Diode-acoustic System for Preclinical Ocular Applications." Current Optics and Photonics 2.1 (2018): 59-68.
+# old link: https://www.osapublishing.org/copp/abstract.cfm?uri=copp-2-1-59
+- id: doi:10.3807/COPP.2018.2.1.059
+  title: "A Cost-effective Light Emitting Diode-acoustic System for Preclinical Ocular Applications"
+  authors:
+    - "Hojong Choi"
+    - "Jaemyung Ryu"
+    - "Jung-Yeol Yeom"
+  publisher: "Current Optics and Photonics 2(1), 59-68"
+  date: 2018-02-25
+  link: https://doi.org/10.3807/COPP.2018.2.1.059
+  tags:
+    - journal
+
+# old site: Choi, Hojong, et al. "Power MOSFET Linearizer of a High-Voltage Power Amplifier for High-Frequency Pulse-Echo Instrumentation." Sensors 17.4 (2017): 764.
+# old link: https://www.ncbi.nlm.nih.gov/pubmed/28375165
+- id: doi:10.3390/s17040764
+  title: "Power MOSFET Linearizer of a High-Voltage Power Amplifier for High-Frequency Pulse-Echo Instrumentation"
+  authors:
+    - "Hojong Choi"
+    - "Park Woo"
+    - "Jung-Yeol Yeom"
+    - "Changhan Yoon"
+  publisher: "Sensors 17(4), 764"
+  date: 2017-04-04
+  link: https://doi.org/10.3390/s17040764
+  tags:
+    - journal
+
+# old site: Hojong Choi, Changhan Yoon and Jung Yeol Yeom, "A Wideband High-Voltage Power Amplifier Post-Linearizer for Medical Ultrasound Transducers", Applied Sciences, Accepted, In Press.
+# old link: https://www.mdpi.com/2076-3417/7/4/354
+# old site listed this as "Accepted, In Press"; volume/pages from the DOI record
+- id: doi:10.3390/app7040354
+  title: "A Wideband High-Voltage Power Amplifier Post-Linearizer for Medical Ultrasound Transducers"
+  authors:
+    - "Hojong Choi"
+    - "Changhan Yoon"
+    - "Jung-Yeol Yeom"
+  publisher: "Applied Sciences 7(4), 354"
+  date: 2017-04-04
+  link: https://doi.org/10.3390/app7040354
+  tags:
+    - journal
+
+# old site: Kouhei Nakanishi, Kanako Kodani, Jung Yeol Yeom and Seiichi Yamamoto, "Estimation of optimum scintillator thickness of Si-PM detectors for time-of-flight (TOF)-PET", Biomedical Physics & Engineering Express, Accepted, In Press.
+# old site listed this as "Accepted, In Press"; volume/pages from the DOI record
+- id: doi:10.1088/2057-1976/aa635e
+  title: "Estimation of optimum scintillator thickness of Si-PM detectors for time-of-flight (TOF)-PET"
+  authors:
+    - "Kouhei Nakanishi"
+    - "Kanako Kodani"
+    - "Jung Yeol Yeom"
+    - "Seiichi Yamamoto"
+  publisher: "Biomedical Physics & Engineering Express 3(2), 027002"
+  date: 2017-03-13
+  link: https://doi.org/10.1088/2057-1976/aa635e
+  tags:
+    - journal
+
+# old site: Choi, Hojong, Jae-Myung Ryu, and Jung-Yeol Yeom. "Development of a Double-Gauss Lens Based Setup for Optoacoustic Applications." Sensors 17.3 (2017): 496.
+# old link: http://www.mdpi.com/1424-8220/17/3/496/htm
+- id: doi:10.3390/s17030496
+  title: "Development of a Double-Gauss Lens Based Setup for Optoacoustic Applications"
+  authors:
+    - "Hojong Choi"
+    - "Jae-Myung Ryu"
+    - "Jung-Yeol Yeom"
+  publisher: "Sensors 17(3), 496"
+  date: 2017-03-03
+  link: https://doi.org/10.3390/s17030496
+  tags:
+    - journal
+
+# old site: Kamada, Kei, et al. "2 inch size Czochralski growth and scintillation properties of Li+ co-doped Ce: Gd 3 Ga 3 Al 2 O 12." Optical Materials 65 (2017): 52-55.
+# old link: http://www.sciencedirect.com/science/article/pii/S0925346716304694
+- id: doi:10.1016/j.optmat.2016.09.005
+  title: "2 inch size Czochralski growth and scintillation properties of Li+ co-doped Ce:Gd3Ga3Al2O12"
+  authors:
+    - "Kei Kamada"
+    - "Yasuhiro Shoji"
+    - "Vladimir V. Kochurikhin"
+    - "Masao Yoshino"
+    - "Satoshi Okumura"
+    - "Seiichi Yamamoto"
+    - "Jung Yeol Yeom"
+    - "Shunsuke Kurosawa"
+    - "Yuui Yokota"
+    - "Yuji Ohashi"
+    - "Martin Nikl"
+    - "Masao Yoshino"
+    - "Akira Yoshikawa"
+  publisher: "Optical Materials 65, 52-55"
+  date: 2017-03-01
+  link: https://doi.org/10.1016/j.optmat.2016.09.005
+  tags:
+    - journal
+
+# old site: Bae, Seungbin, et al. "Simulation study of a novel target oriented SPECT design using a variable pinhole collimator." Medical Physics 44.2 (2017): 470-478.
+- id: doi:10.1002/mp.12075
+  title: "Simulation study of a novel target oriented SPECT design using a variable pinhole collimator"
+  authors:
+    - "Seungbin Bae"
+    - "Jaehee Chun"
+    - "Hyemi Cha"
+    - "Jung Yeol Yeom"
+    - "Kisung Lee"
+    - "Hakjae Lee"
+  publisher: "Medical Physics 44(2), 470-478"
+  date: 2017-02-01
+  link: https://doi.org/10.1002/mp.12075
+  tags:
+    - journal
+
+# old site: Leem, Hyun Tae, et al. "Performance evaluation of a sub-millimeter spatial resolution PET detector module using a digital silicon photomultiplier coupled LGSO array." Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 846 (2017): 18-22.
+# old link: http://www.sciencedirect.com/science/article/pii/S0168900216312281
+- id: doi:10.1016/j.nima.2016.11.060
+  title: "Performance evaluation of a sub-millimeter spatial resolution PET detector module using a digital silicon photomultiplier coupled LGSO array"
+  authors:
+    - "Hyun Tae Leem"
+    - "Yong Choi"
+    - "Kyu Bom Kim"
+    - "Sangwon Lee"
+    - "Seiichi Yamamoto"
+    - "Jung-Yeol Yeom"
+  publisher: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 846, 18-22"
+  date: 2017-02-01
+  link: https://doi.org/10.1016/j.nima.2016.11.060
+  tags:
+    - journal
+
+# old site: Cho, M., et al. "A design of a valid signal selecting and position decoding ASIC for PET using silicon photomultipliers." Journal of Instrumentation 12.01 (2017): C01089.
+- id: doi:10.1088/1748-0221/12/01/C01089
+  title: "A design of a valid signal selecting and position decoding ASIC for PET using silicon photomultipliers"
+  authors:
+    - "M. Cho"
+    - "K.-t. Lim"
+    - "H. Kim"
+    - "J.-y. Yeom"
+    - "J. Kim"
+    - "C. Lee"
+    - "H. Choi"
+    - "G. Cho"
+  publisher: "Journal of Instrumentation 12(01), C01089-C01089"
+  date: 2017-01-30
+  link: https://doi.org/10.1088/1748-0221/12/01/C01089
+  tags:
+    - journal
+
+# old site: Park, C., et al. "Performance comparison between ceramic Ce: GAGG and single crystal Ce: GAGG with digital-SiPM." Journal of Instrumentation 12.01 (2017): P01002.
+- id: doi:10.1088/1748-0221/12/01/P01002
+  title: "Performance comparison between ceramic Ce:GAGG and single crystal Ce:GAGG with digital-SiPM"
+  authors:
+    - "C. Park"
+    - "C. Kim"
+    - "J. Kim"
+    - "Y. Lee"
+    - "Y. Na"
+    - "K. Lee"
+    - "J.Y. Yeom"
+  publisher: "Journal of Instrumentation 12(01), P01002-P01002"
+  date: 2017-01-02
+  link: https://doi.org/10.1088/1748-0221/12/01/P01002
+  tags:
+    - journal
+
+# old site: Pratiwi, Eva, et al. "Performance of a 0.4 mm Pixelated Ce: GAGG Block Detector With Digital Silicon Photomultiplier." IEEE Transactions on Radiation and Plasma Medical Sciences 1.1 (2017): 30-35.
+# old link: http://ieeexplore.ieee.org/document/7636989/
+- id: doi:10.1109/tns.2016.2620480
+  title: "Performance of a 0.4 mm Pixelated Ce:GAGG Block Detector With Digital Silicon Photomultiplier"
+  authors:
+    - "Eva Pratiwi"
+    - "Hyun Tae Leem"
+    - "Jin Ho Park"
+    - "Yong Choi"
+    - "Seiichi Yamamoto"
+    - "Kei Kamada"
+    - "Akira Yoshikawa"
+    - "Jung Yeol Yeom"
+  publisher: "IEEE Transactions on Radiation and Plasma Medical Sciences 1(1), 30-35"
+  date: 2017-01-01
+  link: https://doi.org/10.1109/tns.2016.2620480
+  tags:
+    - journal
+
+# old site: Kobayashi, Takahiro, et al. "Basic performance of Mg co-doped new scintillator used for TOF-DOI-PET systems." Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 842 (2017): 14-19.
+# old link: http://www.sciencedirect.com/science/article/pii/S0168900216310713
+- id: doi:10.1016/j.nima.2016.10.032
+  title: "Basic performance of Mg co-doped new scintillator used for TOF-DOI-PET systems"
+  authors:
+    - "Takahiro Kobayashi"
+    - "Seiichi Yamamoto"
+    - "Satoshi Okumura"
+    - "Jung Yeol Yeom"
+    - "Kei Kamada"
+    - "Akira Yoshikawa"
+  publisher: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 842, 14-19"
+  date: 2017-01-01
+  link: https://doi.org/10.1016/j.nima.2016.10.032
+  tags:
+    - journal
+
+# old site: Lee, Yong-Seok, et al, “Digital Silicon Photomultiplier Readout of a New Fast and Bright Scintillation Crystal (Ce:GFAG), ” Nuclear Instruments and Methods in Physics Research Section A, pp. 63-67. 2016.
+# old link: http://www.sciencedirect.com/science/article/pii/S016890021630643X
+- id: doi:10.1016/j.nima.2016.06.079
+  title: "Digital Silicon Photomultiplier Readout of a New Fast and Bright Scintillation Crystal (Ce:GFAG)"
+  authors:
+    - "Yong-Seok Lee"
+    - "Hyun-Tae Leem"
+    - "Seiichi Yamamoto"
+    - "Yong Choi"
+    - "Kei Kamada"
+    - "Akira Yoshikawa"
+    - "Sang-Geon Park"
+    - "Jung-Yeol Yeom"
+  publisher: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 832, 63-67"
+  date: 2016-10-01
+  link: https://doi.org/10.1016/j.nima.2016.06.079
+  tags:
+    - journal
+
+# old site: Kamada, Kei, et al. "Growth and scintillation properties of 3in. diameter Ce doped Gd 3 Ga 3 Al 2 O 12 scintillation single crystal." Journal of Crystal Growth 452 (2016): 81-84.
+# old link: http://www.sciencedirect.com/science/article/pii/S0022024816301774
+- id: doi:10.1016/j.jcrysgro.2016.04.037
+  title: "Growth and scintillation properties of 3in. diameter Ce doped Gd3Ga3Al2O12 scintillation single crystal"
+  authors:
+    - "Kei Kamada"
+    - "Yasuhiro Shoji"
+    - "Vladimir V. Kochurikhin"
+    - "Satoshi Okumura"
+    - "Seiichi Yamamoto"
+    - "Aya Nagura"
+    - "Jung Yeol Yeom"
+    - "Shunsuke Kurosawa"
+    - "Yuui Yokota"
+    - "Yuji Ohashi"
+    - "Martin Nikl"
+    - "Akira Yoshikawa"
+  publisher: "Journal of Crystal Growth 452, 81-84"
+  date: 2016-10-01
+  link: https://doi.org/10.1016/j.jcrysgro.2016.04.037
+  tags:
+    - journal
+
+# old site: Kamada, Kei, et al. "Large Size Czochralski Growth and Scintillation Properties of Mg2+ Co-doped Ce:Gd3Ga3Al2O12." IEEE Transactions on Nuclear Science 63.2 (2016): 443-447.
+# old link: http://ieeexplore.ieee.org/abstract/document/7454881/
+- id: doi:10.1109/tns.2016.2521399
+  title: "Large Size Czochralski Growth and Scintillation Properties of Mg2+ Co-doped Ce:Gd3Ga3Al2O12"
+  authors:
+    - "Kei Kamada"
+    - "Yasuhiro Shoji"
+    - "Vladimir V. Kochurikhin"
+    - "Aya Nagura"
+    - "Satoshi Okumura"
+    - "Seiichi. Yamamoto"
+    - "Jung Yeol Yeom"
+    - "Shunsuke Kurosawa"
+    - "Jan Pejchal"
+    - "Yuui Yokota"
+    - "Yuji Ohashi"
+    - "Martin Nikl"
+    - "Masao Yoshino"
+    - "Akira Yoshikawa"
+  publisher: "IEEE Transactions on Nuclear Science 63(2), 443-447"
+  date: 2016-04-01
+  link: https://doi.org/10.1109/tns.2016.2521399
+  tags:
+    - journal
+
+# old site: Yamamoto, Seiichi, et al. "Timing performance measurements of Si-PM-based LGSO phoswich detectors." Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 821 (2016): 101-108.
+# old link: http://www.sciencedirect.com/science/article/pii/S0168900216300729
+- id: doi:10.1016/j.nima.2016.03.053
+  title: "Timing performance measurements of Si-PM-based LGSO phoswich detectors"
+  authors:
+    - "Seiichi Yamamoto"
+    - "Takahiro Kobayashi"
+    - "Satoshi Okumura"
+    - "Jung Yeol Yeom"
+  publisher: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 821, 101-108"
+  date: 2016-06-01
+  link: https://doi.org/10.1016/j.nima.2016.03.053
+  tags:
+    - journal
+
+# old site: Ullah, Muhammad Nasir, et al. "Instrumentation for time-of-flight positron emission tomography." Nuclear medicine and molecular imaging 50.2 (2016): 112-122.
+- id: doi:10.1007/s13139-016-0401-5
+  title: "Instrumentation for time-of-flight positron emission tomography"
+  authors:
+    - "Muhammad Nasir Ullah"
+    - "Eva Pratiwi"
+    - "Jimin Cheon"
+    - "Hojong Choi"
+    - "Jung Yeol Yeom"
+  publisher: "Nuclear Medicine and Molecular Imaging 50(2), 112-122"
+  date: 2016-02-22
+  link: https://doi.org/10.1007/s13139-016-0401-5
+  tags:
+    - journal
+
+# old site: Lau, Frances WY, et al. "Programmable High Voltage Distribution for Photodetectors in a 1 mm Resolution Clinical PET System." IEEE Transactions on Nuclear Science 62.5 (2015): 1989-1994.
+# old link: http://ieeexplore.ieee.org/abstract/document/7147842/
+- id: doi:10.1109/tns.2015.2440437
+  title: "Programmable High Voltage Distribution for Photodetectors in a 1 mm Resolution Clinical PET System"
+  authors:
+    - "Frances W. Y. Lau"
+    - "Arne Vandenbroucke"
+    - "Jung-Yeol Yeom"
+    - "Paul D. Reynolds"
+    - "David Hsu"
+    - "Derek Innes"
+    - "Craig S. Levin"
+  publisher: "IEEE Transactions on Nuclear Science 62(5), 1989-1994"
+  date: 2015-10-01
+  link: https://doi.org/10.1109/tns.2015.2440437
+  tags:
+    - journal
+
+# old site: Yamamoto, S., et al. "Timing measurements of lutetium based scintillators combined with silicon photomultipliers for TOF-PET system." Journal of Instrumentation 10.09 (2015): T09002.
+- id: doi:10.1088/1748-0221/10/09/T09002
+  title: "Timing measurements of lutetium based scintillators combined with silicon photomultipliers for TOF-PET system"
+  authors:
+    - "S. Yamamoto"
+    - "S. Okumura"
+    - "N. Kato"
+    - "J.Y. Yeom"
+  publisher: "Journal of Instrumentation 10(09), T09002-T09002"
+  date: 2015-09-09
+  link: https://doi.org/10.1088/1748-0221/10/09/T09002
+  tags:
+    - journal
+
+# old site: Okumura, Satoshi, et al. "Precise timing resolution measurements of GSO scintillators with different Ce concentrations combined with silicon photomultipliers." Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 797 (2015): 153-157.
+# old link: http://www.sciencedirect.com/science/article/pii/S0168900215008104
+- id: doi:10.1016/j.nima.2015.06.060
+  title: "Precise timing resolution measurements of GSO scintillators with different Ce concentrations combined with silicon photomultipliers"
+  authors:
+    - "Satoshi Okumura"
+    - "Seiichi Yamamoto"
+    - "Jung Yeol Yeom"
+    - "Naoaki Shimura"
+    - "Hiroyuki Ishibashi"
+  publisher: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 797, 153-157"
+  date: 2015-10-01
+  link: https://doi.org/10.1016/j.nima.2015.06.060
+  tags:
+    - journal
+
+# old site: Vinke, Ruud, Jung Yeol Yeom, and Craig S. Levin. "Electrical delay line multiplexing for pulsed mode radiation detectors." Physics in medicine and biology 60.7 (2015): 2785.
+- id: doi:10.1088/0031-9155/60/7/2785
+  title: "Electrical delay line multiplexing for pulsed mode radiation detectors"
+  authors:
+    - "Ruud Vinke"
+    - "Jung Yeol Yeom"
+    - "Craig S Levin"
+  publisher: "Physics in Medicine & Biology 60(7), 2785-2802"
+  date: 2015-03-13
+  link: https://doi.org/10.1088/0031-9155/60/7/2785
+  tags:
+    - journal
+
+# old site: J. Y. Yeom, “Side readout of long scintillation crystal elements with digital SiPM for TOF-DOI PET,” Medical Physics, vol. 41, pp. 122501, 2014.
+- id: doi:10.1118/1.4901524
+  title: "Side readout of long scintillation crystal elements with digital SiPM for TOF-DOI PET"
+  authors:
+    - "Jung Yeol Yeom"
+    - "Ruud Vinke"
+    - "Craig S. Levin"
+  publisher: "Medical Physics 41(12), 122501"
+  date: 2014-11-24
+  link: https://doi.org/10.1118/1.4901524
+  tags:
+    - journal
+
+# old site: Yamamoto, Seiichi, et al. "Development of GAGG depth-of-interaction (DOI) block detectors based on pulse shape analysis." Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 767 (2014): 289-295.
+# old link: http://www.sciencedirect.com/science/article/pii/S0168900214009930
+- id: doi:10.1016/j.nima.2014.09.001
+  title: "Development of GAGG depth-of-interaction (DOI) block detectors based on pulse shape analysis"
+  authors:
+    - "Seiichi Yamamoto"
+    - "Takahiro Kobayashi"
+    - "Jung Yeol Yeom"
+    - "Yuki Morishita"
+    - "Hiroki Sato"
+    - "Takanori Endo"
+    - "Yoshiyuki Usuki"
+    - "Kei Kamada"
+    - "Akira Yoshikawa"
+  publisher: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 767, 289-295"
+  date: 2014-12-01
+  link: https://doi.org/10.1016/j.nima.2014.09.001
+  tags:
+    - journal
+
+# old site: Yamamoto, Seiichi, et al. "Development of an ultrahigh resolution block detector based on 0.4 mm pixel Ce: GAGG scintillators and a silicon photomultiplier array." IEEE Transactions on Nuclear Science 60.6 (2013): 4582-4587.
+# old link: http://www.sciencedirect.com/science/article/pii/S0168900214009930 (points to a different paper; DOI found by title)
+- id: doi:10.1109/tns.2013.2282294
+  title: "Development of an ultrahigh resolution block detector based on 0.4 mm pixel Ce:GAGG scintillators and a silicon photomultiplier array"
+  authors:
+    - "Seiichi Yamamoto"
+    - "Jung Yeol Yeom"
+    - "Kei Kamada"
+    - "Takanori Endo"
+    - "Craig S. Levin"
+  publisher: "IEEE Transactions on Nuclear Science 60(6), 4582-4587"
+  date: 2013-12-01
+  link: https://doi.org/10.1109/tns.2013.2282294
+  tags:
+    - journal
+
+# old site: Kim, Ealgoo, et al. "Trends of data path topologies for data acquisition systems in positron emission tomography." IEEE Transactions on Nuclear Science 60.5 (2013): 3746-3757.
+# old link: http://ieeexplore.ieee.org/abstract/document/6613534/
+- id: doi:10.1109/tns.2013.2281419
+  title: "Trends of data path topologies for data acquisition systems in positron emission tomography"
+  authors:
+    - "Ealgoo Kim"
+    - "Key Jo Hong"
+    - "Jung Yeol Yeom"
+    - "Peter D. Olcott"
+    - "Craig S. Levin"
+  publisher: "IEEE Transactions on Nuclear Science 60(5), 3746-3757"
+  date: 2013-10-01
+  link: https://doi.org/10.1109/tns.2013.2281419
+  tags:
+    - journal
+
+# old site: Yeom, Jung Yeol, et al. "Readout electronics and data acquisition of a positron emission tomography time-of-flight detector module with waveform digitizer." IEEE Transactions on Nuclear Science 60.5 (2013): 3735-3741.
+# old link: http://ieeexplore.ieee.org/abstract/document/6544698/
+- id: doi:10.1109/tns.2013.2264947
+  title: "Readout electronics and data acquisition of a positron emission tomography time-of-flight detector module with waveform digitizer"
+  authors:
+    - "Jung Yeol Yeom"
+    - "Ruud Vinke"
+    - "Virginia C. Spanoudaki"
+    - "Key Jo Hong"
+    - "Craig S. Levin"
+  publisher: "IEEE Transactions on Nuclear Science 60(5), 3735-3741"
+  date: 2013-10-01
+  link: https://doi.org/10.1109/tns.2013.2264947
+  tags:
+    - journal
+
+# old site: Shimazoe, K., et al. "Multi-channel Waveform Sampling ASIC for radiation detection and measurement." Radiation Measurements 55 (2013): 87-89.
+# old link: http://ieeexplore.ieee.org/abstract/document/6544698/ (points to a different paper; DOI found by title)
+- id: doi:10.1016/j.radmeas.2013.01.022
+  title: "Multi-channel Waveform Sampling ASIC for radiation detection and measurement"
+  authors:
+    - "K. Shimazoe"
+    - "H. Takahashi"
+    - "J.Y. Yeom"
+    - "T. Furumiya"
+    - "J. Ohi"
+  publisher: "Radiation Measurements 55, 87-89"
+  date: 2013-08-01
+  link: https://doi.org/10.1016/j.radmeas.2013.01.022
+  tags:
+    - journal
+
+# old site: Yeom, Jung Yeol, et al. "Fast timing silicon photomultipliers for scintillation detectors." IEEE Photonics Technology Letters 25.14 (2013): 1309-1312.
+# old link: http://ieeexplore.ieee.org/abstract/document/6530701/
+- id: doi:10.1109/lpt.2013.2264049
+  title: "Fast timing silicon photomultipliers for scintillation detectors"
+  authors:
+    - "Jung Yeol Yeom"
+    - "Ruud Vinke"
+    - "Nikolai Pavlov"
+    - "Stephen Bellis"
+    - "Liam Wall"
+    - "Kevin O'Neill"
+    - "Carl Jackson"
+    - "Craig S. Levin"
+  publisher: "IEEE Photonics Technology Letters 25(14), 1309-1312"
+  date: 2013-07-01
+  link: https://doi.org/10.1109/lpt.2013.2264049
+  tags:
+    - journal
+
+# old site: Yeom, Jung Yeol, Ruud Vinke, and Craig S. Levin. "Optimizing timing performance of silicon photomultiplier-based scintillation detectors." Physics in medicine and biology 58.4 (2013): 1207.
+# old link: http://ieeexplore.ieee.org/abstract/document/6530701/ (points to a different paper; DOI found by title)
+- id: doi:10.1088/0031-9155/58/4/1207
+  title: "Optimizing timing performance of silicon photomultiplier-based scintillation detectors"
+  authors:
+    - "Jung Yeol Yeom"
+    - "Ruud Vinke"
+    - "Craig S Levin"
+  publisher: "Physics in Medicine and Biology 58(4), 1207-1220"
+  date: 2013-01-31
+  link: https://doi.org/10.1088/0031-9155/58/4/1207
+  tags:
+    - journal
+
+# old site: J. Y. Yeom, et al., “First performance result of Ce:GAGG scintillation crystals with silicon photomultiplier,” IEEE Trans. Nucl. Sci., vol. 60, no.2, pp. 988-992, 2013.
+# old link: http://ieeexplore.ieee.org/abstract/document/6428666/
+# title corrected to the published title (old site: "First performance result of Ce:GAGG scintillation crystals with silicon photomultiplier")
+- id: doi:10.1109/tns.2012.2233497
+  title: "First Performance Results of Ce:GAGG Scintillation Crystals With Silicon Photomultipliers"
+  authors:
+    - "Jung Yeol Yeom"
+    - "Seiichi Yamamoto"
+    - "Stephen E. Derenzo"
+    - "Virginia Ch. Spanoudaki"
+    - "Kei Kamada"
+    - "Takanori Endo"
+    - "Craig S. Levin"
+  publisher: "IEEE Transactions on Nuclear Science 60(2), 988-992"
+  date: 2013-04-01
+  link: https://doi.org/10.1109/tns.2012.2233497
+  tags:
+    - journal
+
+# old site: Yeom, Jung-Yeol, et al. "Development of a Fast and High Resolution X-Ray Imaging Sensor for In-Line Inspection of Tape Substrate." International Journal of Optomechatronics 4.1 (2010): 34-50.
+# old link: http://ieeexplore.ieee.org/abstract/document/6428666/ (points to a different paper; DOI found by title)
+- id: doi:10.1080/15599611003649992
+  title: "Development of a Fast and High Resolution X-Ray Imaging Sensor for In-Line Inspection of Tape Substrate"
+  authors:
+    - "Jung-Yeol Yeom"
+    - "Young-Jun Roh"
+    - "Chang-Ook Jung"
+    - "Dae-Hwa Jeong"
+  publisher: "International Journal of Optomechatronics 4(1), 34-50"
+  date: 2010-03-23
+  link: https://doi.org/10.1080/15599611003649992
+  tags:
+    - journal
+
+# old site: Shi, Boxuan, et al. "Characteristics of 16-channel ASIC preamplifier board for microstrip gas chamber and animal PET." Journal of nuclear science and technology 44.11 (2007): 1356-1360.
+- id: doi:10.1080/18811248.2007.9711382
+  title: "Characteristics of 16-channel ASIC preamplifier board for microstrip gas chamber and animal PET"
+  authors:
+    - "Boxuan SHI"
+    - "Hiroyuki TAKAHASHI"
+    - "Jung Yeol YEOM"
+    - "Yuka TAKADA"
+    - "Yoneichi HOSONO"
+    - "Kenji SHIMAZOE"
+    - "Kaoru FUJITA"
+  publisher: "Journal of Nuclear Science and Technology 44(11), 1356-1360"
+  date: 2007-11-01
+  link: https://doi.org/10.1080/18811248.2007.9711382
+  tags:
+    - journal
+
+# old site: Shimazoe, Kenji, et al. "Development of 40 channel waveform sampling CMOS ASIC board for Positron Emission Tomography." Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 573.1 (2007): 99-102.
+# old link: http://www.sciencedirect.com/science/article/pii/S0168900206022352
+- id: doi:10.1016/j.nima.2006.11.034
+  title: "Development of 40 channel waveform sampling CMOS ASIC board for Positron Emission Tomography"
+  authors:
+    - "Kenji Shimazoe"
+    - "Yeom-Jung Yeol"
+    - "Yasuhiro Minamikawa"
+    - "Yuki Tomida"
+    - "Hiroyuki Takahashi"
+    - "Kaoru Fujita"
+    - "Masaharu Nakazawa"
+    - "Hideo Murayama"
+  publisher: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 573(1-2), 99-102"
+  date: 2007-04-01
+  link: https://doi.org/10.1016/j.nima.2006.11.034
+  tags:
+    - journal
+
+# old site: Yeom, J. Y., et al. "A waveform sampling front-end ASIC for readout of GSO/APD with DOI information." Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 571.1 (2007): 381-384.
+# old link: http://www.sciencedirect.com/science/article/pii/S0168900206019127
+- id: doi:10.1016/j.nima.2006.10.114
+  title: "A waveform sampling front-end ASIC for readout of GSO/APD with DOI information"
+  authors:
+    - "J.Y. Yeom"
+    - "K. Shimazoe"
+    - "H. Takahashi"
+    - "H. Murayama"
+  publisher: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 571(1-2), 381-384"
+  date: 2007-02-01
+  link: https://doi.org/10.1016/j.nima.2006.10.114
+  tags:
+    - journal
+
+# old site: Yeom, J. Y., et al. "A 12-channel CMOS preamplifier-shaper-discriminator ASIC for APD and gas counters." IEEE transactions on nuclear science 53.4 (2006): 2204-2208.
+# old link: http://ieeexplore.ieee.org/abstract/document/1684088/
+- id: doi:10.1109/tns.2006.878573
+  title: "A 12-channel CMOS preamplifier-shaper-discriminator ASIC for APD and gas counters"
+  authors:
+    - "J.Y. Yeom"
+    - "I. Defendi"
+    - "H. Takahashi"
+    - "K. Zeitelhack"
+    - "M. Nakazawa"
+    - "H. Murayama"
+  publisher: "IEEE Transactions on Nuclear Science 53(4), 2204-2208"
+  date: 2006-08-01
+  link: https://doi.org/10.1109/tns.2006.878573
+  tags:
+    - journal
+
+# old site: Siritiprussamee, P., et al. "A new M-MSGC readout method and front-end ASIC development." Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 525.1 (2004): 225-228.
+# old link: http://www.sciencedirect.com/science/article/pii/S0168900204003973
+- id: doi:10.1016/j.nima.2004.03.050
+  title: "A new M-MSGC readout method and front-end ASIC development"
+  authors:
+    - "P Siritiprussamee"
+    - "H Takahashi"
+    - "J.-Y Yeom"
+    - "T Ishitsu"
+    - "M Kai"
+    - "M Nakazawa"
+    - "S Kishimoto"
+    - "T Ino"
+    - "M Furusaka"
+  publisher: "Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 525(1-2), 225-228"
+  date: 2004-06-01
+  link: https://doi.org/10.1016/j.nima.2004.03.050
+  tags:
+    - journal
+
+# old site: Yeom, J. Y., et al. "Multichannel CMOS ASIC preamplifiers for avalanche photodiode and microstrip gas chamber readouts." IEEE transactions on nuclear science 53.1 (2006): 242-246.
+# old link: http://ieeexplore.ieee.org/abstract/document/1610983/
+- id: doi:10.1109/tns.2006.869821
+  title: "Multichannel CMOS ASIC preamplifiers for avalanche photodiode and microstrip gas chamber readouts"
+  authors:
+    - "J.Y. Yeom"
+    - "H. Takahashi"
+    - "P. Siritiprussamee"
+    - "H. Murayama"
+    - "M. Nakazawa"
+  publisher: "IEEE Transactions on Nuclear Science 53(1), 242-246"
+  date: 2006-02-01
+  link: https://doi.org/10.1109/tns.2006.869821
+  tags:
+    - journal
+
+# old site: Siritiprussamee, P., et al. "Development of front-end electronics for M-MSGC using analog-to-digital-to-analog encoding readout method." Hoshasen 30.2 (2004): 159-163.
+# no DOI found (Hoshasen, INIS record only); manual entry from the old site
+- title: "Development of front-end electronics for M-MSGC using analog-to-digital-to-analog encoding readout method"
+  authors:
+    - "P. Siritiprussamee"
+    - "et al."
+  publisher: "Hoshasen 30(2), 159-163"
+  date: 2004-01-01
+  link: https://inis.iaea.org/search/search.aspx?orig_q=RN:35079065
+  tags:
+    - journal

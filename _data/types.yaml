@@ -6,6 +6,18 @@ principal-investigator:
   icon: fa-solid fa-microscope
   description: Principal Investigator
 
+research-professor:
+  icon: fa-solid fa-user-tie
+  description: Research Professor
+
+integrated:
+  icon: fa-solid fa-graduation-cap
+  description: Integrated M.S./Ph.D. Student
+
+ms:
+  icon: fa-solid fa-user-graduate
+  description: M.S. Student
+
 postdoc:
   icon: fa-solid fa-glasses
   description: Postdoctoral Researcher

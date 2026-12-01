@@ -1,19 +1,16 @@
 # site properties and page defaults
-title: Lab Website Template
-subtitle: by the Greene Lab
-description: An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.
+title: Molecular Imaging Systems Laboratory
+subtitle: School of Biomedical Engineering, Korea University
+description: The Molecular Imaging Systems Laboratory (MISL) was set up on March 2015 with the aim to research on technologies pertaining to radiation detectors and medical imaging systems (with focus on nuclear medicine and x-ray instrumentation) through fundamental research, active collaborations with various institutions and technology transfer to the industry.
 header: images/background.jpg
 footer: images/background.jpg
 proofer: false
 
 # site social media and other links
 links:
-  email: contact@your-lab.com
-  orcid: 0000-0001-8713-9213
-  google-scholar: ETJoidYAAAAJ
-  github: your-lab
-  twitter: YourLabHandle
-  youtube: YourLabChannel
+  email: jungyeol@korea.ac.kr
+  home-page: https://bmeng.korea.ac.kr/bmeng/index.do
+  github: misl-ku
 
 ### jekyll settings
 
