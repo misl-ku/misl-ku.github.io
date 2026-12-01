@@ -5,6 +5,6 @@
 
   # misl-ku's Website
 
-  Visit **[website URL](#)** 🚀
+  Visit **[misl-ku.github.io](https://misl-ku.github.io)** 🚀
 
   _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs)_
