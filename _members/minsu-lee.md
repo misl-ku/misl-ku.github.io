@@ -2,15 +2,14 @@
 name: Minsu Lee
 image: images/team/minsu-lee.jpg
 role: ms
-affiliation: Korea University
+order: 7
+position: "M.S. Candidate"
 description: "Ultrasound Imaging system, Circuit Design for Imaging System"
 links:
   email: m3cn88@naver.com
 ---
 
-M.S. Candidate
-
-## Research Interests
+## Interest
 
 - Ultrasound Imaging system
 - Circuit Design for Imaging System

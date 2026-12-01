@@ -2,28 +2,21 @@
 title: Publications
 nav:
   order: 2
-  tooltip: Published works
 ---
 
-# {% include icon.html icon="fa-solid fa-microscope" %}Publications
+{% comment %}
+원본 메모 (misl.korea.ac.kr/publication.php, 2026-12-01 확인):
+- 원본 페이지의 분류(CATEGORIES)는 "Journals" 하나뿐입니다. 학회 발표·특허 등 다른 목록은 없습니다.
+- 소개 문장은 원본 PUBLICATION OVERVIEW 문장 그대로이고, 철자 "anounced"만 "announced"로 고쳤습니다.
+- 원본 오른쪽 칸의 "RECENT & UPCOMING CONFERENCES"(NSS-MIC 2017/2019/2020, SCINT 2019, EMBC 2017,
+  iWoRiD 2017 로고와 링크)는 옮기지 않았습니다. 이미지 목록은 _이미지목록/publication.tsv에 있습니다.
+- 목록은 _data/citations.yaml (자동 생성)에서 연도별로 묶어 보여 줍니다 (_includes/pub-list.html).
+{% endcomment %}
 
-Results of our studies are announced in many papers and conference records. We encourage publishing our results through various media.
+# Publications
 
-{% include search-box.html %}
-
-{% include search-info.html %}
-
-{% include section.html %}
+<p class="pg-lead">Results of our studies are announced in a lot of papers and conference records. We encourage to publish our results using various media.</p>
 
 ## Journals
 
-{% include list.html data="citations" component="citation" style="rich" filter="tags && tags.include?('journal')" %}
-
-<!--
-원본 메모 (misl.korea.ac.kr/publication.php, 2026-12-01 확인):
-- 원본 페이지의 분류(CATEGORIES)는 "Journals" 하나뿐입니다. 학회 발표·특허 등 다른 목록은 없습니다.
-- 위 소개 문장은 원본 PUBLICATION OVERVIEW 문장("Results of our studies are anounced in a lot of papers
-  and conference records. We encourage to publish our results using various media.")을 철자만 다듬은 것입니다.
-- 원본 오른쪽 칸의 "RECENT & UPCOMING CONFERENCES"(NSS-MIC 2017/2019/2020, SCINT 2019, EMBC 2017,
-  iWoRiD 2017 로고와 링크)는 옮기지 않았습니다. 이미지 목록은 _이미지목록/publication.tsv에 있습니다.
--->
+{% include pub-list.html %}

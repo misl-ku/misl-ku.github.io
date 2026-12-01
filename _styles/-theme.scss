@@ -1,54 +1,82 @@
 ---
 ---
 
-// colors
+// colors (Toss-style grey ramp, one accent)
 [data-dark="false"] {
-  --primary: #0795d9;
-  --secondary: #7dd3fc;
-  --text: #000000;
+  --primary: #1b64da;
+  --primary-hover: #1957c2;
+  --on-primary: #ffffff;
+  --secondary: #f2f4f6;
+  --text: #191f28;
+  --text-body: #333d4b;
+  --text-2: #4e5968;
+  --text-3: #8b95a1;
   --background: #ffffff;
-  --background-alt: #fafafa;
-  --light-gray: #e0e0e0;
-  --gray: #808080;
-  --dark-gray: #404040;
-  --overlay: #00000020;
+  --background-alt: #f5f6f8;
+  --surface: #f2f4f6;
+  --light-gray: #e5e8eb;
+  --gray: #8b95a1;
+  --dark-gray: #4e5968;
+  --overlay: rgba(0, 0, 0, 0.06);
+  --header-bg: rgba(255, 255, 255, 0.8);
+  --hover-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
 }
 [data-dark="true"] {
-  --primary: #0795d9;
-  --secondary: #075985;
-  --text: #ffffff;
-  --background: #181818;
-  --background-alt: #1c1c1c;
-  --light-gray: #404040;
-  --gray: #808080;
-  --dark-gray: #b0b0b0;
-  --overlay: #ffffff10;
+  --primary: #5a9cff;
+  --primary-hover: #7db1ff;
+  --on-primary: #0b1220;
+  --secondary: #26282e;
+  --text: #f2f4f6;
+  --text-body: #d1d6db;
+  --text-2: #b0b8c1;
+  --text-3: #7e8590;
+  --background: #101012;
+  --background-alt: #17181b;
+  --surface: #1e1f23;
+  --light-gray: #2b2d33;
+  --gray: #7e8590;
+  --dark-gray: #b0b8c1;
+  --overlay: rgba(255, 255, 255, 0.06);
+  --header-bg: rgba(16, 16, 18, 0.72);
+  --hover-shadow: none;
 }
 
 :root {
-  // font families
-  --title: "Barlow", sans-serif;
-  --heading: "Barlow", sans-serif;
-  --body: "Barlow", sans-serif;
+  // font families. Pretendard is loaded from a CDN in _includes/fonts.html.
+  // It is left unquoted on purpose: the google_fonts filter turns every
+  // quoted family into a Google Fonts request, so only Roboto Mono is quoted.
+  --title: Pretendard Variable, Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Apple SD Gothic Neo, Noto Sans KR, Malgun Gothic, sans-serif;
+  --heading: var(--title);
+  --body: var(--title);
   --code: "Roboto Mono", monospace;
 
   // font sizes
-  --large: 1.2rem;
-  --xl: 1.4rem;
-  --xxl: 1.6rem;
+  --large: 1.125rem;
+  --xl: 1.25rem;
+  --xxl: 1.5rem;
+  --fs-display: clamp(2.25rem, 1.5rem + 3.2vw, 3.5rem);
+  --fs-h1: clamp(1.875rem, 1.4rem + 2vw, 2.5rem);
+  --fs-h2: clamp(1.5rem, 1.25rem + 1vw, 1.75rem);
+  --fs-body: 1.0625rem;
 
   // font weights
-  --thin: 200;
+  --thin: 300;
   --regular: 400;
-  --semi-bold: 500;
-  --bold: 600;
+  --semi-bold: 600;
+  --bold: 700;
 
   // text line spacing
-  --spacing: 2;
+  --spacing: 1.7;
   --compact: 1.5;
 
+  // layout
+  --page: 1120px;
+  --reading: 720px;
+  --gutter: clamp(20px, 5vw, 40px);
+  --section-y: clamp(64px, 10vw, 120px);
+
   // effects
-  --rounded: 3px;
-  --shadow: 0 0 10px 0 var(--overlay);
+  --rounded: 12px;
+  --shadow: none;
   --transition: 0.2s ease;
 }

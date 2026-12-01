@@ -3,10 +3,15 @@ name: Gyeongbeom Kim
 image: images/team/gyeongbeom-kim.png
 role: ms
 group: alum
-description: "M.S. - Biomedical Engineering, 2022; now Samsung Electronics"
+order: 9
+position: "M.S. - Biomedical Engineering, 2022"
+degree: "M.S. - Biomedical Engineering, 2022"
+year: 2022
+current: "Samsung Electronics"
+description: "M.S. - Biomedical Engineering, 2022"
+aliases:
+  - "Gyeong Beom Kim"
 ---
-
-M.S. - Biomedical Engineering, 2022
 
 ## Current Position
 

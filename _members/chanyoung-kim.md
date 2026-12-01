@@ -2,15 +2,14 @@
 name: Chanyoung Kim
 image: images/team/chanyoung-kim.jpg
 role: ms
-affiliation: Korea University
+order: 6
+position: "M.S. Candidate"
 description: "Ultrasound Imaging system, Circuit Design for Imaging System"
 links:
   email: kcy0216@korea.ac.kr
 ---
 
-M.S. Candidate
-
-## Research Interests
+## Interest
 
 - Ultrasound Imaging system
 - Circuit Design for Imaging System

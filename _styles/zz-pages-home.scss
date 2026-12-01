@@ -1,0 +1,590 @@
+---
+---
+
+// HOME (index.md) and RESEARCH (research/index.md) page components.
+// Every rule is scoped to a class used only on those two pages.
+// Loads after zz-redesign.scss (alphabetical). Colors come from global variables only.
+
+// ---------- shared ----------
+
+.eyebrow {
+  margin: 0 0 12px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  color: var(--primary);
+  text-align: left;
+}
+
+.block,
+.statement,
+.prose-narrow,
+.page-hero,
+.area-index,
+.area,
+.collab {
+  text-align: left;
+}
+
+.block > h2:first-child,
+.prose-narrow > h2:first-child,
+.collab > h2:first-child {
+  margin-top: 0;
+}
+
+.more {
+  margin: 32px 0 0;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.more a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.more a:hover {
+  color: var(--primary-hover);
+  text-decoration: underline;
+}
+
+// ---------- HOME: hero ----------
+
+.hero {
+  max-width: var(--page);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero h1.display {
+  margin: 0 auto;
+  padding: 0;
+  max-width: 15em;
+  border: 0;
+  font-size: var(--fs-display);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-transform: none;
+  text-align: center;
+  color: var(--text);
+}
+
+.hero-sub {
+  margin: 20px 0 0;
+  font-size: 17px;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--text-3);
+}
+
+.hero-photo {
+  margin: 56px auto 0;
+  max-width: 843px;
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  border-radius: 20px;
+  box-shadow: none;
+}
+
+.hero-photo figcaption {
+  margin-top: 12px;
+  font-size: 13px;
+  font-style: normal;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--text-3);
+}
+
+// ---------- HOME: At MISL statement ----------
+
+.statement {
+  max-width: 760px;
+}
+
+.statement .statement-text {
+  margin: 0;
+  font-size: clamp(22px, 2.6vw, 28px);
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -0.02em;
+  text-align: left;
+  color: var(--text);
+}
+
+// ---------- HOME: About our lab ----------
+
+.prose-narrow {
+  max-width: var(--reading);
+}
+
+.prose-narrow p {
+  margin: 0 0 1.2em;
+  font-size: 17px;
+  line-height: 1.75;
+  text-align: left;
+  color: var(--text-body);
+}
+
+.prose-narrow p:last-child {
+  margin-bottom: 0;
+}
+
+// ---------- HOME: research cards ----------
+
+.area-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.area-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.area-card-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1.3333;
+  padding: 24px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--surface);
+}
+
+.area-card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: contain;
+  box-shadow: none;
+  transition: transform 0.3s ease;
+}
+
+.area-card:hover .area-card-media img {
+  transform: scale(1.03);
+}
+
+.area-card .area-card-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.45;
+  text-align: left;
+  color: var(--text);
+  transition: color 0.2s ease;
+}
+
+.area-card:hover .area-card-title {
+  color: var(--primary);
+}
+
+// ---------- HOME: photo strip ----------
+
+.filmstrip {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  padding-bottom: 8px;
+  text-align: left;
+}
+
+.filmstrip figure {
+  flex: 0 0 auto;
+  margin: 0;
+  scroll-snap-align: start;
+}
+
+.filmstrip img {
+  display: block;
+  width: auto;
+  height: 320px;
+  max-width: none;
+  max-height: none;
+  border-radius: 16px;
+  box-shadow: none;
+}
+
+.filmstrip figcaption {
+  margin-top: 10px;
+  font-size: 13px;
+  font-style: normal;
+  line-height: 1.5;
+  color: var(--text-3);
+}
+
+.filmstrip-more {
+  margin-top: 24px;
+}
+
+// ---------- HOME: MISL News ----------
+
+.news-rows {
+  margin-top: 24px;
+  border-top: 1px solid var(--light-gray);
+  text-align: left;
+}
+
+.news-row {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 24px;
+  align-items: baseline;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--light-gray);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.news-date {
+  font-size: 15px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-3);
+}
+
+.news-title {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--text);
+  transition: color 0.2s ease;
+}
+
+.news-row:hover .news-title {
+  color: var(--primary);
+}
+
+// ---------- HOME: Commemorate ----------
+
+.memorial {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.memorial img {
+  display: block;
+  width: 200px;
+  height: auto;
+  margin: 0 auto 24px;
+  border-radius: 20px;
+  box-shadow: none;
+}
+
+.memorial h2 {
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+.memorial p {
+  margin: 0 0 1em;
+  font-size: 16px;
+  line-height: 1.75;
+  text-align: center;
+  color: var(--text-2);
+}
+
+.memorial .memorial-quote {
+  margin-bottom: 0;
+  font-style: italic;
+}
+
+// ---------- RESEARCH: page hero + index ----------
+
+.page-hero {
+  max-width: 880px;
+}
+
+.page-hero h1 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: var(--fs-display);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-transform: none;
+  text-align: left;
+  color: var(--text);
+}
+
+.page-hero .lede {
+  margin: 24px 0 0;
+  font-size: clamp(20px, 2.2vw, 24px);
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  text-align: left;
+  color: var(--text-2);
+}
+
+.area-index {
+  margin-top: 64px;
+}
+
+.area-index ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--light-gray);
+}
+
+.area-index li {
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid var(--light-gray);
+  text-align: left;
+}
+
+.area-index a {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 16px;
+  align-items: baseline;
+  padding: 20px 0;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.area-index a:hover {
+  color: var(--primary);
+}
+
+.area-index-num {
+  font-size: 15px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-3);
+}
+
+// ---------- RESEARCH: areas ----------
+
+.area {
+  scroll-margin-top: 96px;
+}
+
+.area .area-num {
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+  color: var(--primary);
+}
+
+.area h2 {
+  margin: 0;
+  padding: 0;
+  max-width: 820px;
+  border: 0;
+  font-size: var(--fs-h2);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+  text-transform: none;
+  text-align: left;
+  color: var(--text);
+}
+
+.area-body {
+  max-width: var(--reading);
+  margin-top: 28px;
+}
+
+.area-body p {
+  margin: 0 0 1em;
+  font-size: 17px;
+  line-height: 1.75;
+  text-align: left;
+  color: var(--text-body);
+}
+
+.area-body p:last-child {
+  margin-bottom: 0;
+}
+
+.area > .panel {
+  margin-top: 48px;
+}
+
+// ASIC: text left, image right
+.area-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 64px;
+  align-items: center;
+}
+
+.area-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  border-radius: 20px;
+  box-shadow: none;
+}
+
+// detector topics
+.topic {
+  margin-top: 56px;
+  padding-top: 40px;
+  border-top: 1px solid var(--light-gray);
+}
+
+.topic h3 {
+  margin: 0 0 24px;
+  padding: 0;
+  max-width: 760px;
+  border: 0;
+  font-size: clamp(19px, 2vw, 22px);
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+  text-transform: none;
+  text-align: left;
+  color: var(--text);
+}
+
+// figure panel: images on a surface panel
+.panel {
+  margin: 0;
+}
+
+.pair {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: clamp(20px, 4vw, 48px);
+  border-radius: 20px;
+  background: var(--surface);
+}
+
+.pair img {
+  display: block;
+  flex: 1 1 0;
+  min-width: 0;
+  width: 100%;
+  height: clamp(160px, 26vw, 300px);
+  max-height: none;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.pair-one img {
+  flex: 1 1 auto;
+  height: auto;
+}
+
+.panel figcaption {
+  margin-top: 12px;
+  font-size: 13px;
+  font-style: normal;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--text-3);
+}
+
+.panel figcaption a {
+  color: var(--primary);
+}
+
+// ---------- RESEARCH: Collaborations ----------
+
+.collab-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.collab-list li {
+  margin: 0;
+  padding: 16px 0;
+  border-top: 1px solid var(--light-gray);
+  font-size: 16px;
+  line-height: 1.45;
+  text-align: left;
+  color: var(--text-2);
+}
+
+.collab-list li::before {
+  content: none;
+}
+
+.collab-list a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.collab-list a:hover {
+  color: var(--primary);
+}
+
+// ---------- responsive ----------
+
+@media (max-width: 767px) {
+  .hero-photo {
+    margin-top: 40px;
+  }
+
+  .area-cards,
+  .area-split,
+  .collab-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .area-split {
+    gap: 32px;
+  }
+
+  .filmstrip img {
+    height: 220px;
+  }
+
+  .news-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+
+  .area-index a {
+    grid-template-columns: 40px minmax(0, 1fr);
+    font-size: 17px;
+  }
+
+  .pair {
+    flex-direction: column;
+  }
+
+  .pair img {
+    flex: none;
+    width: 100%;
+    height: auto;
+    max-height: 320px;
+  }
+}

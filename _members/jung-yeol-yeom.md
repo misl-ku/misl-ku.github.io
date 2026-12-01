@@ -2,18 +2,23 @@
 name: Jung-Yeol Yeom
 image: images/team/jung-yeol-yeom.jpg
 role: principal-investigator
-affiliation: Korea University
+position: "Professor, Ph. D."
+phone: "02-3290-5662"
+room: "269"
 description: "Medical imaging systems, Signal and image processing, Radiation Detectors, Nuclear Medicine"
 links:
   email: jungyeol@korea.ac.kr
+aliases:
+  - "Jung Yeol Yeom"
+  - "Jung‐Yeol Yeom"
+  - "J.Y. Yeom"
+  - "J.-Y Yeom"
+  - "J.-y. Yeom"
+  - "Jungyeol Yeom"
+  - "Yeom-Jung Yeol"
 ---
 
-Professor, Ph. D.
-
-- Phone: 02-3290-5662
-- Room: 269
-
-## Research Interests
+## Interest
 
 - Medical imaging systems
 - Signal and image processing

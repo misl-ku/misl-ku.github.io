@@ -2,50 +2,43 @@
 layout: default
 ---
 
-{% capture floatcontent %}
+{%- comment -%}
+  Member page: photo left (sticky), name / position / Email-Phone-Room / body right,
+  then "Journals": citations whose authors include page.name or one of page.aliases.
+{%- endcomment -%}
+{%- assign mb_names = page.name | split: "|" -%}
+{%- if page.aliases -%}
+{%- assign mb_aliases = page.aliases | join: "|" | split: "|" -%}
+{%- assign mb_names = mb_names | concat: mb_aliases -%}
+{%- endif -%}
+{%- assign mb_pubs = "" | split: "," -%}
+{%- for mb_c in site.data.citations -%}
+{%- for mb_n in mb_names -%}
+{%- if mb_c.authors contains mb_n -%}
+{%- assign mb_pubs = mb_pubs | push: mb_c -%}
+{%- break -%}
+{%- endif -%}
+{%- endfor -%}
+{%- endfor -%}
+{%- assign mb_pubs = mb_pubs | sort: "date" | reverse %}
 
-{% include portrait.html lookup=page.slug %}
-
-<div>
-  {% for link in page.links %}
-    {% assign key = link[0] %}
-    {% assign value = link[1] %}
-    {% include button.html type=key link=value style="bare" %}<br>
-  {% endfor %}
-</div>
-
-{% endcapture %}
-
-{% include float.html content=floatcontent %}
-
+<div class="mb">
+<p class="pg-back"><a href="{{ '/team/' | relative_url }}">Team</a></p>
+<div class="mb-grid">
+<div class="mb-photo">{%- if page.image -%}<img src="{{ page.image | relative_url }}" alt="{{ page.name | escape }}">{%- endif -%}</div>
+<div class="mb-main">
+<h1 class="mb-name">{{ page.name }}</h1>
+{%- if page.position -%}<p class="mb-pos">{{ page.position }}</p>{%- endif %}
+{% include member-contact.html person=page %}
+<div class="mb-body">
 {{ content }}
-
-{% assign aliases = page.aliases
-  | default: page.name
-  | default: page.title
-  | join: ","
-  | split: ","
-  | array_filter
-%}
-
-{% capture search -%}
-  research/?search={% for alias in aliases %}"{{ alias }}" {% endfor %}
-{%- endcapture %}
-
-<p class="center">
-  <a href="{{ search | relative_url | uri_escape }}">
-    Search for {{ page.name | default: page.title }}'s papers on the Research page
-  </a>
-</p>
-
-{% capture search -%}
-  blog/?search={{ page.name }}
-{%- endcapture %}
-
-<!--
-<p class="center">
-  <a href="{{ search | relative_url | uri_escape }}">
-    See {{ page.name | default: page.title }}'s posts on the Blog page
-  </a>
-</p>
--->
+</div>
+{%- if mb_pubs.size > 0 %}
+<div class="mb-pubs">
+<h2 class="mb-h">Journals</h2>
+{% include pub-rows.html items=mb_pubs %}
+</div>
+{%- endif %}
+</div>
+</div>
+</div>

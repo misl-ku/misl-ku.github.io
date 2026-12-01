@@ -1,0 +1,9 @@
+{%- comment -%}
+  3-column photo grid with captions.
+  usage: include photo-grid.html photos=page.photos   (list of {image, caption})
+{%- endcomment -%}
+<div class="pg-photos">
+{%- for pgp in include.photos %}
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="{{ pgp.image | relative_url }}" alt="{{ pgp.caption | escape }}" loading="lazy"></span>{%- if pgp.caption -%}<figcaption>{{ pgp.caption }}</figcaption>{%- endif -%}</figure>
+{%- endfor %}
+</div>

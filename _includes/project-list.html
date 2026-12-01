@@ -1,0 +1,13 @@
+{%- comment -%}
+  Numbered list of projects in one group, with heading and count.
+  usage: include project-list.html group="ongoing" heading="Ongoing Projects"
+{%- endcomment -%}
+{%- assign pj_items = site.data.projects | where: "group", include.group -%}
+<div class="pj-group">
+<h2 class="pj-heading">{{ include.heading }}<span class="pj-count">{{ pj_items.size }}</span></h2>
+<ol class="pj-list">
+{%- for pj_p in pj_items %}
+<li class="pj-row"><span class="pj-index">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</span><span class="pj-title">{{ pj_p.title }}</span></li>
+{%- endfor %}
+</ol>
+</div>

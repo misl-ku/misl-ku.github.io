@@ -3,10 +3,15 @@ name: DongYoung Kim
 image: images/team/dongyoung-kim.png
 role: ms
 group: alum
-description: "M.S. - Biomedical Engineering, 2020; now LINE NEXT Corporation"
+order: 7
+position: "M.S. - Biomedical Engineering, 2020"
+degree: "M.S. - Biomedical Engineering, 2020"
+year: 2020
+current: "LINE NEXT Corporation"
+description: "M.S. - Biomedical Engineering, 2020"
+aliases:
+  - "Dongyoung Kim"
 ---
-
-M.S. - Biomedical Engineering, 2020
 
 ## Current Position
 

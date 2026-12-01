@@ -1,0 +1,14 @@
+{%- comment -%}
+  News cards (newest first). Each card links to the conference site (`link`), or to the post page.
+  usage: include news-grid.html
+{%- endcomment -%}
+<div class="nw-grid">
+{%- for nw_p in site.posts -%}
+{%- if nw_p.link -%}
+{%- assign nw_href = nw_p.link -%}
+{%- else -%}
+{%- assign nw_href = nw_p.url | relative_url -%}
+{%- endif %}
+<a class="nw-card" href="{{ nw_href }}"{% if nw_p.link %} target="_blank" rel="noopener"{% endif %}><span class="nw-media">{%- if nw_p.image -%}<img src="{{ nw_p.image | relative_url }}" alt="{{ nw_p.title | escape }}" loading="lazy">{%- endif -%}</span>{%- if nw_p.dates -%}<span class="nw-dates">{{ nw_p.dates }}</span>{%- endif -%}<span class="nw-title">{{ nw_p.title }}</span></a>
+{%- endfor %}
+</div>

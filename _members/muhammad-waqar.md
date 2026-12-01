@@ -2,15 +2,14 @@
 name: Muhammad Waqar
 image: images/team/muhammad-waqar.jpg
 role: phd
-affiliation: Korea University
-description: "Ultrasound Imaging System, Signals & Image Processing, Analog & Digital Electronics circuit design"
+order: 4
+position: "Ph.D. Candidate"
+description: "Ultrasound Imaging System, Signals & Image Processsing, Analog & Digital Electronics circuit design"
 links:
   email: mwaqarkhan1989@korea.ac.kr
 ---
 
-Ph.D. Candidate
-
-## Research Interests
+## Interest
 
 - Ultrasound Imaging System
 - Signals & Image Processsing

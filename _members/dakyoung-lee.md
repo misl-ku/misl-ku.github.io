@@ -2,15 +2,14 @@
 name: Dakyoung Lee
 image: images/team/dakyoung-lee.jpg
 role: ms
-affiliation: Korea University
+order: 9
+position: "M.S. Candidate"
 description: "Crystal Growth and Design, Radiation Detectors"
 links:
   email: ashdklee@korea.ac.kr
 ---
 
-M.S. Candidate
-
-## Research Interests
+## Interest
 
 - Crystal Growth and Design
 - Radiation Detectors

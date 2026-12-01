@@ -2,15 +2,14 @@
 name: Seungho Song
 image: images/team/seungho-song.jpg
 role: phd
-affiliation: Korea University
+order: 5
+position: "Ph.D. Candidate"
 description: "Crystal Growth and Design, Radiation Detectors"
 links:
   email: aha369@korea.ac.kr
 ---
 
-Ph.D. Candidate
-
-## Research Interests
+## Interest
 
 - Crystal Growth and Design
 - Radiation Detectors

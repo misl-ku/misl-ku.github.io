@@ -1,0 +1,12 @@
+{%- comment -%}
+  Email / Phone / Room list for one member (labels as on the old people.php).
+  usage: include member-contact.html person=<member doc or page>
+{%- endcomment -%}
+{%- assign mc_p = include.person -%}
+{%- if mc_p.links.email or mc_p.phone or mc_p.room -%}
+<dl class="pg-kv">
+{%- if mc_p.links.email -%}<div><dt>Email</dt><dd><a href="mailto:{{ mc_p.links.email }}">{{ mc_p.links.email }}</a></dd></div>{%- endif -%}
+{%- if mc_p.phone -%}<div><dt>Phone</dt><dd><a href="tel:{{ mc_p.phone }}">{{ mc_p.phone }}</a></dd></div>{%- endif -%}
+{%- if mc_p.room -%}<div><dt>Room</dt><dd>{{ mc_p.room }}</dd></div>{%- endif -%}
+</dl>
+{%- endif -%}

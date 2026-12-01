@@ -2,15 +2,14 @@
 name: Geon Kim
 image: images/team/geon-kim.jpg
 role: ms
-affiliation: Korea University
+order: 8
+position: "M.S. Candidate"
 description: "Circuit Design for Gamma Imaging System, Radiation Signal Processing"
 links:
   email: kg0820@korea.ac.kr
 ---
 
-M.S. Candidate
-
-## Research Interests
+## Interest
 
 - Circuit Design for Gamma Imaging System
 - Radiation Signal Processing

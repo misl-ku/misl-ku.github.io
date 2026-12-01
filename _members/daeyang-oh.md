@@ -2,15 +2,14 @@
 name: Daeyang Oh
 image: images/team/daeyang-oh.jpg
 role: ms
-affiliation: Korea University
+order: 10
+position: "M.S. Candidate"
 description: "Circuit Design for Gamma Imaging System, Radiation Signal Processing"
 links:
   email: shawnoh8@korea.ac.kr
 ---
 
-M.S. Candidate
-
-## Research Interests
+## Interest
 
 - Circuit Design for Gamma Imaging System
 - Radiation Signal Processing

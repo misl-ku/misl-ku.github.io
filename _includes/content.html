@@ -22,10 +22,15 @@
     | regex_scan: "<size>(.*?)</size>"
     | default: "page"
   %}
+  {% assign bg = section
+    | regex_scan: "<bg>(.*?)</bg>"
+    | default: ""
+  %}
 
   <section
     class="background"
     data-size="{{ size }}"
+    {% if bg != "" %}data-bg="{{ bg }}"{% endif %}
     {% if dark == "true" or dark == "false" %}
       data-dark="{{ dark }}"
     {% endif %}

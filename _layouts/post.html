@@ -2,23 +2,22 @@
 layout: default
 ---
 
-{% include section.html background=page.image %}
+{%- comment -%}
+  News post: title, dates (old-site wording), logo (links to the conference site), body,
+  and the conference URL itself as the link text.
+{%- endcomment %}
 
-<h1 class="center">{{ page.title }}</h1>
-
-{%
-  include post-info.html
-  author=page.author
-  member=page.member
-  published=page.date
-  updated=page.last_modified_at
-  tags=page.tags
-%}
-
-{% include section.html %}
-
+<div class="nw-post">
+<p class="pg-back"><a href="{{ '/blog/' | relative_url }}">News</a></p>
+<h1 class="nw-post-title">{{ page.title }}</h1>
+{%- if page.dates -%}<p class="nw-post-dates">{{ page.dates }}</p>{%- endif %}
+{%- if page.image %}
+<div class="nw-post-media">{%- if page.link -%}<a href="{{ page.link }}" target="_blank" rel="noopener"><img src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}"></a>{%- else -%}<img src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}">{%- endif -%}</div>
+{%- endif %}
+<div class="nw-post-body">
 {{ content }}
-
-{% include section.html %}
-
-{% include post-nav.html post=page %}
+</div>
+{%- if page.link %}
+<p class="nw-post-link"><a href="{{ page.link }}" target="_blank" rel="noopener">{{ page.link }}</a></p>
+{%- endif %}
+</div>

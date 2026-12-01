@@ -2,16 +2,16 @@
 name: Waseem Muhammad
 image: images/team/waseem-muhammad.jpg
 role: phd
-affiliation: Korea University
+order: 3
+position: "Ph.D. Candidate"
 description: "Front-end Integrated Circuit, Design for Radiation Sensor Readout"
 links:
   email: waseemmuhammad@korea.ac.kr
 ---
 
-Ph.D. Candidate  
 Co-Advisor: Inyong Kwon, Ph. D. at KAERI.
 
-## Research Interests
+## Interest
 
 - Front-end Integrated Circuit
 - Design for Radiation Sensor Readout

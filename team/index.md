@@ -2,65 +2,79 @@
 title: Team
 nav:
   order: 3
-  tooltip: About our team
+photos:
+  - image: images/photos/2024-karp-conference.jpg
+    caption: KARP Conference 2024
+  - image: images/photos/2024-nss-mic-conference.jpg
+    caption: NSS/MIC Conference 2024
+  - image: images/photos/2024-lab-members.jpg
+    caption: Lab members 2024
+  - image: images/photos/2023-lab-members.jpg
+    caption: Lab members 2023
+  - image: images/photos/2022-karp-conference.jpg
+    caption: KARP Conference 2022
+  - image: images/photos/2022-iworid-conference.jpg
+    caption: iWORiD Conference 2022
+  - image: images/photos/2019-kns-conference.jpg
+    caption: KNS Conference 2019
+  - image: images/photos/2019-kosombe-conference.jpg
+    caption: KOSOMBE Conference 2019
+  - image: images/photos/2018-nss-mic-conference.jpg
+    caption: NSS/MIC Conference 2018
+  - image: images/photos/2017-iworid.jpg
+    caption: iWoRiD 2017
+  - image: images/photos/lab-members-1.jpg
+    caption: Lab members
+  - image: images/photos/lab-members-2.jpg
+    caption: Lab members
+  - image: images/photos/2016-nss-mic-conference-1.jpg
+    caption: NSS/MIC Conference 2016
+  - image: images/photos/2016-nss-mic-conference-2.jpg
+    caption: NSS/MIC Conference 2016
+  - image: images/photos/2016-nss-mic-conference-3.jpg
+    caption: NSS/MIC Conference 2016
+  - image: images/photos/2016-nss-mic-conference-4.jpg
+    caption: NSS/MIC Conference 2016
+  - image: images/photos/2016-nss-mic-conference-5.jpg
+    caption: NSS/MIC Conference 2016
 ---
 
-# {% include icon.html icon="fa-solid fa-users" %}Team
+{% comment %}
+원본: misl.korea.ac.kr/people.php (2026-12-01 확인). 제목·라벨·문장은 원본 그대로입니다.
+구성원 정보는 _members/*.md (position, order, degree, year, current 등)에 있습니다.
+{% endcomment %}
 
-Group members, from undergraduates to Ph.D. students, have diverse academic background, ranging from Biomedical Engineering, radiologic science, Electronic Engineering to Computer Science.
+# Team
 
-**Hardware Team**: Medical imaging instrumentations such as ultrasonic detectors, ASIC front-end electronics, scintillation crystals and radiation detectors.
+<p class="pg-lead">Group members, from undergraduates to Ph.D. students, have diverse academic background, ranging from Biomedical Engineering, radiologic science, Electronic Engineering to Computer Science.</p>
 
-**Software Team**: Signal processing, Monte Carlo simulation and imaging reconstruction.
+<figure class="tm-cover">
+<img src="{{ 'images/photos/2026-lab-members.jpg' | relative_url }}" alt="Lab members 2026">
+<figcaption>Lab members 2026</figcaption>
+</figure>
 
-**Crystal Growth Team**: Growth and search for new inorganic single crystal scintillators for nuclear medicine and radiation detectors.
-
-{% include section.html %}
+<div class="tm-teams">
+<div class="tm-team"><p class="tm-team-label">Hardware Team</p><p class="tm-team-text">Medical imaging instrumentations such as ultrasonic detectors, ASIC front-end electronics, scintillation crystals and radiation detectors.</p></div>
+<div class="tm-team"><p class="tm-team-label">Software Team</p><p class="tm-team-text">Signal processing, Monte Carlo simulation and imaging reconstruction.</p></div>
+<div class="tm-team"><p class="tm-team-label">Crystal Growth Team</p><p class="tm-team-text">Growth and search for new inorganic single crystal scintillators for nuclear medicine and radiation detectors.</p></div>
+</div>
 
 ## Professor
 
-{% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" %}
+{% include member-hero.html %}
 
-## Research Professors
+## Research Professor
 
-{% include list.html data="members" component="portrait" filter="role == 'research-professor' and group != 'alum'" %}
+{% include member-grid.html roles="research-professor" %}
 
-## Students
+## Student
 
-{% include list.html data="members" component="portrait" filter="role == 'integrated' and group != 'alum'" %}
-{% include list.html data="members" component="portrait" filter="role == 'phd' and group != 'alum'" %}
-{% include list.html data="members" component="portrait" filter="role == 'ms' and group != 'alum'" %}
-
-{% include section.html %}
+{% include member-grid.html roles="integrated,phd,ms" %}
 
 ## Alumni
 
-{% include list.html data="members" component="portrait" filter="role == 'phd' and group == 'alum'" %}
-{% include list.html data="members" component="portrait" filter="role == 'ms' and group == 'alum'" %}
-
-{% include section.html %}
+{% include alumni-list.html %}
 
 ## Group Photos
 
-{% capture content %}
-{% include figure.html image="images/photos/2026-lab-members.jpg" caption="Lab members 2026" %}
-{% include figure.html image="images/photos/2024-karp-conference.jpg" caption="KARP Conference 2024" %}
-{% include figure.html image="images/photos/2024-nss-mic-conference.jpg" caption="NSS/MIC Conference 2024" %}
-{% include figure.html image="images/photos/2024-lab-members.jpg" caption="Lab members 2024" %}
-{% include figure.html image="images/photos/2023-lab-members.jpg" caption="Lab members 2023" %}
-{% include figure.html image="images/photos/2022-karp-conference.jpg" caption="KARP Conference 2022" %}
-{% include figure.html image="images/photos/2022-iworid-conference.jpg" caption="iWORiD Conference 2022" %}
-{% include figure.html image="images/photos/2019-kns-conference.jpg" caption="KNS Conference 2019" %}
-{% include figure.html image="images/photos/2019-kosombe-conference.jpg" caption="KOSOMBE Conference 2019" %}
-{% include figure.html image="images/photos/2018-nss-mic-conference.jpg" caption="NSS/MIC Conference 2018" %}
-{% include figure.html image="images/photos/2017-iworid.jpg" caption="iWoRiD 2017" %}
-{% include figure.html image="images/photos/lab-members-1.jpg" caption="Lab members" %}
-{% include figure.html image="images/photos/lab-members-2.jpg" caption="Lab members" %}
-{% include figure.html image="images/photos/2016-nss-mic-conference-1.jpg" caption="NSS/MIC Conference 2016" %}
-{% include figure.html image="images/photos/2016-nss-mic-conference-2.jpg" caption="NSS/MIC Conference 2016" %}
-{% include figure.html image="images/photos/2016-nss-mic-conference-3.jpg" caption="NSS/MIC Conference 2016" %}
-{% include figure.html image="images/photos/2016-nss-mic-conference-4.jpg" caption="NSS/MIC Conference 2016" %}
-{% include figure.html image="images/photos/2016-nss-mic-conference-5.jpg" caption="NSS/MIC Conference 2016" %}
-{% endcapture %}
-
-{% include grid.html style="square" content=content %}
+{% include photo-grid.html photos=page.photos %}

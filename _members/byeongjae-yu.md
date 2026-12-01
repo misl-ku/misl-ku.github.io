@@ -2,15 +2,14 @@
 name: Byeongjae Yu
 image: images/team/byeongjae-yu.jpg
 role: phd
-affiliation: Korea University
+order: 2
+position: "Ph.D. Candidate"
 description: "Front-end Integrated Circuit, Digital circuit design"
 links:
   email: bjyu@korea.ac.kr
 ---
 
-Ph.D. Candidate
-
-## Research Interests
+## Interest
 
 - Front-end Integrated Circuit
 - Digital circuit design

@@ -1,0 +1,14 @@
+{%- comment -%}
+  Grid of current (non-alumni) members, roles in the given order, each role sorted by `order`.
+  usage: include member-grid.html roles="integrated,phd,ms"
+{%- endcomment -%}
+{%- assign mg_roles = include.roles | split: "," -%}
+<div class="tm-grid">
+{%- for mg_role in mg_roles -%}
+{%- capture mg_filter -%}role == '{{ mg_role | strip }}' and group != 'alum'{%- endcapture -%}
+{%- assign mg_list = site.members | data_filter: mg_filter | sort: "order", "last" -%}
+{%- for mg_m in mg_list %}
+{% include member-card.html member=mg_m %}
+{%- endfor -%}
+{%- endfor %}
+</div>

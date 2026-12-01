@@ -2,15 +2,16 @@
 name: Jinho Park
 image: images/team/jinho-park.png
 role: integrated
-affiliation: Korea University
+order: 1
+position: "Integrated Master & Ph.D. Candidate"
 description: "PET Detector Design"
 links:
   email: bloodwindy@korea.ac.kr
+aliases:
+  - "Jin Ho Park"
 ---
 
-Integrated Master & Ph.D. Candidate
-
-## Research Interests
+## Interest
 
 - PET Detector Design
 

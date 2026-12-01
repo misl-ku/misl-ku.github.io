@@ -1,0 +1,16 @@
+{%- comment -%}
+  Professor card for the Team page: photo left, name / position / interest / contact right.
+  usage: include member-hero.html
+{%- endcomment -%}
+{%- assign mh_pi = site.members | data_filter: "role == 'principal-investigator'" | first -%}
+{%- if mh_pi -%}
+<div class="tm-hero">
+<a class="tm-hero-photo" href="{{ mh_pi.url | relative_url }}"><img src="{{ mh_pi.image | relative_url }}" alt="{{ mh_pi.name | escape }}" loading="lazy"></a>
+<div class="tm-hero-text">
+<p class="tm-hero-name"><a href="{{ mh_pi.url | relative_url }}">{{ mh_pi.name }}</a></p>
+{%- if mh_pi.position -%}<p class="tm-hero-pos">{{ mh_pi.position }}</p>{%- endif -%}
+{%- if mh_pi.description -%}<p class="tm-hero-interest">{{ mh_pi.description }}</p>{%- endif %}
+{% include member-contact.html person=mh_pi %}
+</div>
+</div>
+{%- endif -%}

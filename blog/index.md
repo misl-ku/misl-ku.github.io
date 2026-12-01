@@ -2,15 +2,13 @@
 title: News
 nav:
   order: 6
-  tooltip: Lab news
 ---
 
-# {% include icon.html icon="fa-solid fa-feather-pointed" %}News
+{% comment %}
+원본: misl.korea.ac.kr/index.php 의 MISL NEWS (2026-12-01 확인). 글은 _posts/*.md
+(dates: 원본 날짜 문구, link: 학회 사이트, image: 로고)에 있습니다.
+{% endcomment %}
 
-{% include search-box.html %}
+# News
 
-{% include tags.html tags=site.tags %}
-
-{% include search-info.html %}
-
-{% include list.html data="posts" component="post-excerpt" %}
+{% include news-grid.html %}

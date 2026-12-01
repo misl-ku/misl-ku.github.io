@@ -1,0 +1,14 @@
+{%- comment -%}
+  Alumni as a compact list: name | degree | current position. Newest year first;
+  within a year, by `order` (old people.php order).
+  usage: include alumni-list.html
+{%- endcomment -%}
+{%- assign al_list = site.members | data_filter: "group == 'alum'" | sort: "order", "last" -%}
+{%- assign al_years = al_list | group_by: "year" | sort: "name" | reverse -%}
+<ul class="tm-alumni">
+{%- for al_y in al_years -%}
+{%- for al_m in al_y.items %}
+<li class="tm-alum"><a class="tm-alum-name" href="{{ al_m.url | relative_url }}">{{ al_m.name }}</a><span class="tm-alum-degree">{{ al_m.degree }}</span><span class="tm-alum-current">{{ al_m.current }}</span></li>
+{%- endfor -%}
+{%- endfor %}
+</ul>

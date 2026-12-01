@@ -1,0 +1,6 @@
+{%- comment -%}
+  One team tile: 4:5 photo, name, position.
+  usage: include member-card.html member=<member doc>
+{%- endcomment -%}
+{%- assign mcard = include.member -%}
+<a class="tm-card" href="{{ mcard.url | relative_url }}"><span class="tm-card-photo"><img src="{{ mcard.image | relative_url }}" alt="{{ mcard.name | escape }}" loading="lazy"></span><span class="tm-card-name">{{ mcard.name }}</span>{%- if mcard.position -%}<span class="tm-card-pos">{{ mcard.position }}</span>{%- endif -%}</a>

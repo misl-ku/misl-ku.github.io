@@ -3,10 +3,13 @@ name: Wonhi Lee
 image: images/team/wonhi-lee.jpg
 role: ms
 group: alum
-description: "M.S. - Biomedical Engineering, 2023; now LG Electronics"
+order: 12
+position: "M.S. - Biomedical Engineering, 2023"
+degree: "M.S. - Biomedical Engineering, 2023"
+year: 2023
+current: "LG Electronics"
+description: "M.S. - Biomedical Engineering, 2023"
 ---
-
-M.S. - Biomedical Engineering, 2023
 
 ## Current Position
 

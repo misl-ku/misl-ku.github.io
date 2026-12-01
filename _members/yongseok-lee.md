@@ -3,10 +3,15 @@ name: Yongseok Lee
 image: images/team/yongseok-lee.png
 role: ms
 group: alum
-description: "M.S. - Biomedical Engineering, 2018; now Ph.D. Candidate, UIUC"
+order: 5
+position: "M.S. - Biomedical Engineering, 2018"
+degree: "M.S. - Biomedical Engineering, 2018"
+year: 2018
+current: "Ph.D. Candidate, UIUC"
+description: "M.S. - Biomedical Engineering, 2018"
+aliases:
+  - "Yong-Seok Lee"
 ---
-
-M.S. - Biomedical Engineering, 2018
 
 ## Current Position
 
