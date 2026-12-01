@@ -82,7 +82,7 @@ Please pray for her and her family.
 {%
   include feature.html
   image="images/photos/sliding_img4.png"
-  link="research/publications"
+  link="publications"
   title="Publications"
   text="See our publications."
 %}
