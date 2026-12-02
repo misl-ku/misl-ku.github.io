@@ -943,3 +943,654 @@
   - journal
   plugin: sources.py
   file: sources.yaml
+- id: doi:10.1016/j.nima.2026.171794
+  title: "Development of a high energy \u03B3-rays distribution monitoring system\
+    \ for nuclear power plant decommissioning using pinhole gamma camera"
+  authors:
+  - Youngjoo Park
+  - Taewoong Lee
+  - Seongmin Jo
+  - Jung-Yeol Yeom
+  - Hakjae Lee
+  - Kisung Lee
+  publisher: 'Nuclear Instruments and Methods in Physics Research Section A: Accelerators,
+    Spectrometers, Detectors and Associated Equipment 1091, 171794'
+  date: '2026-11-01'
+  link: https://doi.org/10.1016/j.nima.2026.171794
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1371/journal.pone.0349698
+  title: Dosimetric characterization of CdZnTe radiation detectors under electron-beam
+    irradiation
+  authors:
+  - Chansun Park
+  - Jiwon Seo
+  - Sangsu Kim
+  - Hyojung Kim
+  - Jung-Yeol Yeom
+  - Shinhaeng Cho
+  publisher: PLOS One 21(6), e0349698
+  date: '2026-06-30'
+  link: https://doi.org/10.1371/journal.pone.0349698
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.radphyschem.2026.113652
+  title: Quantification of ionic migration in TlBr gamma-ray detector via temperature-dependent
+    conductivity measurements
+  authors:
+  - Beomjun Park
+  - Jiwon Seo
+  - Ill Hyuk Han
+  - Jihwan Boo
+  - Jangwon Byun
+  - Seungho Song
+  - Dakyoung Lee
+  - Joo-Hong Lee
+  - Jin-Wook Lee
+  - Jung-Yeol Yeom
+  - Geehyun Kim
+  publisher: Radiation Physics and Chemistry 243, 113652
+  date: '2026-06-01'
+  link: https://doi.org/10.1016/j.radphyschem.2026.113652
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.radphyschem.2025.113345
+  title: Deep learning-based radioisotope quantification for extreme environments
+  authors:
+  - Minhwan Park
+  - Chanho Kim
+  - Junseong Hwang
+  - Jung-Yeol Yeom
+  publisher: Radiation Physics and Chemistry 239, 113345
+  date: '2026-02-01'
+  link: https://doi.org/10.1016/j.radphyschem.2025.113345
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1361-6560/ae1a32
+  title: Development of charge reset multiplexing for SiPMs using deep learning architecture
+  authors:
+  - Semin Kim
+  - Chanho Kim
+  - Minhwan Park
+  - Jiwon Seo
+  - Jung-Yeol Yeom
+  publisher: Physics in Medicine & Biology 70(22), 225013
+  date: '2025-11-10'
+  link: https://doi.org/10.1088/1361-6560/ae1a32
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/tuffc.2025.3612985
+  title: "Development of an Integrated Gamma-Ultrasound (\u03B3-US) Probe Detector\
+    \ and Multiplexed Readout for Simultaneous \u03B3-US Detection"
+  authors:
+  - Muhammad Nasir Ullah
+  - Muhammad Waqar
+  - Yuseung Park
+  - Gyeong Beom Kim
+  - Kyungseok Choi
+  - Seungjoo Jang
+  - Chanyoung Kim
+  - Qifa Zhou
+  - Hojong Choi
+  - Jung-Yeol Yeom
+  publisher: IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control
+    72(11), 1509-1521
+  date: '2025-11-01'
+  link: https://doi.org/10.1109/tuffc.2025.3612985
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.radmeas.2025.107457
+  title: Preliminary study of CdZnTe for multipurpose radiation detection in broadband
+    applications
+  authors:
+  - Chansun Park
+  - Sangsu Kim
+  - Hyojung Kim
+  - Won-Young Jeong
+  - Hochun Park
+  - Jung-Yeol Yeom
+  - Shinhaeng Cho
+  publisher: Radiation Measurements 186, 107457
+  date: '2025-08-01'
+  link: https://doi.org/10.1016/j.radmeas.2025.107457
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.net.2025.103577
+  title: Optimal passivation process for improved spectroscopic grade CdMnTeSe single
+    crystals based on chromic acid
+  authors:
+  - Jiwon Seo
+  - Seungho Song
+  - Jangwon Byun
+  - Chaewon Yoon
+  - Taejoon Mo
+  - Younghak Kim
+  - Hansoo Kim
+  - Jung-Yeol Yeom
+  - Beomjun Park
+  publisher: Nuclear Engineering and Technology 57(8), 103577
+  date: '2025-08-01'
+  link: https://doi.org/10.1016/j.net.2025.103577
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.nima.2025.170475
+  title: Gamma-ray detection using Cs3Cu2I5 perovskite scintillator crystals grown
+    by fast inverse temperature crystallization
+  authors:
+  - Chansun Park
+  - Alima Melis
+  - Sangsu Kim
+  - Seungho Song
+  - Jiwon Seo
+  - Shinhaeng Cho
+  - Jung-Yeol Yeom
+  publisher: 'Nuclear Instruments and Methods in Physics Research Section A: Accelerators,
+    Spectrometers, Detectors and Associated Equipment 1076, 170475'
+  date: '2025-07-01'
+  link: https://doi.org/10.1016/j.nima.2025.170475
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.jallcom.2025.180583
+  title: High performance gamma-ray spectrometer based on Cs3Cu2I5 single crystal
+    grown by room-temperature vacuum solvent-evaporation method
+  authors:
+  - Jiwon Seo
+  - Seungho Song
+  - Minhwan Park
+  - Jangwon Byun
+  - Beomjun Park
+  - Chansun Park
+  - Mee Jang
+  - Jung-Yeol Yeom
+  publisher: Journal of Alloys and Compounds 1027, 180583
+  date: '2025-05-01'
+  link: https://doi.org/10.1016/j.jallcom.2025.180583
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.net.2024.103383
+  title: Development of a drone-mounted remote radiation imaging system
+  authors:
+  - Inbum Lee
+  - Youngjoo Park
+  - Donghui Seo
+  - Kangwoo Jeon
+  - Jaewon Jeong
+  - Manhee Jeong
+  - Jinho Moon
+  - Sung-Hee Jung
+  - Jung-Yeol Yeom
+  - Hakjae Lee
+  - Kisung Lee
+  publisher: Nuclear Engineering and Technology 57(5), 103383
+  date: '2025-05-01'
+  link: https://doi.org/10.1016/j.net.2024.103383
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.matlet.2025.138102
+  title: Characterization of segregation-resistant impurities in TlBr material
+  authors:
+  - Jiwon Seo
+  - Seungho Song
+  - Beomjun Park
+  - Jung-Yeol Yeom
+  publisher: Materials Letters 384, 138102
+  date: '2025-04-01'
+  link: https://doi.org/10.1016/j.matlet.2025.138102
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.optmat.2024.116165
+  title: Compatibility of TiO2 reflective material with Ce:GAGG scintillators in harsh
+    environments
+  authors:
+  - Chansun Park
+  - Abdallah Elmughrabi
+  - Alima Melis
+  - Sangsu Kim
+  - Shinhaeng Cho
+  - Jung-Yeol Yeom
+  publisher: Optical Materials 157, 116165
+  date: '2024-11-01'
+  link: https://doi.org/10.1016/j.optmat.2024.116165
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1021/acs.jpcc.3c06128
+  title: Radiation Tolerance of Organohalide-Based Perovskite Solar Cells under 6
+    MeV Electron Beam Irradiation
+  authors:
+  - Sangsu Kim
+  - Chang Min Lee
+  - Syed Hamad Ullah Shah
+  - Myung-Chul Jung
+  - Sang Geul Lee
+  - Chul Hoon Kim
+  - Hyun Jae Lee
+  - Chansun Park
+  - Jung-Yeol Yeom
+  - Seung Yoon Ryu
+  - Hyojung Kim
+  - Hochun Park
+  - Won-Young Jeong
+  - Shinhaeng Cho
+  publisher: The Journal of Physical Chemistry C 128(2), 885-893
+  date: '2024-01-04'
+  link: https://doi.org/10.1021/acs.jpcc.3c06128
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1364/oe.498651
+  title: Time-resolved photoluminescence analysis of ceramic Ce:GAGG scintillators
+  authors:
+  - Chansun Park
+  - Sangsu Kim
+  - Alima Melis
+  - Jiwon Seo
+  - Shinhaeng Cho
+  - Jung-Yeol Yeom
+  publisher: Optics Express 31(21), 34677
+  date: '2023-10-02'
+  link: https://doi.org/10.1364/oe.498651
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/tuffc.2022.3216602
+  title: 2-D Array Design and Fabrication With Pitch-Shifting Interposer at Frequencies
+    From 4 MHz up to 10 MHz
+  authors:
+  - Haochen Kang
+  - Yizhe Sun
+  - Robert Wodnicki
+  - Qingqing He
+  - Yushun Zeng
+  - Gengxi Lu
+  - Jung-Yeol Yeom
+  - Yang Yang
+  - Qifa Zhou
+  publisher: IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control
+    69(12), 3382-3391
+  date: '2022-12-01'
+  link: https://doi.org/10.1109/tuffc.2022.3216602
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/tns.2021.3074532
+  title: Simulation Study on the Effect of Constant Hole Length of Curved Diverging
+    Collimators for Radiation Monitoring Systems
+  authors:
+  - Hyemi Cha
+  - Seowung Leem
+  - Kyeyoung Cho
+  - Cheolung Kang
+  - Seungbin Bae
+  - Byeongjae Yu
+  - Jungyeol Yeom
+  - Hakjae Lee
+  - Kisung Lee
+  publisher: IEEE Transactions on Nuclear Science 68(5), 1135-1143
+  date: '2021-05-01'
+  link: https://doi.org/10.1109/tns.2021.3074532
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.nima.2020.164498
+  title: Wavelength discrimination (WLD) detector optimization for time-of-flight
+    positron emission tomography with depth of interaction information
+  authors:
+  - Muhammad Nasir Ullah
+  - Jin Ho Park
+  - Eva Pratiwi
+  - Gyeong Beom Kim
+  - Jung-Yeol Yeom
+  publisher: 'Nuclear Instruments and Methods in Physics Research Section A: Accelerators,
+    Spectrometers, Detectors and Associated Equipment 982, 164498'
+  date: '2020-12-01'
+  link: https://doi.org/10.1016/j.nima.2020.164498
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.nima.2017.08.030
+  title: Development of high resolution phoswich depth-of-interaction block detectors
+    utilizing Mg co-doped new scintillators
+  authors:
+  - Takahiro Kobayashi
+  - Seiichi Yamamoto
+  - Jung-Yeol Yeom
+  - Kei Kamada
+  - Akira Yoshikawa
+  publisher: 'Nuclear Instruments and Methods in Physics Research Section A: Accelerators,
+    Spectrometers, Detectors and Associated Equipment 875, 111-118'
+  date: '2017-12-01'
+  link: https://doi.org/10.1016/j.nima.2017.08.030
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.jcrysgro.2016.11.026
+  title: Single crystal growth of Ce:Gd3(Ga,Al)5O12 with various Mg concentration
+    and their scintillation properties
+  authors:
+  - Kei Kamada
+  - Yasuhiro Shoji
+  - Vladimir V Kochurikhin
+  - Aya Nagura
+  - Satoshi Okumura
+  - Seiichi Yamamoto
+  - Jung Yeol Yeom
+  - Shunsuke Kurosawa
+  - Jan Pejchal
+  - Yuui Yokota
+  - Yuji Ohashi
+  - Martin Nikl
+  - Masao Yoshino
+  - Akira Yoshikawa
+  publisher: Journal of Crystal Growth 468, 407-410
+  date: '2017-06-01'
+  link: https://doi.org/10.1016/j.jcrysgro.2016.11.026
+  tags:
+  - journal
+  plugin: sources.py
+  file: sources.yaml
+- title: Development of a fully integrated US-NM (ultrasound-nuclear medicine) probe
+  publisher: International Biomedical Engineering Conference (IBEC) IBEC2021, Seoul
+    (online)
+  date: '2021-11-12'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Development and Validation of Simultaneous Ultrasound-Gamma Imaging System
+  publisher: 2021 Nuclear Science Symposium (NSS) and Medical Imaging Conference (MIC),
+    Tokyo (Virtual)
+  date: '2021-10-22'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: A New Method for Silicon Photomultiplier Signal Multiplexing Using Artificial
+    Neural Network
+  publisher: 2021 Nuclear Science Symposium (NSS) and Medical Imaging Conference (MIC),
+    Tokyo (Virtual)
+  date: '2021-10-21'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: "\uCD08\uC74C\uD30C-\uAC10\uB9C8 \uB3D9\uC2DC \uCE21\uC815 \uAC00\uB2A5\uD55C\
+    \ \uC2E0\uAC1C\uB150 \uC735\uD569\uD504\uB85C\uBE0C: \uC2DC\uBBAC\uB808\uC774\uC158\
+    \ \uC5F0\uAD6C"
+  publisher: "2020 \uB300\uD55C\uC758\uC6A9\uC0DD\uCCB4\uACF5\uD559\uD68C \uCD94\uACC4\
+    \uD559\uC220\uB300\uD68C"
+  date: '2020-11-12'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Dual-readout Front-End Circuit Designs for Hybrid Ultrasound-Gamma Probe
+  publisher: 2020 Nuclear Science Symposium (NSS) and Medical Imaging Conference (MIC),
+    Virtual
+  date: '2020-11-06'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Silicon Photomultiplier Signal Multiplexing Using Convolutional Neural Network
+    (CNN)
+  publisher: 2020 Nuclear Science Symposium (NSS) and Medical Imaging Conference (MIC),
+    Virtual
+  date: '2020-11-02'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Development and Evaluation of an Intraoperative Dual Positron/Gamma Probe
+    with Real-time Pulse Shape Discrimination
+  publisher: 2019 Nuclear Science Symposium (NSS) and Medical Imaging Conference (MIC),
+    Manchester, UK
+  date: '2019-11-01'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: A Depth of Interaction Radiation Detector for High Temperature Environment
+  publisher: 2019 Nuclear Science Symposium (NSS) and Medical Imaging Conference (MIC),
+    Manchester, UK
+  date: '2019-10-31'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Estimation of optimum scintillator thickness for time-of-flight (TOF)-PET
+    to acquire high noise equivalent count rate (NECR)
+  publisher: 2019 Nuclear Science Symposium (NSS) and Medical Imaging Conference (MIC),
+    Manchester, UK
+  date: '2019-10-31'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Depth-Of-Interaction (DOI) Encoding using Wavelength Length Discrimination
+    (WLD) for Time of Flight Positron Emission Tomography (ToF-PET) System
+  publisher: 2019 Nuclear Science Symposium (NSS) and Medical Imaging Conference (MIC),
+    Manchester, UK
+  date: '2019-10-31'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Development of Compact Gamma Camera using SoC-FPGA based Modularized DAQ
+  publisher: 2019 Nuclear Science Symposium (NSS) and Medical Imaging Conference (MIC),
+    Manchester, UK
+  date: '2019-10-31'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: 'Grid Design for Gamma-ray Computed Tomography for Explosive Detection: A
+    Simulation Study'
+  publisher: 2018 Nuclear Science Symposium (NSS) and Medical Imaging Conference (MIC),
+    Sydney Australia
+  date: '2018-11-14'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Characterization of Pr:LuAG and Ce:GSO for Radiation Monitoring at High Temperature
+  publisher: 2018 Nuclear Science Symposium (NSS) and Medical Imaging Conference (MIC),
+    Sydney Australia
+  date: '2018-11-14'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: A Novel RHBD ADC ASIC with three Radiation Resistant Techniques against Single
+    Event Effect
+  publisher: 2018 Nuclear Science Symposium (NSS) and Medical Imaging Conference (MIC),
+    Sydney Australia
+  date: '2018-11-14'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: MR-compatibility Assessment of PETsys TOF ASIC
+  publisher: 2018 Nuclear Science Symposium (NSS) and Medical Imaging Conference (MIC),
+    Sydney Australia
+  date: '2018-11-14'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: A new positron-gamma phoswich detector based on wavelength discrimination
+  publisher: SORMA XVII
+  date: '2018-06-14'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Studies on Sub-millimeter Ce:LYSO, Ce:GAGG and a New Ce:GFAG Block Detector
+    for PET Using Digital Silicon Photomultiplier
+  publisher: 2017 IEEE Nuclear Science Symposium/Medical Imaging Conference, Atlanta,
+    USA
+  date: '2017-10-25'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Estimation of gamma-ray activity applying energy-weighting algorithm on the
+    spectrum measured with a stilbene scintillator
+  publisher: 2017 IEEE Nuclear Science Symposium/Medical Imaging Conference, Atlanta,
+    USA
+  date: '2017-10-25'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Front-End ASIC Including RHBD ADC for Semiconductor Detector
+  publisher: 2017 IEEE Nuclear Science Symposium/Medical Imaging Conference, Atlanta,
+    USA
+  date: '2017-10-23'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Front-End ASIC Including SAR ADC for Coplanar-Grid CZT Radiation Detector
+  publisher: 2017 IEEE Nuclear Science Symposium/Medical Imaging Conference, Atlanta,
+    USA
+  date: '2017-10-23'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Three Radiation Resistant Techniques against Single Event Effect for SAR-ADC
+    Design
+  publisher: 2017 International Workshop on Radiation Imaging Detectors (iWoRiD 2017),
+    Krakow, Poland
+  date: '2017-07-04'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: CSA-ADC Front-End ASIC for CPG Radiation Detector
+  publisher: 2017 International Workshop on Radiation Imaging Detectors (iWoRiD 2017),
+    Krakow, Poland
+  date: '2017-07-04'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Radiation Hardened Successive-Approximation ADC with Error Detection Circuits
+  publisher: 2017 American Nuclear Society, ANS Annual Meeting, San Francisco, CA,
+    USA
+  date: '2017-06-14'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Optimized Configuration of Si-PM Based Phoswich TOF-DOI-PET Detectors
+  publisher: IEEE Nuclear Science Symposium/Medical Imaging Conference
+  date: '2016-11-04'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Comparison and Performance Evaluation of a 0.9 mm Pixelated Ce:GFAG with
+    Ce:GAGG and LYSO Array Coupled to dSiPM
+  publisher: 2016 IEEE Nuclear Science Symposium/Medical Imaging Conference, Strasbourg,
+    France
+  date: '2016-11-04'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: First Performance Comparison of Ce:GFAG Scintillation Crystals with digital
+    SiPM
+  publisher: International Conference on Electronics, Information and Communication,
+    ICEIC 2016
+  date: '2016-01-28'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Performance Comparison Between Ceramic Ce:GAGG and Single Crystal Ce:GAGG
+    with Digital SiPM
+  publisher: 2015 IEEE Nuclear Science Symposium/Medical Imaging Conference
+  date: '2015-11-05'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Digital SiPM Based Depth of Interaction (DOI) and Time of Flight (ToF) PET
+    Detector Using Two Layer Array Scintillator
+  publisher: 2015 IEEE Nuclear Science Symposium/Medical Imaging Conference
+  date: '2015-11-05'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Basic Performance of Mg Co-Doped New Scintillator Used for TOF-DOI-PET Systems
+  publisher: IEEE Nuclear Science Symposium/Medical Imaging Conference
+  date: '2015-11-05'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Performance of a 0.4 mm Pixelated Ce:GAGG Block Detector with Digital Silicon
+    Photomultiplier
+  publisher: 2015 IEEE Nuclear Science Symposium/Medical Imaging Conference
+  date: '2015-11-05'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Czochralski Growth and Scintillation Properties of 3 Inch Size Mg2+ Co-Doped
+    Ce:Gd3Ga3Al2O12 Single Crystal
+  publisher: 2015 IEEE Nuclear Science Symposium/Medical Imaging Conference
+  date: '2015-11-03'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Digital SiPM Based Depth of Interaction PET Detector Using Dual Layer Scintillator
+    Blocks with Sub-Millimeter Pixels
+  publisher: 2015 IEEE Nuclear Science Symposium/Medical Imaging Conference
+  date: '2015-11-03'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
+- title: Trends in PET Instrumentation
+  publisher: 11th ASIA Oceania Congress of Nuclear Medicine and Biology, AOCNMB2015
+  date: '2015-10-31'
+  tags:
+  - conference
+  plugin: sources.py
+  file: sources.yaml
