@@ -86,11 +86,14 @@
 
 <link rel="alternate" type="application/rss+xml" href="https://misl-ku.github.io/feed.xml">
 
-  <!-- Google Fonts -->
+  <!-- Pretendard (Korean + Latin UI font) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<!-- Google Fonts -->
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&&family=Roboto+Mono:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -286,6 +289,18 @@
     <link href="/_styles/util.css" rel="stylesheet">
   
 
+  
+    <link href="/_styles/zz-pages-home.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/zz-pages-other.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/zz-redesign.css" rel="stylesheet">
+  
+
 
 <!-- include all css in styles folder -->
 
@@ -322,26 +337,19 @@
 
 
 
-
-
-
-<header class="background" style="--image: url('/images/background.jpg')" data-dark="true">
+<header class="site-header">
   <a href="/" class="home">
     
       <span class="logo">
         
-          <img src="/images/logo.png" alt="logo">
+          <img src="/images/logo.png" alt="">
         
       </span>
     
     
-      <span class="title-text" data-tooltip="Home">
-        
-          <span class="title">Molecular Imaging Systems Laboratory</span>
-        
-        
-          <span class="subtitle">School of Biomedical Engineering, Korea University</span>
-        
+      <span class="title-text">
+        <span class="title">Molecular Imaging Systems Laboratory</span>
+        <span class="title-short">MISL</span>
       </span>
     
   </a>
@@ -351,41 +359,29 @@
   <nav>
     
     
-      
-        <a href="/research/" data-tooltip="Research areas">
-          Research
-        </a>
-      
+      <a href="/research/">
+        Research
+      </a>
     
-      
-        <a href="/research/" data-tooltip="Published works">
-          Publications
-        </a>
-      
+      <a href="/publications/">
+        Publications
+      </a>
     
-      
-        <a href="/team/" data-tooltip="About our team">
-          Team
-        </a>
-      
+      <a href="/team/">
+        Team
+      </a>
     
-      
-        <a href="/projects/" data-tooltip="Research projects">
-          Projects
-        </a>
-      
+      <a href="/projects/">
+        Projects
+      </a>
     
-      
-        <a href="/contact/" data-tooltip="Email, address, and location">
-          Contact
-        </a>
-      
+      <a href="/contact/">
+        Contact
+      </a>
     
-      
-        <a href="/blog/" data-tooltip="Lab news">
-          News
-        </a>
-      
+      <a href="/blog/">
+        News
+      </a>
     
   </nav>
 </header>
@@ -406,71 +402,32 @@
   
   
   
+  
 
   <section class="background" data-size="page">
-    <div class="float">
-  
-<div class="portrait-wrapper">
-  <a class="portrait" data-style="" aria-label="Jung-Yeol Yeom">
-    
-      <i class="icon fa-solid fa-microscope"></i>
-    
-
-    <img src="/images/team/jung-yeol-yeom.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Jung-Yeol Yeom
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Medical imaging systems, Signal and image processing, Radiation Detectors, Nuclear Medicine
-      </span>
-    
-
-    
-      <span class="portrait-affiliation">
-        Korea University
-      </span>
-    
-  </a>
-</div>
-
+    <div class="mb">
+<p class="pg-back"><a href="/team/">Team</a></p>
+<div class="mb-grid">
+<div class="mb-photo"><img src="/images/team/jung-yeol-yeom.jpg" alt="Jung-Yeol Yeom"></div>
+<div class="mb-main">
+<h1 class="mb-name">Jung-Yeol Yeom</h1>
+<p class="mb-pos">Professor, Ph. D.</p>
+<dl class="pg-kv">
 <div>
-  
-    
-    
-    
-
-
-
-  <div class="button-wrapper">
-    <a class="button" href="mailto:jungyeol@korea.ac.kr" data-tooltip="Email" data-style="bare" aria-label="Email">
-      <i class="icon fa-solid fa-envelope"></i>
-      
-        <span>Email</span>
-      
-    </a>
-  </div>
-
-<br>
-  
+<dt>Email</dt>
+<dd><a href="mailto:jungyeol@korea.ac.kr">jungyeol@korea.ac.kr</a></dd>
 </div>
-
-
+<div>
+<dt>Phone</dt>
+<dd><a href="tel:02-3290-5662">02-3290-5662</a></dd>
 </div>
-
-
-<p>Professor, Ph. D.</p>
-
-<ul>
-  <li>Phone: 02-3290-5662</li>
-  <li>Room: 269</li>
-</ul>
-
-<h2 id="research-interests">Research Interests</h2>
+<div>
+<dt>Room</dt>
+<dd>269</dd>
+</div>
+</dl>
+<div class="mb-body">
+<h2 id="interest">Interest</h2>
 
 <ul>
   <li>Medical imaging systems</li>
@@ -490,41 +447,187 @@
   <li>B.S., Nuclear Engineering, Seoul National University, 1997-2001</li>
 </ul>
 
+</div>
+<div class="mb-pubs">
+<h2 class="mb-h">Journals</h2>
+<ul class="pb-rows">
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1371/journal.pone.0281262" target="_blank" rel="noopener">Scintillation characteristics of chemically processed Ce:GAGG single crystals</a><span class="pb-authors"><b>Chansun Park</b>, <b>Sangsu Kim</b>, <b>Alima Melis</b>, <b>Wonhi Lee</b>, <b>Abdallah Elmughrabi</b>, Shinhaeng Cho, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">PLOS ONE 18(3), e0281262</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.net.2022.06.016" target="_blank" rel="noopener">Development of an energy and efficiency calibration method for stilbene scintillators</a><span class="pb-authors"><b>Chanho Kim</b>, Jaehyo Kim, Wooseong Hong, <b>Jung-Yeol Yeom</b>, Geehyun Kim</span><span class="pb-pub">Nuclear Engineering and Technology 54(10), 3833-3840</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1002/er.8714" target="_blank" rel="noopener">Electron‐radiation effect on Freon‐gas‐treated CdTe solar cells</a><span class="pb-authors"><b>Sangsu Kim</b>, Ju‐Young Song, Deok Kim, Jinki Hong, Yong H. Kim, Jae‐Uk Jeong, Mee S. Yoon, Sung‐Ja Ahn, Taek‐Keun Nam, <b>Jung‐Yeol Yeom</b>, <b>Chansun Park</b>, Shinhaeng Cho</span><span class="pb-pub">International Journal of Energy Research 46(15), 24120-24129</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.3390/ma15041408" target="_blank" rel="noopener">Performance Comparison of CdTe:Na, CdTe:As, and CdTe:P Single Crystals for Solar Cell Applications</a><span class="pb-authors"><b>Sangsu Kim</b>, Deok Kim, Jinki Hong, <b>Abdallah Elmughrabi</b>, <b>Alima Melis</b>, <b>Jung-Yeol Yeom</b>, <b>Chansun Park</b>, Shinhaeng Cho</span><span class="pb-pub">Materials 15(4), 1408</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.3390/cryst11060669" target="_blank" rel="noopener">A Review of Inorganic Scintillation Crystals for Extreme Environments</a><span class="pb-authors"><b>Chanho Kim</b>, <b>Wonhi Lee</b>, <b>Alima Melis</b>, <b>Abdallah Elmughrabi</b>, Kisung Lee, <b>Chansun Park</b>, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">Crystals 11(6), 669</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.radphyschem.2021.109396" target="_blank" rel="noopener">Radiation resistance and temperature dependence of Ce:GPS scintillation crystal</a><span class="pb-authors"><b>Chanho Kim</b>, <b>Dongyoung Kim</b>, <b>Yeeeun Lee</b>, <b>Chansun Park</b>, <b>Muhammad Nasir Ullah</b>, Duckhyun Kim, Inyong Kwon, Seop Hur, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">Radiation Physics and Chemistry 183, 109396</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.3390/s21041048" target="_blank" rel="noopener">Simultaneous Acquisition of Ultrasound and Gamma Signals with a Single-Channel Readout</a><span class="pb-authors"><b>Muhammad Nasir Ullah</b>, <b>Yuseung Park</b>, <b>Gyeong Beom Kim</b>, <b>Chanho Kim</b>, <b>Chansun Park</b>, Hojong Choi, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">Sensors 21(4), 1048</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1364/oe.414620" target="_blank" rel="noopener">Enhancement of the luminescent and optical properties of ceramic Ce:GAGG after surface treatment with phosphoric acid</a><span class="pb-authors"><b>Chansun Park</b>, <b>Sangsu Kim</b>, <b>Wonhi Lee</b>, <b>Chanho Kim</b>, Shinhaeng Cho, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">Optics Express 29(2), 751</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1088/1361-6560/ab6579" target="_blank" rel="noopener">Wavelength discrimination (WLD) TOF-PET detector with DOI information</a><span class="pb-authors"><b>Muhammad Nasir Ullah</b>, <b>Eva Pratiwi</b>, <b>Jin Ho Park</b>, Kisung Lee, Hojong Choi, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">Physics in Medicine &amp; Biology 65(5), 055003</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.3938/jkps.76.79" target="_blank" rel="noopener">Collimators for Gamma Dual Energy CT Arch-Detector: A Simulation Study</a><span class="pb-authors"><b>Eva Pratiwi</b>, Seungbin Bae, Hakjee Lee, <b>Muhammad Nasir Ullah</b>, Boram Lee, Kisung Lee, <b>Jungyeol Yeom</b></span><span class="pb-pub">Journal of the Korean Physical Society 76(1), 79-85</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.nima.2019.162631" target="_blank" rel="noopener">A new positron-gamma discriminating phoswich detector based on wavelength discrimination (WLD)</a><span class="pb-authors"><b>Muhammad Nasir Ullah</b>, <b>Chansun Park</b>, <b>Eva Pratiwi</b>, <b>Chanho Kim</b>, Hojong Choi, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 946, 162631</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.3938/jkps.75.962" target="_blank" rel="noopener">Investigation of Optical Properties of Ceramic Ce:GAGG by High Temperature Annealing</a><span class="pb-authors"><b>Chansun Park</b>, <b>Muhammad Nasir Ullah</b>, <b>Chanho Kim</b>, Shinhaeng Cho, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">Journal of the Korean Physical Society 75(12), 962-967</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.14407/jrpr.2019.44.2.53" target="_blank" rel="noopener">Digital n-γ pulse shape discrimination in organic scintillators with a high-speed digitizer</a><span class="pb-authors"><b>Chanho Kim</b>, <b>Jung-Yeol Yeom</b>, Geehyun Kim</span><span class="pb-pub">Journal of Radiation Protection and Research 44(2), 53-63</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.3233/thc-199013" target="_blank" rel="noopener">Ultrawide-angle optical system design for light-emitting diode-based ophthalmology and dermatology applications</a><span class="pb-authors">Hojong Choi, Joohyun Jo, Jae-Myung Ryu, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">Technology and Health Care 27(1_suppl), 133-142</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.nima.2018.09.029" target="_blank" rel="noopener">Studies on sub-millimeter LYSO:Ce, Ce:GAGG, and a new Ce:GFAG block detector for PET using digital silicon photomultiplier</a><span class="pb-authors"><b>Muhammad Nasir Ullah</b>, <b>Eva Pratiwi</b>, <b>Jin Ho Park</b>, Seiichi Yamamoto, Kei Kamada, Akira Yoshikawa, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 911, 115-122</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.3390/s18103324" target="_blank" rel="noopener">Development of a Multiwavelength Visible-Range-Supported Opto–Ultrasound Instrument Using a Light-Emitting Diode and Ultrasound Transducer</a><span class="pb-authors">Hojong Choi, <b>Jung-Yeol Yeom</b>, Jae-Myung Ryu</span><span class="pb-pub">Sensors 18(10), 3324</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.jcrysgro.2018.03.004" target="_blank" rel="noopener">Li+, Na+ and K+ co-doping effects on scintillation properties of Ce:Gd3Ga3Al2O12 single crystals</a><span class="pb-authors">Masao Yoshino, Kei Kamada, Vladimir V. Kochurikhin, Mikhail Ivanov, Martin Nikl, Satoshi Okumura, Seiichi Yamamoto, <b>Jung Yeol Yeom</b>, Yasuhiro Shoji, Shunsuke Kurosawa, Yuui Yokota, Yuji Ohashi, Akira Yoshikawa</span><span class="pb-pub">Journal of Crystal Growth 491, 1-5</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.3807/COPP.2018.2.1.059" target="_blank" rel="noopener">A Cost-effective Light Emitting Diode-acoustic System for Preclinical Ocular Applications</a><span class="pb-authors">Hojong Choi, Jaemyung Ryu, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">Current Optics and Photonics 2(1), 59-68</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.3390/app7040354" target="_blank" rel="noopener">A Wideband High-Voltage Power Amplifier Post-Linearizer for Medical Ultrasound Transducers</a><span class="pb-authors">Hojong Choi, Changhan Yoon, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">Applied Sciences 7(4), 354</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.3390/s17040764" target="_blank" rel="noopener">Power MOSFET Linearizer of a High-Voltage Power Amplifier for High-Frequency Pulse-Echo Instrumentation</a><span class="pb-authors">Hojong Choi, Park Woo, <b>Jung-Yeol Yeom</b>, Changhan Yoon</span><span class="pb-pub">Sensors 17(4), 764</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1088/2057-1976/aa635e" target="_blank" rel="noopener">Estimation of optimum scintillator thickness of Si-PM detectors for time-of-flight (TOF)-PET</a><span class="pb-authors">Kouhei Nakanishi, Kanako Kodani, <b>Jung Yeol Yeom</b>, Seiichi Yamamoto</span><span class="pb-pub">Biomedical Physics &amp; Engineering Express 3(2), 027002</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.3390/s17030496" target="_blank" rel="noopener">Development of a Double-Gauss Lens Based Setup for Optoacoustic Applications</a><span class="pb-authors">Hojong Choi, Jae-Myung Ryu, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">Sensors 17(3), 496</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.optmat.2016.09.005" target="_blank" rel="noopener">2 inch size Czochralski growth and scintillation properties of Li+ co-doped Ce:Gd3Ga3Al2O12</a><span class="pb-authors">Kei Kamada, Yasuhiro Shoji, Vladimir V. Kochurikhin, Masao Yoshino, Satoshi Okumura, Seiichi Yamamoto, <b>Jung Yeol Yeom</b>, Shunsuke Kurosawa, Yuui Yokota, Yuji Ohashi, Martin Nikl, Masao Yoshino, Akira Yoshikawa</span><span class="pb-pub">Optical Materials 65, 52-55</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.nima.2016.11.060" target="_blank" rel="noopener">Performance evaluation of a sub-millimeter spatial resolution PET detector module using a digital silicon photomultiplier coupled LGSO array</a><span class="pb-authors">Hyun Tae Leem, Yong Choi, Kyu Bom Kim, Sangwon Lee, Seiichi Yamamoto, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 846, 18-22</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1002/mp.12075" target="_blank" rel="noopener">Simulation study of a novel target oriented SPECT design using a variable pinhole collimator</a><span class="pb-authors">Seungbin Bae, Jaehee Chun, Hyemi Cha, <b>Jung Yeol Yeom</b>, Kisung Lee, Hakjae Lee</span><span class="pb-pub">Medical Physics 44(2), 470-478</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1088/1748-0221/12/01/C01089" target="_blank" rel="noopener">A design of a valid signal selecting and position decoding ASIC for PET using silicon photomultipliers</a><span class="pb-authors">M. Cho, K.-t. Lim, H. Kim, <b>J.-y. Yeom</b>, J. Kim, C. Lee, H. Choi, G. Cho</span><span class="pb-pub">Journal of Instrumentation 12(01), C01089-C01089</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1088/1748-0221/12/01/P01002" target="_blank" rel="noopener">Performance comparison between ceramic Ce:GAGG and single crystal Ce:GAGG with digital-SiPM</a><span class="pb-authors"><b>C. Park</b>, <b>C. Kim</b>, J. Kim, Y. Lee, Y. Na, K. Lee, <b>J.Y. Yeom</b></span><span class="pb-pub">Journal of Instrumentation 12(01), P01002-P01002</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.nima.2016.10.032" target="_blank" rel="noopener">Basic performance of Mg co-doped new scintillator used for TOF-DOI-PET systems</a><span class="pb-authors">Takahiro Kobayashi, Seiichi Yamamoto, Satoshi Okumura, <b>Jung Yeol Yeom</b>, Kei Kamada, Akira Yoshikawa</span><span class="pb-pub">Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 842, 14-19</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1109/tns.2016.2620480" target="_blank" rel="noopener">Performance of a 0.4 mm Pixelated Ce:GAGG Block Detector With Digital Silicon Photomultiplier</a><span class="pb-authors"><b>Eva Pratiwi</b>, Hyun Tae Leem, <b>Jin Ho Park</b>, Yong Choi, Seiichi Yamamoto, Kei Kamada, Akira Yoshikawa, <b>Jung Yeol Yeom</b></span><span class="pb-pub">IEEE Transactions on Radiation and Plasma Medical Sciences 1(1), 30-35</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.jcrysgro.2016.04.037" target="_blank" rel="noopener">Growth and scintillation properties of 3in. diameter Ce doped Gd3Ga3Al2O12 scintillation single crystal</a><span class="pb-authors">Kei Kamada, Yasuhiro Shoji, Vladimir V. Kochurikhin, Satoshi Okumura, Seiichi Yamamoto, Aya Nagura, <b>Jung Yeol Yeom</b>, Shunsuke Kurosawa, Yuui Yokota, Yuji Ohashi, Martin Nikl, Akira Yoshikawa</span><span class="pb-pub">Journal of Crystal Growth 452, 81-84</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.nima.2016.06.079" target="_blank" rel="noopener">Digital Silicon Photomultiplier Readout of a New Fast and Bright Scintillation Crystal (Ce:GFAG)</a><span class="pb-authors"><b>Yong-Seok Lee</b>, Hyun-Tae Leem, Seiichi Yamamoto, Yong Choi, Kei Kamada, Akira Yoshikawa, Sang-Geon Park, <b>Jung-Yeol Yeom</b></span><span class="pb-pub">Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 832, 63-67</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.nima.2016.03.053" target="_blank" rel="noopener">Timing performance measurements of Si-PM-based LGSO phoswich detectors</a><span class="pb-authors">Seiichi Yamamoto, Takahiro Kobayashi, Satoshi Okumura, <b>Jung Yeol Yeom</b></span><span class="pb-pub">Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 821, 101-108</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1109/tns.2016.2521399" target="_blank" rel="noopener">Large Size Czochralski Growth and Scintillation Properties of Mg2+ Co-doped Ce:Gd3Ga3Al2O12</a><span class="pb-authors">Kei Kamada, Yasuhiro Shoji, Vladimir V. Kochurikhin, Aya Nagura, Satoshi Okumura, Seiichi. Yamamoto, <b>Jung Yeol Yeom</b>, Shunsuke Kurosawa, Jan Pejchal, Yuui Yokota, Yuji Ohashi, Martin Nikl, Masao Yoshino, Akira Yoshikawa</span><span class="pb-pub">IEEE Transactions on Nuclear Science 63(2), 443-447</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1007/s13139-016-0401-5" target="_blank" rel="noopener">Instrumentation for time-of-flight positron emission tomography</a><span class="pb-authors"><b>Muhammad Nasir Ullah</b>, <b>Eva Pratiwi</b>, Jimin Cheon, Hojong Choi, <b>Jung Yeol Yeom</b></span><span class="pb-pub">Nuclear Medicine and Molecular Imaging 50(2), 112-122</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.nima.2015.06.060" target="_blank" rel="noopener">Precise timing resolution measurements of GSO scintillators with different Ce concentrations combined with silicon photomultipliers</a><span class="pb-authors">Satoshi Okumura, Seiichi Yamamoto, <b>Jung Yeol Yeom</b>, Naoaki Shimura, Hiroyuki Ishibashi</span><span class="pb-pub">Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 797, 153-157</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1109/tns.2015.2440437" target="_blank" rel="noopener">Programmable High Voltage Distribution for Photodetectors in a 1 mm Resolution Clinical PET System</a><span class="pb-authors">Frances W. Y. Lau, Arne Vandenbroucke, <b>Jung-Yeol Yeom</b>, Paul D. Reynolds, David Hsu, Derek Innes, Craig S. Levin</span><span class="pb-pub">IEEE Transactions on Nuclear Science 62(5), 1989-1994</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1088/1748-0221/10/09/T09002" target="_blank" rel="noopener">Timing measurements of lutetium based scintillators combined with silicon photomultipliers for TOF-PET system</a><span class="pb-authors">S. Yamamoto, S. Okumura, N. Kato, <b>J.Y. Yeom</b></span><span class="pb-pub">Journal of Instrumentation 10(09), T09002-T09002</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1088/0031-9155/60/7/2785" target="_blank" rel="noopener">Electrical delay line multiplexing for pulsed mode radiation detectors</a><span class="pb-authors">Ruud Vinke, <b>Jung Yeol Yeom</b>, Craig S Levin</span><span class="pb-pub">Physics in Medicine &amp; Biology 60(7), 2785-2802</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.nima.2014.09.001" target="_blank" rel="noopener">Development of GAGG depth-of-interaction (DOI) block detectors based on pulse shape analysis</a><span class="pb-authors">Seiichi Yamamoto, Takahiro Kobayashi, <b>Jung Yeol Yeom</b>, Yuki Morishita, Hiroki Sato, Takanori Endo, Yoshiyuki Usuki, Kei Kamada, Akira Yoshikawa</span><span class="pb-pub">Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 767, 289-295</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1118/1.4901524" target="_blank" rel="noopener">Side readout of long scintillation crystal elements with digital SiPM for TOF-DOI PET</a><span class="pb-authors"><b>Jung Yeol Yeom</b>, Ruud Vinke, Craig S. Levin</span><span class="pb-pub">Medical Physics 41(12), 122501</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1109/tns.2013.2282294" target="_blank" rel="noopener">Development of an ultrahigh resolution block detector based on 0.4 mm pixel Ce:GAGG scintillators and a silicon photomultiplier array</a><span class="pb-authors">Seiichi Yamamoto, <b>Jung Yeol Yeom</b>, Kei Kamada, Takanori Endo, Craig S. Levin</span><span class="pb-pub">IEEE Transactions on Nuclear Science 60(6), 4582-4587</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1109/tns.2013.2264947" target="_blank" rel="noopener">Readout electronics and data acquisition of a positron emission tomography time-of-flight detector module with waveform digitizer</a><span class="pb-authors"><b>Jung Yeol Yeom</b>, Ruud Vinke, Virginia C. Spanoudaki, Key Jo Hong, Craig S. Levin</span><span class="pb-pub">IEEE Transactions on Nuclear Science 60(5), 3735-3741</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1109/tns.2013.2281419" target="_blank" rel="noopener">Trends of data path topologies for data acquisition systems in positron emission tomography</a><span class="pb-authors">Ealgoo Kim, Key Jo Hong, <b>Jung Yeol Yeom</b>, Peter D. Olcott, Craig S. Levin</span><span class="pb-pub">IEEE Transactions on Nuclear Science 60(5), 3746-3757</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.radmeas.2013.01.022" target="_blank" rel="noopener">Multi-channel Waveform Sampling ASIC for radiation detection and measurement</a><span class="pb-authors">K. Shimazoe, H. Takahashi, <b>J.Y. Yeom</b>, T. Furumiya, J. Ohi</span><span class="pb-pub">Radiation Measurements 55, 87-89</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1109/lpt.2013.2264049" target="_blank" rel="noopener">Fast timing silicon photomultipliers for scintillation detectors</a><span class="pb-authors"><b>Jung Yeol Yeom</b>, Ruud Vinke, Nikolai Pavlov, Stephen Bellis, Liam Wall, Kevin O'Neill, Carl Jackson, Craig S. Levin</span><span class="pb-pub">IEEE Photonics Technology Letters 25(14), 1309-1312</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1109/tns.2012.2233497" target="_blank" rel="noopener">First Performance Results of Ce:GAGG Scintillation Crystals With Silicon Photomultipliers</a><span class="pb-authors"><b>Jung Yeol Yeom</b>, Seiichi Yamamoto, Stephen E. Derenzo, Virginia Ch. Spanoudaki, Kei Kamada, Takanori Endo, Craig S. Levin</span><span class="pb-pub">IEEE Transactions on Nuclear Science 60(2), 988-992</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1088/0031-9155/58/4/1207" target="_blank" rel="noopener">Optimizing timing performance of silicon photomultiplier-based scintillation detectors</a><span class="pb-authors"><b>Jung Yeol Yeom</b>, Ruud Vinke, Craig S Levin</span><span class="pb-pub">Physics in Medicine and Biology 58(4), 1207-1220</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1080/15599611003649992" target="_blank" rel="noopener">Development of a Fast and High Resolution X-Ray Imaging Sensor for In-Line Inspection of Tape Substrate</a><span class="pb-authors"><b>Jung-Yeol Yeom</b>, Young-Jun Roh, Chang-Ook Jung, Dae-Hwa Jeong</span><span class="pb-pub">International Journal of Optomechatronics 4(1), 34-50</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.nima.2006.11.034" target="_blank" rel="noopener">Development of 40 channel waveform sampling CMOS ASIC board for Positron Emission Tomography</a><span class="pb-authors">Kenji Shimazoe, <b>Yeom-Jung Yeol</b>, Yasuhiro Minamikawa, Yuki Tomida, Hiroyuki Takahashi, Kaoru Fujita, Masaharu Nakazawa, Hideo Murayama</span><span class="pb-pub">Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 573(1-2), 99-102</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.nima.2006.10.114" target="_blank" rel="noopener">A waveform sampling front-end ASIC for readout of GSO/APD with DOI information</a><span class="pb-authors"><b>J.Y. Yeom</b>, K. Shimazoe, H. Takahashi, H. Murayama</span><span class="pb-pub">Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 571(1-2), 381-384</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1109/tns.2006.878573" target="_blank" rel="noopener">A 12-channel CMOS preamplifier-shaper-discriminator ASIC for APD and gas counters</a><span class="pb-authors"><b>J.Y. Yeom</b>, I. Defendi, H. Takahashi, K. Zeitelhack, M. Nakazawa, H. Murayama</span><span class="pb-pub">IEEE Transactions on Nuclear Science 53(4), 2204-2208</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1109/tns.2006.869821" target="_blank" rel="noopener">Multichannel CMOS ASIC preamplifiers for avalanche photodiode and microstrip gas chamber readouts</a><span class="pb-authors"><b>J.Y. Yeom</b>, H. Takahashi, P. Siritiprussamee, H. Murayama, M. Nakazawa</span><span class="pb-pub">IEEE Transactions on Nuclear Science 53(1), 242-246</span>
+</li>
+<li class="pb-row">
+<a class="pb-title" href="https://doi.org/10.1016/j.nima.2004.03.050" target="_blank" rel="noopener">A new M-MSGC readout method and front-end ASIC development</a><span class="pb-authors">P Siritiprussamee, H Takahashi, <b>J.-Y Yeom</b>, T Ishitsu, M Kai, M Nakazawa, S Kishimoto, T Ino, M Furusaka</span><span class="pb-pub">Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment 525(1-2), 225-228</span>
+</li>
+</ul>
 
-
-
-
-
-<p class="center">
-  <a href="/research/?search=%22Jung-Yeol%20Yeom%22%20">
-    Search for Jung-Yeol Yeom's papers on the Research page
-  </a>
-</p>
-
-
-
-<!--
-<p class="center">
-  <a href="/blog/?search=Jung-Yeol%20Yeom">
-    See Jung-Yeol Yeom's posts on the Blog page
-  </a>
-</p>
--->
+</div>
+</div>
+</div>
+</div>
   </section>
 
 
     </main>
-    
+    <footer class="site-footer">
+  <div class="footer-brand">
+    <strong>Molecular Imaging Systems Laboratory</strong>
+    <span>School of Biomedical Engineering, Korea University</span>
+    <span>Hana Science Hall B-261, Korea University, 145, Anam-ro, Seongbuk-gu, Seoul, 02841, Korea</span>
+  </div>
 
-
-<footer class="background" style="--image: url('/images/background.jpg')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
-    </div>
-  -->
-
-  <div>
+  <div class="footer-actions">
     
       
       
@@ -571,18 +674,12 @@
 
 
     
+    <input type="checkbox" class="dark-toggle" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
   </div>
 
-  <div>
-    © 2026
-    Molecular Imaging Systems Laboratory
-      |   Built with
-    <a href="https://github.com/greenelab/lab-website-template">
-      Lab Website Template
-    </a>
+  <div class="footer-legal">
+    ©2016 BY MOLECULAR IMAGING SYSTEM LABORATORY. ALL RIGHTS RESERVED.
   </div>
-
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>

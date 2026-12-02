@@ -86,11 +86,14 @@
 
 <link rel="alternate" type="application/rss+xml" href="https://misl-ku.github.io/feed.xml">
 
-  <!-- Google Fonts -->
+  <!-- Pretendard (Korean + Latin UI font) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<!-- Google Fonts -->
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&&family=Roboto+Mono:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -287,6 +290,18 @@
   
 
   
+    <link href="/_styles/zz-pages-home.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/zz-pages-other.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/zz-redesign.css" rel="stylesheet">
+  
+
+  
 
   
 
@@ -376,26 +391,19 @@
 
 
 
-
-
-
-<header class="background" style="--image: url('/images/background.jpg')" data-dark="true">
+<header class="site-header">
   <a href="/" class="home">
     
       <span class="logo">
         
-          <img src="/images/logo.png" alt="logo">
+          <img src="/images/logo.png" alt="">
         
       </span>
     
     
-      <span class="title-text" data-tooltip="Home">
-        
-          <span class="title">Molecular Imaging Systems Laboratory</span>
-        
-        
-          <span class="subtitle">School of Biomedical Engineering, Korea University</span>
-        
+      <span class="title-text">
+        <span class="title">Molecular Imaging Systems Laboratory</span>
+        <span class="title-short">MISL</span>
       </span>
     
   </a>
@@ -405,41 +413,29 @@
   <nav>
     
     
-      
-        <a href="/research/" data-tooltip="Research areas">
-          Research
-        </a>
-      
+      <a href="/research/">
+        Research
+      </a>
     
-      
-        <a href="/research/" data-tooltip="Published works">
-          Publications
-        </a>
-      
+      <a href="/publications/">
+        Publications
+      </a>
     
-      
-        <a href="/team/" data-tooltip="About our team">
-          Team
-        </a>
-      
+      <a href="/team/" aria-current="page">
+        Team
+      </a>
     
-      
-        <a href="/projects/" data-tooltip="Research projects">
-          Projects
-        </a>
-      
+      <a href="/projects/">
+        Projects
+      </a>
     
-      
-        <a href="/contact/" data-tooltip="Email, address, and location">
-          Contact
-        </a>
-      
+      <a href="/contact/">
+        Contact
+      </a>
     
-      
-        <a href="/blog/" data-tooltip="Lab news">
-          News
-        </a>
-      
+      <a href="/blog/">
+        News
+      </a>
     
   </nav>
 </header>
@@ -460,1198 +456,190 @@
   
   
   
-
-  <section class="background" data-size="page">
-    <h1 id="team">
-<i class="icon fa-solid fa-users"></i>Team</h1>
-
-<p>Group members, from undergraduates to Ph.D. students, have diverse academic background, ranging from Biomedical Engineering, radiologic science, Electronic Engineering to Computer Science.</p>
-
-<p><strong>Hardware Team</strong>: Medical imaging instrumentations such as ultrasonic detectors, ASIC front-end electronics, scintillation crystals and radiation detectors.</p>
-
-<p><strong>Software Team</strong>: Signal processing, Monte Carlo simulation and imaging reconstruction.</p>
-
-<p><strong>Crystal Growth Team</strong>: Growth and search for new inorganic single crystal scintillators for nuclear medicine and radiation detectors.</p>
-  </section>
-
-  
-  
   
 
   <section class="background" data-size="page">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size></size>
--->
+    <h1 id="team">Team</h1>
+
+<p class="pg-lead">Group members, from undergraduates to Ph.D. students, have diverse academic background, ranging from Biomedical Engineering, radiologic science, Electronic Engineering to Computer Science.</p>
+
+<figure class="tm-cover">
+<img src="/images/photos/2026-lab-members.jpg" alt="Lab members 2026">
+<figcaption>Lab members 2026</figcaption>
+</figure>
+
+<div class="tm-teams">
+<div class="tm-team">
+<p class="tm-team-label">Hardware Team</p>
+<p class="tm-team-text">Medical imaging instrumentations such as ultrasonic detectors, ASIC front-end electronics, scintillation crystals and radiation detectors.</p>
+</div>
+<div class="tm-team">
+<p class="tm-team-label">Software Team</p>
+<p class="tm-team-text">Signal processing, Monte Carlo simulation and imaging reconstruction.</p>
+</div>
+<div class="tm-team">
+<p class="tm-team-label">Crystal Growth Team</p>
+<p class="tm-team-text">Growth and search for new inorganic single crystal scintillators for nuclear medicine and radiation detectors.</p>
+</div>
+</div>
 
 <h2 id="professor">Professor</h2>
 
-<div class="portrait-wrapper">
-  <a href="/members/jung-yeol-yeom.html" class="portrait" data-style="" aria-label="Jung-Yeol Yeom">
-    
-      <i class="icon fa-solid fa-microscope"></i>
-    
-
-    <img src="/images/team/jung-yeol-yeom.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Jung-Yeol Yeom
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Medical imaging systems, Signal and image processing, Radiation Detectors, Nuclear Medicine
-      </span>
-    
-
-    
-      <span class="portrait-affiliation">
-        Korea University
-      </span>
-    
-  </a>
+<div class="tm-hero">
+<a class="tm-hero-photo" href="/members/jung-yeol-yeom.html"><img src="/images/team/jung-yeol-yeom.jpg" alt="Jung-Yeol Yeom" loading="lazy"></a>
+<div class="tm-hero-text">
+<p class="tm-hero-name"><a href="/members/jung-yeol-yeom.html">Jung-Yeol Yeom</a></p>
+<p class="tm-hero-pos">Professor, Ph. D.</p>
+<p class="tm-hero-interest">Medical imaging systems, Signal and image processing, Radiation Detectors, Nuclear Medicine</p>
+<dl class="pg-kv">
+<div>
+<dt>Email</dt>
+<dd><a href="mailto:jungyeol@korea.ac.kr">jungyeol@korea.ac.kr</a></dd>
+</div>
+<div>
+<dt>Phone</dt>
+<dd><a href="tel:02-3290-5662">02-3290-5662</a></dd>
+</div>
+<div>
+<dt>Room</dt>
+<dd>269</dd>
+</div>
+</dl>
+</div>
 </div>
 
-<h2 id="research-professors">Research Professors</h2>
+<h2 id="research-professor">Research Professor</h2>
 
-<div class="portrait-wrapper">
-  <a href="/members/chansun-park.html" class="portrait" data-style="" aria-label="Chansun Park">
-    
-      <i class="icon fa-solid fa-user-tie"></i>
-    
+<div class="tm-grid">
+<a class="tm-card" href="/members/chansun-park.html"><span class="tm-card-photo"><img src="/images/team/chansun-park.png" alt="Chansun Park" loading="lazy"></span><span class="tm-card-name">Chansun Park</span><span class="tm-card-pos">Ph.D. - Biomedical Engineering, 2020</span></a>
 
-    <img src="/images/team/chansun-park.png" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+<a class="tm-card" href="/members/sangsu-kim.html"><span class="tm-card-photo"><img src="/images/team/sangsu-kim.png" alt="Sangsu Kim" loading="lazy"></span><span class="tm-card-name">Sangsu Kim</span><span class="tm-card-pos">Ph.D. - Solid State Physics, Physics of semiconductor &amp; display 2022</span></a>
 
-    
-      <span class="portrait-name">
-        Chansun Park
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Crystal Growth and Design, Radiation Detectors
-      </span>
-    
-
-    
-      <span class="portrait-affiliation">
-        Korea University
-      </span>
-    
-  </a>
 </div>
 
-<div class="portrait-wrapper">
-  <a href="/members/sangsu-kim.html" class="portrait" data-style="" aria-label="Sangsu Kim">
-    
-      <i class="icon fa-solid fa-user-tie"></i>
-    
+<h2 id="student">Student</h2>
 
-    <img src="/images/team/sangsu-kim.png" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+<div class="tm-grid">
+<a class="tm-card" href="/members/jinho-park.html"><span class="tm-card-photo"><img src="/images/team/jinho-park.png" alt="Jinho Park" loading="lazy"></span><span class="tm-card-name">Jinho Park</span><span class="tm-card-pos">Integrated Master &amp; Ph.D. Candidate</span></a>
 
-    
-      <span class="portrait-name">
-        Sangsu Kim
-      </span>
-    
+<a class="tm-card" href="/members/byeongjae-yu.html"><span class="tm-card-photo"><img src="/images/team/byeongjae-yu.jpg" alt="Byeongjae Yu" loading="lazy"></span><span class="tm-card-name">Byeongjae Yu</span><span class="tm-card-pos">Ph.D. Candidate</span></a>
 
-    
-      <span class="portrait-description">
-        Gamma ray detector using single crystal CdZnTe, Crystal growth of compound semiconductors for radiation detectors
-      </span>
-    
+<a class="tm-card" href="/members/waseem-muhammad.html"><span class="tm-card-photo"><img src="/images/team/waseem-muhammad.jpg" alt="Waseem Muhammad" loading="lazy"></span><span class="tm-card-name">Waseem Muhammad</span><span class="tm-card-pos">Ph.D. Candidate</span></a>
 
-    
-      <span class="portrait-affiliation">
-        Korea University
-      </span>
-    
-  </a>
+<a class="tm-card" href="/members/muhammad-waqar.html"><span class="tm-card-photo"><img src="/images/team/muhammad-waqar.jpg" alt="Muhammad Waqar" loading="lazy"></span><span class="tm-card-name">Muhammad Waqar</span><span class="tm-card-pos">Ph.D. Candidate</span></a>
+
+<a class="tm-card" href="/members/seungho-song.html"><span class="tm-card-photo"><img src="/images/team/seungho-song.jpg" alt="Seungho Song" loading="lazy"></span><span class="tm-card-name">Seungho Song</span><span class="tm-card-pos">Ph.D. Candidate</span></a>
+
+<a class="tm-card" href="/members/chanyoung-kim.html"><span class="tm-card-photo"><img src="/images/team/chanyoung-kim.jpg" alt="Chanyoung Kim" loading="lazy"></span><span class="tm-card-name">Chanyoung Kim</span><span class="tm-card-pos">M.S. Candidate</span></a>
+
+<a class="tm-card" href="/members/minsu-lee.html"><span class="tm-card-photo"><img src="/images/team/minsu-lee.jpg" alt="Minsu Lee" loading="lazy"></span><span class="tm-card-name">Minsu Lee</span><span class="tm-card-pos">M.S. Candidate</span></a>
+
+<a class="tm-card" href="/members/geon-kim.html"><span class="tm-card-photo"><img src="/images/team/geon-kim.jpg" alt="Geon Kim" loading="lazy"></span><span class="tm-card-name">Geon Kim</span><span class="tm-card-pos">M.S. Candidate</span></a>
+
+<a class="tm-card" href="/members/dakyoung-lee.html"><span class="tm-card-photo"><img src="/images/team/dakyoung-lee.jpg" alt="Dakyoung Lee" loading="lazy"></span><span class="tm-card-name">Dakyoung Lee</span><span class="tm-card-pos">M.S. Candidate</span></a>
+
+<a class="tm-card" href="/members/daeyang-oh.html"><span class="tm-card-photo"><img src="/images/team/daeyang-oh.jpg" alt="Daeyang Oh" loading="lazy"></span><span class="tm-card-name">Daeyang Oh</span><span class="tm-card-pos">M.S. Candidate</span></a>
+
 </div>
-
-<h2 id="students">Students</h2>
-
-<div class="portrait-wrapper">
-  <a href="/members/jinho-park.html" class="portrait" data-style="" aria-label="Jinho Park">
-    
-      <i class="icon fa-solid fa-graduation-cap"></i>
-    
-
-    <img src="/images/team/jinho-park.png" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Jinho Park
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        PET Detector Design
-      </span>
-    
-
-    
-      <span class="portrait-affiliation">
-        Korea University
-      </span>
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/byeongjae-yu.html" class="portrait" data-style="" aria-label="Byeongjae Yu">
-    
-      <i class="icon fa-solid fa-graduation-cap"></i>
-    
-
-    <img src="/images/team/byeongjae-yu.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Byeongjae Yu
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Front-end Integrated Circuit, Digital circuit design
-      </span>
-    
-
-    
-      <span class="portrait-affiliation">
-        Korea University
-      </span>
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/muhammad-waqar.html" class="portrait" data-style="" aria-label="Muhammad Waqar">
-    
-      <i class="icon fa-solid fa-graduation-cap"></i>
-    
-
-    <img src="/images/team/muhammad-waqar.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Muhammad Waqar
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Ultrasound Imaging System, Signals &amp; Image Processing, Analog &amp; Digital Electronics circuit design
-      </span>
-    
-
-    
-      <span class="portrait-affiliation">
-        Korea University
-      </span>
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/seungho-song.html" class="portrait" data-style="" aria-label="Seungho Song">
-    
-      <i class="icon fa-solid fa-graduation-cap"></i>
-    
-
-    <img src="/images/team/seungho-song.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Seungho Song
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Crystal Growth and Design, Radiation Detectors
-      </span>
-    
-
-    
-      <span class="portrait-affiliation">
-        Korea University
-      </span>
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/waseem-muhammad.html" class="portrait" data-style="" aria-label="Waseem Muhammad">
-    
-      <i class="icon fa-solid fa-graduation-cap"></i>
-    
-
-    <img src="/images/team/waseem-muhammad.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Waseem Muhammad
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Front-end Integrated Circuit, Design for Radiation Sensor Readout
-      </span>
-    
-
-    
-      <span class="portrait-affiliation">
-        Korea University
-      </span>
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/chanyoung-kim.html" class="portrait" data-style="" aria-label="Chanyoung Kim">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/chanyoung-kim.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Chanyoung Kim
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Ultrasound Imaging system, Circuit Design for Imaging System
-      </span>
-    
-
-    
-      <span class="portrait-affiliation">
-        Korea University
-      </span>
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/daeyang-oh.html" class="portrait" data-style="" aria-label="Daeyang Oh">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/daeyang-oh.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Daeyang Oh
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Circuit Design for Gamma Imaging System, Radiation Signal Processing
-      </span>
-    
-
-    
-      <span class="portrait-affiliation">
-        Korea University
-      </span>
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/dakyoung-lee.html" class="portrait" data-style="" aria-label="Dakyoung Lee">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/dakyoung-lee.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Dakyoung Lee
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Crystal Growth and Design, Radiation Detectors
-      </span>
-    
-
-    
-      <span class="portrait-affiliation">
-        Korea University
-      </span>
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/geon-kim.html" class="portrait" data-style="" aria-label="Geon Kim">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/geon-kim.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Geon Kim
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Circuit Design for Gamma Imaging System, Radiation Signal Processing
-      </span>
-    
-
-    
-      <span class="portrait-affiliation">
-        Korea University
-      </span>
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/minsu-lee.html" class="portrait" data-style="" aria-label="Minsu Lee">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/minsu-lee.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Minsu Lee
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Ultrasound Imaging system, Circuit Design for Imaging System
-      </span>
-    
-
-    
-      <span class="portrait-affiliation">
-        Korea University
-      </span>
-    
-  </a>
-</div>
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="page">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size></size>
--->
 
 <h2 id="alumni">Alumni</h2>
 
-<div class="portrait-wrapper">
-  <a href="/members/chanho-kim.html" class="portrait" data-style="" aria-label="Chanho Kim">
-    
-      <i class="icon fa-solid fa-graduation-cap"></i>
-    
-
-    <img src="/images/team/chanho-kim.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Chanho Kim
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Ph.D. - Biomedical Engineering, 2022; now Senior Researcher, KAERI (Korea Atomic Energy Research Institute)
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/eva-pratiwi.html" class="portrait" data-style="" aria-label="Eva Pratiwi">
-    
-      <i class="icon fa-solid fa-graduation-cap"></i>
-    
-
-    <img src="/images/team/eva-pratiwi.png" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Eva Pratiwi
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Ph.D. - Biomedical Engineering, 2020
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/jiwon-seo.html" class="portrait" data-style="" aria-label="Jiwon Seo">
-    
-      <i class="icon fa-solid fa-graduation-cap"></i>
-    
-
-    <img src="/images/team/jiwon-seo.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Jiwon Seo
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Ph.D. - Biomedical Engineering, 2026; now Post-DOC, KFE (Korea Institute OF FUSION ENERGY)
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/muhammad-nasir-ullah.html" class="portrait" data-style="" aria-label="Muhammad Nasir Ullah">
-    
-      <i class="icon fa-solid fa-graduation-cap"></i>
-    
-
-    <img src="/images/team/muhammad-nasir-ullah.png" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Muhammad Nasir Ullah
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Ph.D. - Biomedical Engineering, 2020; now POST-DOC, Stanford University
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/abdallah-sadeq-elmughrabi.html" class="portrait" data-style="" aria-label="Abdallah sadeq elmughrabi">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/abdallah-sadeq-elmughrabi.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Abdallah sadeq elmughrabi
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomicro System Technology, 2022
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/alima-melis.html" class="portrait" data-style="" aria-label="Alima Melis">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/alima-melis.png" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Alima Melis
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2024; now Samsung Electro Mechanics
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/dongyoung-kim.html" class="portrait" data-style="" aria-label="DongYoung Kim">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/dongyoung-kim.png" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        DongYoung Kim
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2020; now LINE NEXT Corporation
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/gyeongbeom-kim.html" class="portrait" data-style="" aria-label="Gyeongbeom Kim">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/gyeongbeom-kim.png" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Gyeongbeom Kim
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2022; now Samsung Electronics
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/jinseok-oh.html" class="portrait" data-style="" aria-label="Jinseok Oh">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/jinseok-oh.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Jinseok Oh
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2023; now Ph.D. Candidate, UST(University of Science &amp; Technology)
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/junseong-hwang.html" class="portrait" data-style="" aria-label="Junseong Hwang">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/junseong-hwang.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Junseong Hwang
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2026; now Samsung Electronics
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/kyungseok-choi.html" class="portrait" data-style="" aria-label="Kyungseok Choi">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/kyungseok-choi.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Kyungseok Choi
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2024; now Samsung Electronics
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/minhwan-park.html" class="portrait" data-style="" aria-label="Minhwan Park">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/minhwan-park.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Minhwan Park
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2025; now Samsung Electronics
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/minhyuk-park.html" class="portrait" data-style="" aria-label="Minhyuk Park">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/minhyuk-park.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Minhyuk Park
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2025; now Samsung Electronics
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/semin-kim.html" class="portrait" data-style="" aria-label="Semin Kim">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/semin-kim.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Semin Kim
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2023; now Samsung Electronics
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/seungjoo-jang.html" class="portrait" data-style="" aria-label="Seungjoo Jang">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/seungjoo-jang.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Seungjoo Jang
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2025; now Samsung Electronics
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/wonhi-lee.html" class="portrait" data-style="" aria-label="Wonhi Lee">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/wonhi-lee.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Wonhi Lee
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2023; now LG Electronics
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/yeeun-lee.html" class="portrait" data-style="" aria-label="Yeeun Lee">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/yeeun-lee.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Yeeun Lee
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2021; now Samsung Electronics
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/yongseok-lee.html" class="portrait" data-style="" aria-label="Yongseok Lee">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/yongseok-lee.png" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Yongseok Lee
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2018; now Ph.D. Candidate, UIUC
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/youngtaek-kim.html" class="portrait" data-style="" aria-label="Youngtaek Kim">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/youngtaek-kim.png" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Youngtaek Kim
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2019; now Samsung Electronics
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div class="portrait-wrapper">
-  <a href="/members/yuseung-park.html" class="portrait" data-style="" aria-label="Yuseung Park">
-    
-      <i class="icon fa-solid fa-user-graduate"></i>
-    
-
-    <img src="/images/team/yuseung-park.png" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Yuseung Park
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        M.S. - Biomedical Engineering, 2022; now Samsung Electronics
-      </span>
-    
-
-    
-  </a>
-</div>
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="page">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size></size>
--->
+<ul class="tm-alumni">
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/jiwon-seo.html">Jiwon Seo</a><span class="tm-alum-degree">Ph.D. - Biomedical Engineering, 2026</span><span class="tm-alum-current">Post-DOC, KFE (Korea Institute OF FUSION ENERGY)</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/junseong-hwang.html">Junseong Hwang</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2026</span><span class="tm-alum-current">Samsung Electronics</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/seungjoo-jang.html">Seungjoo Jang</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2025</span><span class="tm-alum-current">Samsung Electronics</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/minhwan-park.html">Minhwan Park</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2025</span><span class="tm-alum-current">Samsung Electronics</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/minhyuk-park.html">Minhyuk Park</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2025</span><span class="tm-alum-current">Samsung Electronics</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/alima-melis.html">Alima Melis</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2024</span><span class="tm-alum-current">Samsung Electro Mechanics</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/kyungseok-choi.html">Kyungseok Choi</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2024</span><span class="tm-alum-current">Samsung Electronics</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/wonhi-lee.html">Wonhi Lee</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2023</span><span class="tm-alum-current">LG Electronics</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/jinseok-oh.html">Jinseok Oh</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2023</span><span class="tm-alum-current">Ph.D. Candidate, UST(University of Science &amp; Technology)</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/semin-kim.html">Semin Kim</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2023</span><span class="tm-alum-current">Samsung Electronics</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/chanho-kim.html">Chanho Kim</a><span class="tm-alum-degree">Ph.D. - Biomedical Engineering, 2022</span><span class="tm-alum-current">Senior Researcher, KAERI (Korea Atomic Energy Research Institute)</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/gyeongbeom-kim.html">Gyeongbeom Kim</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2022</span><span class="tm-alum-current">Samsung Electronics</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/yuseung-park.html">Yuseung Park</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2022</span><span class="tm-alum-current">Samsung Electronics</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/abdallah-sadeq-elmughrabi.html">Abdallah sadeq elmughrabi</a><span class="tm-alum-degree">M.S. - Biomicro System Technology, 2022</span><span class="tm-alum-current"></span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/yeeun-lee.html">Yeeun Lee</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2021</span><span class="tm-alum-current">Samsung Electronics</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/muhammad-nasir-ullah.html">Muhammad Nasir Ullah</a><span class="tm-alum-degree">Ph.D. - Biomedical Engineering, 2020</span><span class="tm-alum-current">POST-DOC, Stanford University</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/eva-pratiwi.html">Eva Pratiwi</a><span class="tm-alum-degree">Ph.D. - Biomedical Engineering, 2020</span><span class="tm-alum-current"></span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/dongyoung-kim.html">DongYoung Kim</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2020</span><span class="tm-alum-current">LINE NEXT Corporation</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/youngtaek-kim.html">Youngtaek Kim</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2019</span><span class="tm-alum-current">Samsung Electronics</span>
+</li>
+<li class="tm-alum">
+<a class="tm-alum-name" href="/members/yongseok-lee.html">Yongseok Lee</a><span class="tm-alum-degree">M.S. - Biomedical Engineering, 2018</span><span class="tm-alum-current">Ph.D. Candidate, UIUC</span>
+</li>
+</ul>
 
 <h2 id="group-photos">Group Photos</h2>
 
-<div class="grid" data-style="square">
-  
-<figure class="figure">
-  <a class="figure-image" aria-label="Lab members 2026">
-    <img src="/images/photos/2026-lab-members.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="Lab members 2026" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      Lab members 2026
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="KARP Conference 2024">
-    <img src="/images/photos/2024-karp-conference.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="KARP Conference 2024" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      KARP Conference 2024
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="NSS MIC Conference 2024">
-    <img src="/images/photos/2024-nss-mic-conference.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="NSS MIC Conference 2024" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      NSS/MIC Conference 2024
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="Lab members 2024">
-    <img src="/images/photos/2024-lab-members.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="Lab members 2024" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      Lab members 2024
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="Lab members 2023">
-    <img src="/images/photos/2023-lab-members.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="Lab members 2023" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      Lab members 2023
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="KARP Conference 2022">
-    <img src="/images/photos/2022-karp-conference.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="KARP Conference 2022" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      KARP Conference 2022
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="iWORiD Conference 2022">
-    <img src="/images/photos/2022-iworid-conference.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="iWORiD Conference 2022" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      iWORiD Conference 2022
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="KNS Conference 2019">
-    <img src="/images/photos/2019-kns-conference.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="KNS Conference 2019" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      KNS Conference 2019
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="KOSOMBE Conference 2019">
-    <img src="/images/photos/2019-kosombe-conference.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="KOSOMBE Conference 2019" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      KOSOMBE Conference 2019
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="NSS MIC Conference 2018">
-    <img src="/images/photos/2018-nss-mic-conference.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="NSS MIC Conference 2018" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      NSS/MIC Conference 2018
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="iWoRiD 2017">
-    <img src="/images/photos/2017-iworid.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="iWoRiD 2017" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      iWoRiD 2017
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="Lab members">
-    <img src="/images/photos/lab-members-1.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="Lab members" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      Lab members
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="Lab members">
-    <img src="/images/photos/lab-members-2.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="Lab members" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      Lab members
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="NSS MIC Conference 2016">
-    <img src="/images/photos/2016-nss-mic-conference-1.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="NSS MIC Conference 2016" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      NSS/MIC Conference 2016
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="NSS MIC Conference 2016">
-    <img src="/images/photos/2016-nss-mic-conference-2.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="NSS MIC Conference 2016" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      NSS/MIC Conference 2016
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="NSS MIC Conference 2016">
-    <img src="/images/photos/2016-nss-mic-conference-3.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="NSS MIC Conference 2016" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      NSS/MIC Conference 2016
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="NSS MIC Conference 2016">
-    <img src="/images/photos/2016-nss-mic-conference-4.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="NSS MIC Conference 2016" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      NSS/MIC Conference 2016
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="NSS MIC Conference 2016">
-    <img src="/images/photos/2016-nss-mic-conference-5.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="NSS MIC Conference 2016" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      NSS/MIC Conference 2016
-
-    </figcaption>
-  
-</figure>
-
-
+<div class="pg-photos">
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2024-karp-conference.jpg" alt="KARP Conference 2024" loading="lazy"></span><figcaption>KARP Conference 2024</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2024-nss-mic-conference.jpg" alt="NSS/MIC Conference 2024" loading="lazy"></span><figcaption>NSS/MIC Conference 2024</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2024-lab-members.jpg" alt="Lab members 2024" loading="lazy"></span><figcaption>Lab members 2024</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2023-lab-members.jpg" alt="Lab members 2023" loading="lazy"></span><figcaption>Lab members 2023</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2022-karp-conference.jpg" alt="KARP Conference 2022" loading="lazy"></span><figcaption>KARP Conference 2022</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2022-iworid-conference.jpg" alt="iWORiD Conference 2022" loading="lazy"></span><figcaption>iWORiD Conference 2022</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2019-kns-conference.jpg" alt="KNS Conference 2019" loading="lazy"></span><figcaption>KNS Conference 2019</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2019-kosombe-conference.jpg" alt="KOSOMBE Conference 2019" loading="lazy"></span><figcaption>KOSOMBE Conference 2019</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2018-nss-mic-conference.jpg" alt="NSS/MIC Conference 2018" loading="lazy"></span><figcaption>NSS/MIC Conference 2018</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2017-iworid.jpg" alt="iWoRiD 2017" loading="lazy"></span><figcaption>iWoRiD 2017</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/lab-members-1.jpg" alt="Lab members" loading="lazy"></span><figcaption>Lab members</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/lab-members-2.jpg" alt="Lab members" loading="lazy"></span><figcaption>Lab members</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2016-nss-mic-conference-1.jpg" alt="NSS/MIC Conference 2016" loading="lazy"></span><figcaption>NSS/MIC Conference 2016</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2016-nss-mic-conference-2.jpg" alt="NSS/MIC Conference 2016" loading="lazy"></span><figcaption>NSS/MIC Conference 2016</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2016-nss-mic-conference-3.jpg" alt="NSS/MIC Conference 2016" loading="lazy"></span><figcaption>NSS/MIC Conference 2016</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2016-nss-mic-conference-4.jpg" alt="NSS/MIC Conference 2016" loading="lazy"></span><figcaption>NSS/MIC Conference 2016</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/photos/2016-nss-mic-conference-5.jpg" alt="NSS/MIC Conference 2016" loading="lazy"></span><figcaption>NSS/MIC Conference 2016</figcaption></figure>
 </div>
   </section>
 
 
     </main>
-    
+    <footer class="site-footer">
+  <div class="footer-brand">
+    <strong>Molecular Imaging Systems Laboratory</strong>
+    <span>School of Biomedical Engineering, Korea University</span>
+    <span>Hana Science Hall B-261, Korea University, 145, Anam-ro, Seongbuk-gu, Seoul, 02841, Korea</span>
+  </div>
 
-
-<footer class="background" style="--image: url('/images/background.jpg')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
-    </div>
-  -->
-
-  <div>
+  <div class="footer-actions">
     
       
       
@@ -1698,18 +686,12 @@
 
 
     
+    <input type="checkbox" class="dark-toggle" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
   </div>
 
-  <div>
-    © 2026
-    Molecular Imaging Systems Laboratory
-      |   Built with
-    <a href="https://github.com/greenelab/lab-website-template">
-      Lab Website Template
-    </a>
+  <div class="footer-legal">
+    ©2016 BY MOLECULAR IMAGING SYSTEM LABORATORY. ALL RIGHTS RESERVED.
   </div>
-
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>

@@ -86,11 +86,14 @@
 
 <link rel="alternate" type="application/rss+xml" href="https://misl-ku.github.io/feed.xml">
 
-  <!-- Google Fonts -->
+  <!-- Pretendard (Korean + Latin UI font) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<!-- Google Fonts -->
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&&family=Roboto+Mono:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -287,6 +290,18 @@
   
 
   
+    <link href="/_styles/zz-pages-home.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/zz-pages-other.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/zz-redesign.css" rel="stylesheet">
+  
+
+  
 
   
 
@@ -376,26 +391,19 @@
 
 
 
-
-
-
-<header class="background" style="--image: url('/images/background.jpg')" data-dark="true">
+<header class="site-header">
   <a href="/" class="home">
     
       <span class="logo">
         
-          <img src="/images/logo.png" alt="logo">
+          <img src="/images/logo.png" alt="">
         
       </span>
     
     
-      <span class="title-text" data-tooltip="Home">
-        
-          <span class="title">Molecular Imaging Systems Laboratory</span>
-        
-        
-          <span class="subtitle">School of Biomedical Engineering, Korea University</span>
-        
+      <span class="title-text">
+        <span class="title">Molecular Imaging Systems Laboratory</span>
+        <span class="title-short">MISL</span>
       </span>
     
   </a>
@@ -405,41 +413,29 @@
   <nav>
     
     
-      
-        <a href="/research/" data-tooltip="Research areas">
-          Research
-        </a>
-      
+      <a href="/research/">
+        Research
+      </a>
     
-      
-        <a href="/research/" data-tooltip="Published works">
-          Publications
-        </a>
-      
+      <a href="/publications/">
+        Publications
+      </a>
     
-      
-        <a href="/team/" data-tooltip="About our team">
-          Team
-        </a>
-      
+      <a href="/team/">
+        Team
+      </a>
     
-      
-        <a href="/projects/" data-tooltip="Research projects">
-          Projects
-        </a>
-      
+      <a href="/projects/">
+        Projects
+      </a>
     
-      
-        <a href="/contact/" data-tooltip="Email, address, and location">
-          Contact
-        </a>
-      
+      <a href="/contact/" aria-current="page">
+        Contact
+      </a>
     
-      
-        <a href="/blog/" data-tooltip="Lab news">
-          News
-        </a>
-      
+      <a href="/blog/">
+        News
+      </a>
     
   </nav>
 </header>
@@ -460,174 +456,70 @@
   
   
   
-
-  <section class="background" data-size="page">
-    <h1 id="contact">
-<i class="icon fa-regular fa-envelope"></i>Contact</h1>
-
-<div class="button-wrapper">
-    <a class="button" href="mailto:mailto:jungyeol@korea.ac.kr" data-tooltip="Email" data-style="" aria-label="Email">
-      <i class="icon fa-solid fa-envelope"></i>
-      
-        <span>Prof: jungyeol@korea.ac.kr</span>
-      
-    </a>
-  </div>
-
-<div class="button-wrapper">
-    <a class="button" href="mailto:mailto:parkcs@korea.ac.kr" data-tooltip="Email" data-style="" aria-label="Email">
-      <i class="icon fa-solid fa-envelope"></i>
-      
-        <span>Lab: parkcs@korea.ac.kr</span>
-      
-    </a>
-  </div>
-
-<div class="button-wrapper">
-    <a class="button" href="tel:tel:+82-2-940-2804" data-tooltip="Phone number" data-style="" aria-label="Phone number">
-      <i class="icon fa-solid fa-phone"></i>
-      
-        <span>+82-2-940-2804</span>
-      
-    </a>
-  </div>
-
-<div class="button-wrapper">
-    <a class="button" href="https://www.google.com/maps/search/?api=1&query=Hana%20Science%20Hall%2C%20Korea%20University%2C%20145%20Anam-ro%2C%20Seongbuk-gu%2C%20Seoul%2002841%2C%20Korea" data-tooltip="Our location on Google Maps" data-style="" aria-label="Our location on Google Maps">
-      <i class="icon fa-solid fa-map-location-dot"></i>
-      
-        <span>Address</span>
-      
-    </a>
-  </div>
-  </section>
-
-  
-  
   
 
   <section class="background" data-size="page">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size></size>
--->
+    <h1 id="contact">Contact</h1>
 
-<h2 id="address">Address</h2>
-
-<p>Hana Science Hall B-261 and B-263, Korea University, 145, Anam-ro, Seongbuk-gu, Seoul, 02841, Korea</p>
-
-<p>서울시 성북구 안암로 145 고려대학교 하나과학관 B동 261호, 263호 우)02841</p>
-
-<!-- 원본 contact.php의 Google 지도 마커 좌표: 37.58605, 127.02574 (zoom 16, title "MISL") -->
-
-<h2 id="directions">Directions</h2>
-
-<dl>
-  <dt><strong>Subway</strong></dt>
-  <dd>Anam Station, Subway Line No.6, Exit 4</dd>
-  <dd>지하철6호선 안암역. 4번출구.</dd>
-  <dt><strong>Bus</strong></dt>
-  <dd>Blue: 273</dd>
-  <dd>Green: 2115, 1111</dd>
+<div class="ct-wrap">
+<dl class="pg-kv ct-kv">
+<div>
+<dt>ADDRESS</dt>
+<dd>
+<a href="https://www.google.com/maps/search/?api=1&query=Hana%20Science%20Hall%2C%20Korea%20University%2C%20145%20Anam-ro%2C%20Seongbuk-gu%2C%20Seoul%2002841%2C%20Korea" target="_blank" rel="noopener">Hana Science Hall B-261 and B-263, Korea University, 145, Anam-ro, Seongbuk-gu, Seoul, Korea</a><span class="ct-sub">서울시 성북구 안암로 145 고려대학교 하나과학관 B동 261호, 263호 우)02841</span>
+</dd>
+</div>
+<div>
+<dt>PHONE</dt>
+<dd><a href="tel:+82-2-940-2804">+82-2-940-2804</a></dd>
+</div>
+<div>
+<dt>E-MAIL</dt>
+<dd>
+<span>Prof: <a href="mailto:jungyeol@korea.ac.kr">jungyeol@korea.ac.kr</a></span><span>Lab: <a href="mailto:parkcs@korea.ac.kr">parkcs@korea.ac.kr</a></span>
+</dd>
+</div>
+<div>
+<dt>SUBWAY</dt>
+<dd>
+<span>Anam Station, Subway Line No.6, Exit 4</span><span class="ct-sub">지하철6호선 안암역. 4번출구.</span>
+</dd>
+</div>
+<div>
+<dt>BUS</dt>
+<dd>
+<span>Blue: 273</span><span>Green: 2115, 1111</span>
+</dd>
+</div>
+<div>
+<dt>LINKS</dt>
+<dd>
+<a href="https://bmeng.korea.ac.kr/main/main.html" target="_blank" rel="noopener">School of Biomedical Engineering</a><a href="http://chs.korea.ac.kr" target="_blank" rel="noopener">College of Health Science</a>
+</dd>
+</div>
 </dl>
-
-<h2 id="links">Links</h2>
-
-<ul>
-  <li><a href="https://bmeng.korea.ac.kr/main/main.html">School of Biomedical Engineering</a></li>
-  <li><a href="http://chs.korea.ac.kr">College of Health Science</a></li>
-</ul>
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="page">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size></size>
--->
+<div class="ct-map"><iframe src="https://maps.google.com/maps?q=37.58605,127.02574&amp;z=16&amp;output=embed" title="MISL" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen=""></iframe></div>
+</div>
 
 <h2 id="at-campus">At Campus</h2>
 
-<div class="cols" style="--cols: 3">
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="Hana Science Hall">
-    <img src="/images/campus/hanasciencehall.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="Hana Science Hall" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      Hana Science Hall
-
-    </figcaption>
-  
-</figure>
-
-</div>
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="Korea Univ.">
-    <img src="/images/campus/inchon.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="Korea Univ." loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      Korea Univ.
-
-    </figcaption>
-  
-</figure>
-
-</div>
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="Central Plaza">
-    <img src="/images/campus/junggwang.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="Central Plaza" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      Central Plaza
-
-    </figcaption>
-  
-</figure>
-
-</div>
-  
+<div class="pg-photos">
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/campus/hanasciencehall.jpg" alt="Hana Science Hall" loading="lazy"></span><figcaption>Hana Science Hall</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/campus/inchon.jpg" alt="Korea Univ." loading="lazy"></span><figcaption>Korea Univ.</figcaption></figure>
+<figure class="pg-photo"><span class="pg-photo-frame"><img src="/images/campus/junggwang.jpg" alt="Central Plaza" loading="lazy"></span><figcaption>Central Plaza</figcaption></figure>
 </div>
   </section>
 
 
     </main>
-    
+    <footer class="site-footer">
+  <div class="footer-brand">
+    <strong>Molecular Imaging Systems Laboratory</strong>
+    <span>School of Biomedical Engineering, Korea University</span>
+    <span>Hana Science Hall B-261, Korea University, 145, Anam-ro, Seongbuk-gu, Seoul, 02841, Korea</span>
+  </div>
 
-
-<footer class="background" style="--image: url('/images/background.jpg')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
-    </div>
-  -->
-
-  <div>
+  <div class="footer-actions">
     
       
       
@@ -674,18 +566,12 @@
 
 
     
+    <input type="checkbox" class="dark-toggle" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
   </div>
 
-  <div>
-    © 2026
-    Molecular Imaging Systems Laboratory
-      |   Built with
-    <a href="https://github.com/greenelab/lab-website-template">
-      Lab Website Template
-    </a>
+  <div class="footer-legal">
+    ©2016 BY MOLECULAR IMAGING SYSTEM LABORATORY. ALL RIGHTS RESERVED.
   </div>
-
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>

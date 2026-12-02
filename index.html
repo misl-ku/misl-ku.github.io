@@ -86,11 +86,14 @@
 
 <link rel="alternate" type="application/rss+xml" href="https://misl-ku.github.io/feed.xml">
 
-  <!-- Google Fonts -->
+  <!-- Pretendard (Korean + Latin UI font) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<!-- Google Fonts -->
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&&family=Roboto+Mono:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -287,6 +290,18 @@
   
 
   
+    <link href="/_styles/zz-pages-home.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/zz-pages-other.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/zz-redesign.css" rel="stylesheet">
+  
+
+  
 
   
 
@@ -376,26 +391,19 @@
 
 
 
-
-
-
-<header class="background" style="--image: url('/images/background.jpg')" data-dark="true" data-big>
+<header class="site-header">
   <a href="/" class="home">
     
       <span class="logo">
         
-          <img src="/images/logo.png" alt="logo">
+          <img src="/images/logo.png" alt="">
         
       </span>
     
     
-      <span class="title-text" data-tooltip="Home">
-        
-          <span class="title">Molecular Imaging Systems Laboratory</span>
-        
-        
-          <span class="subtitle">School of Biomedical Engineering, Korea University</span>
-        
+      <span class="title-text">
+        <span class="title">Molecular Imaging Systems Laboratory</span>
+        <span class="title-short">MISL</span>
       </span>
     
   </a>
@@ -405,41 +413,29 @@
   <nav>
     
     
-      
-        <a href="/research/" data-tooltip="Research areas">
-          Research
-        </a>
-      
+      <a href="/research/">
+        Research
+      </a>
     
-      
-        <a href="/research/" data-tooltip="Published works">
-          Publications
-        </a>
-      
+      <a href="/publications/">
+        Publications
+      </a>
     
-      
-        <a href="/team/" data-tooltip="About our team">
-          Team
-        </a>
-      
+      <a href="/team/">
+        Team
+      </a>
     
-      
-        <a href="/projects/" data-tooltip="Research projects">
-          Projects
-        </a>
-      
+      <a href="/projects/">
+        Projects
+      </a>
     
-      
-        <a href="/contact/" data-tooltip="Email, address, and location">
-          Contact
-        </a>
-      
+      <a href="/contact/">
+        Contact
+      </a>
     
-      
-        <a href="/blog/" data-tooltip="Lab news">
-          News
-        </a>
-      
+      <a href="/blog/">
+        News
+      </a>
     
   </nav>
 </header>
@@ -460,15 +456,99 @@
   
   
   
+  
 
-  <section class="background" data-size="page">
-    <h1 id="molecular-imaging-systems-laboratory">Molecular Imaging Systems Laboratory</h1>
+  <section class="background" data-size="wide">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size>wide</size>
+  <bg></bg>
+-->
 
-<p>Department of Bio-convergence Engineering<br>
-Department of Bio Engineering<br>
-School of Biomedical Engineering, Korea University</p>
+<div class="hero">
+<h1 class="display">Molecular Imaging Systems Laboratory</h1>
+<p class="hero-sub">Department of Bio-convergence Engineering<br>Department of Bio Engineering<br>School of Biomedical Engineering, Korea University</p>
+<figure class="hero-photo">
+<img src="/images/photos/sliding_img_2604.jpg" alt="" width="843" height="480">
+<figcaption>2026 Lab members</figcaption>
+</figure>
+</div>
   </section>
 
+  
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+  <bg></bg>
+-->
+
+<div class="statement">
+<p class="eyebrow">At MISL</p>
+<p class="statement-text">The Molecular Imaging Systems Laboratory (MISL) was set up on March 2015 with the aim to research on technologies pertaining to radiation detectors and medical imaging systems (with focus on nuclear medicine and x-ray instrumentation) through fundamental research, active collaborations with various institutions and technology transfer to the industry.</p>
+</div>
+  </section>
+
+  
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+  <bg></bg>
+-->
+
+<div class="prose-narrow">
+<h2>About our lab</h2>
+<p>Medical imaging such as X-ray and computed tomography (CT) provides us with the ability to look into a subject (human or animal) in-vivo for analysis (preclinical/clinical research and diagnosis of diseases) and medical intervention (treatment).</p>
+<p>Molecular imaging is a branch of medical imaging that uses techniques to provide visual representations (images) of fundamental molecular pathways inside organisms for early detection and treatment of diseases and basic research. Particularly, nuclear medicine – a field of study that uses scanners including positron emission tomography (PET) and single photon emission tomography (SPECT) – is the representative molecular imaging technique utilizing gamma radiation emitting bio-tracers to elucidate cellular and subcellular functions in the human body.</p>
+</div>
+  </section>
+
+  
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+  <bg></bg>
+-->
+
+<div class="block">
+<h2>Research</h2>
+<div class="area-cards">
+<a class="area-card" href="/research/#detectors">
+<div class="area-card-media"><img src="/images/research/psd1.png" alt="" width="934" height="600" loading="lazy"></div>
+<p class="area-card-title">Radiation detector, system design and applications</p>
+</a>
+<a class="area-card" href="/research/#asic">
+<div class="area-card-media"><img src="/images/research/circuit-board.jpg" alt="" width="999" height="668" loading="lazy"></div>
+<p class="area-card-title">Application specific integrated circuit (ASIC) front-end electronics (analog and mixed signal) for radiation detectors</p>
+</a>
+<a class="area-card" href="/research/#crystals">
+<div class="area-card-media"><img src="/images/research/czochralski.png" alt="" width="571" height="568" loading="lazy"></div>
+<p class="area-card-title">Growth and search for new inorganic single crystal scintillators for nuclear medicine and radiation detectors</p>
+</a>
+</div>
+<p class="more"><a href="/research/">Research →</a></p>
+</div>
+  </section>
+
+  
   
   
   
@@ -478,24 +558,24 @@ School of Biomedical Engineering, Korea University</p>
   <background></background>
   <dark></dark>
   <size>wide</size>
+  <bg></bg>
 -->
 
-<figure class="figure">
-  <a class="figure-image" aria-label="2026 Lab members">
-    <img src="/images/photos/sliding_img_2604.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="2026 Lab members" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      2026 Lab members
+<div class="filmstrip">
+<figure><img src="/images/photos/sliding_img_2405_cut.jpg" alt="" width="2000" height="939" loading="lazy"><figcaption>2024 Lab members</figcaption></figure>
+<figure><img src="/images/photos/sliding_img_2307_cut.jpg" alt="" width="1440" height="726" loading="lazy"><figcaption>2023 Lab members</figcaption></figure>
+<figure><img src="/images/photos/sliding_img_new1.jpg" alt="" width="2000" height="1237" loading="lazy"><figcaption>2020 Lab members</figcaption></figure>
+<figure><img src="/images/photos/sliding_img_new2.jpg" alt="" width="2000" height="1321" loading="lazy"><figcaption>2020 Lab members</figcaption></figure>
+<figure><img src="/images/photos/sliding_img1.jpg" alt="" width="2000" height="1018" loading="lazy"><figcaption>Intel FPGA Joint Lab</figcaption></figure>
+<figure><img src="/images/photos/sliding_img2.jpg" alt="" width="725" height="316" loading="lazy"><figcaption>2017 Lab members</figcaption></figure>
+<figure><img src="/images/photos/sliding_img3.jpg" alt="" width="725" height="316" loading="lazy"><figcaption>Lab presentation for highschool students</figcaption></figure>
+<figure><img src="/images/photos/sliding_img4.jpg" alt="" width="2000" height="888" loading="lazy"><figcaption>2018 IEEE NSS/MIC</figcaption></figure>
+</div>
 
-    </figcaption>
-  
-</figure>
+<p class="more filmstrip-more"><a href="/team/">Team →</a></p>
   </section>
 
+  
   
   
   
@@ -505,979 +585,49 @@ School of Biomedical Engineering, Korea University</p>
   <background></background>
   <dark></dark>
   <size></size>
+  <bg></bg>
 -->
 
-<h2 id="about-our-lab">About our lab</h2>
-
-<div class="feature">
-  <a class="feature-image" aria-label="feature link">
-    <img src="/images/photos/sliding_img_2307.jpg" loading="lazy" alt="feature image" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
-    
-    
-<p>Medical imaging such as X-ray and computed tomography (CT) provides us with the ability to look into a subject (human or animal) in-vivo for analysis (preclinical/clinical research and diagnosis of diseases) and medical intervention (treatment).</p>
-
-<p>Molecular imaging is a branch of medical imaging that uses techniques to provide visual representations (images) of fundamental molecular pathways inside organisms for early detection and treatment of diseases and basic research.
-Particularly, nuclear medicine – a field of study that uses scanners including positron emission tomography (PET) and single photon emission tomography (SPECT) – is the representative molecular imaging technique utilizing gamma radiation emitting bio-tracers to elucidate cellular and subcellular functions in the human body.</p>
-
-  </div>
+<div class="block">
+<h2>MISL News</h2>
+<div class="news-rows">
+<a class="news-row" href="https://nssmic.ieee.org/2025/" target="_blank" rel="noopener"><span class="news-date">November 1 - November 8, 2025</span><span class="news-title">2025 IEEE NSS/MIC Conference, Yokohama, Japan</span></a><a class="news-row" href="https://2025.ieee-ius.org/" target="_blank" rel="noopener"><span class="news-date">September 15 - September 18, 2025</span><span class="news-title">2025 IEEE International Ultrasonics Symposium, Utrecht, Netherlands</span></a><a class="news-row" href="https://nssmic.ieee.org/2024/" target="_blank" rel="noopener"><span class="news-date">October 26 - November 2, 2024</span><span class="news-title">2024 IEEE NSS/MIC Conference, Tampa, Florida</span></a>
 </div>
-
-<h2 id="at-misl">At MISL</h2>
-
-<div class="feature" data-flip="">
-  <a class="feature-image" aria-label="feature link">
-    <img src="/images/photos/hanasciencehall.jpg" loading="lazy" alt="feature image" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
-    
-    
-<p>The Molecular Imaging Systems Laboratory (MISL) was set up on March 2015 with the aim to research on technologies pertaining to radiation detectors and medical imaging systems (with focus on nuclear medicine and x-ray instrumentation) through fundamental research, active collaborations with various institutions and technology transfer to the industry.</p>
-
-  </div>
+<p class="more"><a href="/blog/">News →</a></p>
 </div>
   </section>
 
   
   
   
+  
 
-  <section class="background" data-size="page">
+  <section class="background" data-size="1" data-bg="alt">
     <!--
   <background></background>
   <dark></dark>
-  <size></size>
+  <size>1</size>
+  <bg>alt</bg>
 -->
 
-<h2 id="in-memoriam">In memoriam</h2>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="figure link">
-    <img src="/images/photos/chrysanthemum.jpg" style="
-        width: 300px;
-        max-height: unset;
-      " alt="figure image" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-</figure>
-
-<p><strong>Commemorate</strong></p>
-
-<p>It is with profound sadness that we share the tragic new that Dr. Pratiwi Eva, an alumni of this lab, passed on from COVID-19 related complications in Indonesia on 24 August 2021.
-She was with us from 2014 to 2020 during her MS/Ph.D period, during which showered us with kindness and positiveness.
-Although we are unable bid her farewell, Eva will be sorely missed.
-Please pray for her and her family.</p>
-
-<p>“Goodbyes are not forever. Goodbyes are not the end. They simply mean We’ll miss you, until we meet again - anonymous.”</p>
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="page">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size></size>
--->
-
-<div class="feature">
-  <a href="/research" class="feature-image" aria-label="Our Research">
-    <img src="/images/photos/sliding_img1.png" loading="lazy" alt="Our Research" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
-    
-      <p class="feature-title">Our Research</p>
-    
-    <p>Radiation detectors and medical imaging systems, with focus on nuclear medicine and x-ray instrumentation.</p>
-
-  </div>
-</div>
-
-<div class="feature" data-flip="">
-  <a href="/team" class="feature-image" aria-label="Our Team">
-    <img src="/images/photos/sliding_img_2405_cut.jpg" loading="lazy" alt="Our Team" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
-    
-      <p class="feature-title">Our Team</p>
-    
-    <p>Meet the MISL people.</p>
-
-  </div>
-</div>
-
-<div class="feature">
-  <a href="/research/publications" class="feature-image" aria-label="Publications">
-    <img src="/images/photos/sliding_img4.png" loading="lazy" alt="Publications" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
-    
-      <p class="feature-title">Publications</p>
-    
-    <p>See our publications.</p>
-
-  </div>
-</div>
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="page">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size></size>
--->
-
-<h2 id="gallery">Gallery</h2>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="2024 Lab members">
-    <img src="/images/photos/sliding_img_2405_cut.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="2024 Lab members" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      2024 Lab members
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="2023 Lab members">
-    <img src="/images/photos/sliding_img_2307_cut.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="2023 Lab members" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      2023 Lab members
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="2020 Lab members">
-    <img src="/images/photos/sliding_img_new1.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="2020 Lab members" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      2020 Lab members
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="2020 Lab members">
-    <img src="/images/photos/sliding_img_new2.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="2020 Lab members" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      2020 Lab members
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="Intel FPGA Joint Lab">
-    <img src="/images/photos/sliding_img1.png" style="
-        width: auto;
-        max-height: unset;
-      " alt="Intel FPGA Joint Lab" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      Intel FPGA Joint Lab
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="2017 Lab members">
-    <img src="/images/photos/sliding_img2.png" style="
-        width: auto;
-        max-height: unset;
-      " alt="2017 Lab members" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      2017 Lab members
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="Lab presentation for highschool students">
-    <img src="/images/photos/sliding_img3.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="Lab presentation for highschool students" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      Lab presentation for highschool students
-
-    </figcaption>
-  
-</figure>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="2018 IEEE NSS MIC">
-    <img src="/images/photos/sliding_img4.png" style="
-        width: auto;
-        max-height: unset;
-      " alt="2018 IEEE NSS MIC" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      2018 IEEE NSS/MIC
-
-    </figcaption>
-  
-</figure>
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="page">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size></size>
--->
-
-<h2 id="latest-news">Latest news</h2>
-
-<h3 id="2025">2025</h3>
-
-<div class="post-excerpt-container">
-  <div class="post-excerpt">
-    
-    
-    
-
-    
-      <a href="/2025/11/01/ieee-nss-mic-2025.html" class="post-excerpt-image" aria-label="2025 IEEE NSS MIC Conference, Yokohama, Japan">
-        <img src="/images/news/ieee_nssmic_2025.png" alt="2025 IEEE NSS MIC Conference, Yokohama, Japan" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
-
-    <div class="post-excerpt-text">
-      <a href="/2025/11/01/ieee-nss-mic-2025.html">2025 IEEE NSS/MIC Conference, Yokohama, Japan</a>
-
-      <div class="post-info">
-  
-
-  
-  
-
-  
-    <span data-tooltip="Originally published on">
-      <i class="icon fa-regular fa-calendar"></i>
-      <span>November 01, 2025</span>
-    </span>
-  
-
-  
-    <span data-tooltip="Last updated on">
-      <i class="icon fa-solid fa-clock-rotate-left"></i>
-      <span>December 01, 2026</span>
-    </span>
-  
-</div>
-
-
-  
-
-
-  <div class="tags">
-    
-      <a href='/blog?search="tag:%20conference"' class="tag" data-tooltip='Show items with the tag "conference"'>
-        conference
-      </a>
-    
-  </div>
-
-
-
-
-
-      
-      
-      <p data-search="November 1 - November 8, 2025The 2025 Nuclear Science Symposium and Medical Imaging Conference will be held from November 1 to November 8.Conference website">
-        November 1 - November 8, 2025
-
-      </p>
-    </div>
-  </div>
-</div>
-
-<div class="post-excerpt-container">
-  <div class="post-excerpt">
-    
-    
-    
-
-    
-      <a href="/2025/09/15/ieee-ius-2025.html" class="post-excerpt-image" aria-label="2025 IEEE International Ultrasonics Symposium, Utrecht, Netherlands">
-        <img src="/images/news/ieee_ius_2025.png" alt="2025 IEEE International Ultrasonics Symposium, Utrecht, Netherlands" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
-
-    <div class="post-excerpt-text">
-      <a href="/2025/09/15/ieee-ius-2025.html">2025 IEEE International Ultrasonics Symposium, Utrecht, Netherlands</a>
-
-      <div class="post-info">
-  
-
-  
-  
-
-  
-    <span data-tooltip="Originally published on">
-      <i class="icon fa-regular fa-calendar"></i>
-      <span>September 15, 2025</span>
-    </span>
-  
-
-  
-    <span data-tooltip="Last updated on">
-      <i class="icon fa-solid fa-clock-rotate-left"></i>
-      <span>December 01, 2026</span>
-    </span>
-  
-</div>
-
-
-  
-
-
-  <div class="tags">
-    
-      <a href='/blog?search="tag:%20conference"' class="tag" data-tooltip='Show items with the tag "conference"'>
-        conference
-      </a>
-    
-  </div>
-
-
-
-
-
-      
-      
-      <p data-search="September 15 - September 18, 2025The 2025 IEEE International Ultrasonics Symposium will be held from September 15 to September 18.Conference website">
-        September 15 - September 18, 2025
-
-      </p>
-    </div>
-  </div>
-</div>
-
-<h3 id="2024">2024</h3>
-
-<div class="post-excerpt-container">
-  <div class="post-excerpt">
-    
-    
-    
-
-    
-      <a href="/2024/10/26/ieee-nss-mic-2024.html" class="post-excerpt-image" aria-label="2024 IEEE NSS MIC Conference, Tampa, Florida">
-        <img src="/images/news/ieee_nssmic_2024.png" alt="2024 IEEE NSS MIC Conference, Tampa, Florida" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
-
-    <div class="post-excerpt-text">
-      <a href="/2024/10/26/ieee-nss-mic-2024.html">2024 IEEE NSS/MIC Conference, Tampa, Florida</a>
-
-      <div class="post-info">
-  
-
-  
-  
-
-  
-    <span data-tooltip="Originally published on">
-      <i class="icon fa-regular fa-calendar"></i>
-      <span>October 26, 2024</span>
-    </span>
-  
-
-  
-    <span data-tooltip="Last updated on">
-      <i class="icon fa-solid fa-clock-rotate-left"></i>
-      <span>December 01, 2026</span>
-    </span>
-  
-</div>
-
-
-  
-
-
-  <div class="tags">
-    
-      <a href='/blog?search="tag:%20conference"' class="tag" data-tooltip='Show items with the tag "conference"'>
-        conference
-      </a>
-    
-  </div>
-
-
-
-
-
-      
-      
-      <p data-search="October 26 - November 2, 2024The 2024 Nuclear Science Symposium and Medical Imaging Conference will be held from October 26 to November 2.Conference website">
-        October 26 - November 2, 2024
-
-      </p>
-    </div>
-  </div>
-</div>
-
-<h3 id="2023">2023</h3>
-
-<div class="post-excerpt-container">
-  <div class="post-excerpt">
-    
-    
-    
-
-    
-      <a href="/2023/11/04/ieee-nss-mic-2023.html" class="post-excerpt-image" aria-label="2023 IEEE NSS MIC Conference, Vancouver, Canada">
-        <img src="/images/news/ieee_nssmic_2023.png" alt="2023 IEEE NSS MIC Conference, Vancouver, Canada" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
-
-    <div class="post-excerpt-text">
-      <a href="/2023/11/04/ieee-nss-mic-2023.html">2023 IEEE NSS/MIC Conference, Vancouver, Canada</a>
-
-      <div class="post-info">
-  
-
-  
-  
-
-  
-    <span data-tooltip="Originally published on">
-      <i class="icon fa-regular fa-calendar"></i>
-      <span>November 04, 2023</span>
-    </span>
-  
-
-  
-    <span data-tooltip="Last updated on">
-      <i class="icon fa-solid fa-clock-rotate-left"></i>
-      <span>December 01, 2026</span>
-    </span>
-  
-</div>
-
-
-  
-
-
-  <div class="tags">
-    
-      <a href='/blog?search="tag:%20conference"' class="tag" data-tooltip='Show items with the tag "conference"'>
-        conference
-      </a>
-    
-  </div>
-
-
-
-
-
-      
-      
-      <p data-search="November 04 - November 11, 2023The 2023 Nuclear Science Symposium and Medical Imaging Conference will be held from November 04 to November 11.Conference website">
-        November 04 - November 11, 2023
-
-      </p>
-    </div>
-  </div>
-</div>
-
-<div class="post-excerpt-container">
-  <div class="post-excerpt">
-    
-    
-    
-
-    
-      <a href="/2023/07/19/ic-ueba-2023.html" class="post-excerpt-image" aria-label="2023 IC-UEBA Conference, Torrance, California, USA">
-        <img src="/images/news/ICUEBA_2023.png" alt="2023 IC-UEBA Conference, Torrance, California, USA" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
-
-    <div class="post-excerpt-text">
-      <a href="/2023/07/19/ic-ueba-2023.html">2023 IC-UEBA Conference, Torrance, California, USA</a>
-
-      <div class="post-info">
-  
-
-  
-  
-
-  
-    <span data-tooltip="Originally published on">
-      <i class="icon fa-regular fa-calendar"></i>
-      <span>July 19, 2023</span>
-    </span>
-  
-
-  
-    <span data-tooltip="Last updated on">
-      <i class="icon fa-solid fa-clock-rotate-left"></i>
-      <span>December 01, 2026</span>
-    </span>
-  
-</div>
-
-
-  
-
-
-  <div class="tags">
-    
-      <a href='/blog?search="tag:%20conference"' class="tag" data-tooltip='Show items with the tag "conference"'>
-        conference
-      </a>
-    
-  </div>
-
-
-
-
-
-      
-      
-      <p data-search="July 19 - July 21, 2023The 15th International Conference on Ultrasound Engineering for Biomedical Applications will be held from July 19 to July 21.Conference website">
-        July 19 - July 21, 2023
-
-      </p>
-    </div>
-  </div>
-</div>
-
-<div class="post-excerpt-container">
-  <div class="post-excerpt">
-    
-    
-    
-
-    
-      <a href="/2023/06/25/iworid-2023.html" class="post-excerpt-image" aria-label="2023 iWoRiD Conference, Oslo, Norway">
-        <img src="/images/news/IWORID_2023.png" alt="2023 iWoRiD Conference, Oslo, Norway" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
-
-    <div class="post-excerpt-text">
-      <a href="/2023/06/25/iworid-2023.html">2023 iWoRiD Conference, Oslo, Norway</a>
-
-      <div class="post-info">
-  
-
-  
-  
-
-  
-    <span data-tooltip="Originally published on">
-      <i class="icon fa-regular fa-calendar"></i>
-      <span>June 25, 2023</span>
-    </span>
-  
-
-  
-    <span data-tooltip="Last updated on">
-      <i class="icon fa-solid fa-clock-rotate-left"></i>
-      <span>December 01, 2026</span>
-    </span>
-  
-</div>
-
-
-  
-
-
-  <div class="tags">
-    
-      <a href='/blog?search="tag:%20conference"' class="tag" data-tooltip='Show items with the tag "conference"'>
-        conference
-      </a>
-    
-  </div>
-
-
-
-
-
-      
-      
-      <p data-search="June 25 - June 29, 2023The 2023 Radiation Imaging Detectors International Workshop will be held from June 25 to June 29.Conference website">
-        June 25 - June 29, 2023
-
-      </p>
-    </div>
-  </div>
-</div>
-
-<h3 id="2022">2022</h3>
-
-<div class="post-excerpt-container">
-  <div class="post-excerpt">
-    
-    
-    
-
-    
-      <a href="/2022/11/05/ieee-nss-mic-2022.html" class="post-excerpt-image" aria-label="2022 IEEE NSS MIC Conference, Milano, Italy">
-        <img src="/images/news/ieee_nssmic_2022.png" alt="2022 IEEE NSS MIC Conference, Milano, Italy" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
-
-    <div class="post-excerpt-text">
-      <a href="/2022/11/05/ieee-nss-mic-2022.html">2022 IEEE NSS/MIC Conference, Milano, Italy</a>
-
-      <div class="post-info">
-  
-
-  
-  
-
-  
-    <span data-tooltip="Originally published on">
-      <i class="icon fa-regular fa-calendar"></i>
-      <span>November 05, 2022</span>
-    </span>
-  
-
-  
-    <span data-tooltip="Last updated on">
-      <i class="icon fa-solid fa-clock-rotate-left"></i>
-      <span>December 01, 2026</span>
-    </span>
-  
-</div>
-
-
-  
-
-
-  <div class="tags">
-    
-      <a href='/blog?search="tag:%20conference"' class="tag" data-tooltip='Show items with the tag "conference"'>
-        conference
-      </a>
-    
-  </div>
-
-
-
-
-
-      
-      
-      <p data-search="November 05 - November 12, 2022The 2022 Nuclear Science Symposium and Medical Imaging Conference will be held from November 05 to November 12.Conference website">
-        November 05 - November 12, 2022
-
-      </p>
-    </div>
-  </div>
-</div>
-
-<div class="post-excerpt-container">
-  <div class="post-excerpt">
-    
-    
-    
-
-    
-      <a href="/2022/09/19/scint-2022.html" class="post-excerpt-image" aria-label="2022 SCINT Conference, Santa Fe, USA">
-        <img src="/images/news/SCINT_2022.png" alt="2022 SCINT Conference, Santa Fe, USA" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
-
-    <div class="post-excerpt-text">
-      <a href="/2022/09/19/scint-2022.html">2022 SCINT Conference, Santa Fe, USA</a>
-
-      <div class="post-info">
-  
-
-  
-  
-
-  
-    <span data-tooltip="Originally published on">
-      <i class="icon fa-regular fa-calendar"></i>
-      <span>September 19, 2022</span>
-    </span>
-  
-
-  
-    <span data-tooltip="Last updated on">
-      <i class="icon fa-solid fa-clock-rotate-left"></i>
-      <span>December 01, 2026</span>
-    </span>
-  
-</div>
-
-
-  
-
-
-  <div class="tags">
-    
-      <a href='/blog?search="tag:%20conference"' class="tag" data-tooltip='Show items with the tag "conference"'>
-        conference
-      </a>
-    
-  </div>
-
-
-
-
-
-      
-      
-      <p data-search="September 19 - September 23, 2022The 2022 Conference on Scintillating Materials amp; their Applications will be held from September 19 to September 23.Conference website">
-        September 19 - September 23, 2022
-
-      </p>
-    </div>
-  </div>
-</div>
-
-<div class="post-excerpt-container">
-  <div class="post-excerpt">
-    
-    
-    
-
-    
-      <a href="/2022/06/26/iworid-2022.html" class="post-excerpt-image" aria-label="2022 iWoRiD Conference, Riva del Garda, Italy">
-        <img src="/images/news/IWORID_2022.png" alt="2022 iWoRiD Conference, Riva del Garda, Italy" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
-
-    <div class="post-excerpt-text">
-      <a href="/2022/06/26/iworid-2022.html">2022 iWoRiD Conference, Riva del Garda, Italy</a>
-
-      <div class="post-info">
-  
-
-  
-  
-
-  
-    <span data-tooltip="Originally published on">
-      <i class="icon fa-regular fa-calendar"></i>
-      <span>June 26, 2022</span>
-    </span>
-  
-
-  
-    <span data-tooltip="Last updated on">
-      <i class="icon fa-solid fa-clock-rotate-left"></i>
-      <span>December 01, 2026</span>
-    </span>
-  
-</div>
-
-
-  
-
-
-  <div class="tags">
-    
-      <a href='/blog?search="tag:%20conference"' class="tag" data-tooltip='Show items with the tag "conference"'>
-        conference
-      </a>
-    
-  </div>
-
-
-
-
-
-      
-      
-      <p data-search="June 26 - June 30, 2022The 2022 Radiation Imaging Detectors International Workshop will be held from June 26 to June 30.Conference website">
-        June 26 - June 30, 2022
-
-      </p>
-    </div>
-  </div>
-</div>
-
-<h3 id="2021">2021</h3>
-
-<div class="post-excerpt-container">
-  <div class="post-excerpt">
-    
-    
-    
-
-    
-      <a href="/2021/10/16/ieee-nss-mic-2021.html" class="post-excerpt-image" aria-label="2021 IEEE NSS MIC Conference, Virtual">
-        <img src="/images/news/ieee_nssmic_2021.png" alt="2021 IEEE NSS MIC Conference, Virtual" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
-
-    <div class="post-excerpt-text">
-      <a href="/2021/10/16/ieee-nss-mic-2021.html">2021 IEEE NSS/MIC Conference, Virtual</a>
-
-      <div class="post-info">
-  
-
-  
-  
-
-  
-    <span data-tooltip="Originally published on">
-      <i class="icon fa-regular fa-calendar"></i>
-      <span>October 16, 2021</span>
-    </span>
-  
-
-  
-    <span data-tooltip="Last updated on">
-      <i class="icon fa-solid fa-clock-rotate-left"></i>
-      <span>December 01, 2026</span>
-    </span>
-  
-</div>
-
-
-  
-
-
-  <div class="tags">
-    
-      <a href='/blog?search="tag:%20conference"' class="tag" data-tooltip='Show items with the tag "conference"'>
-        conference
-      </a>
-    
-  </div>
-
-
-
-
-
-      
-      
-      <p data-search="October 16 - October 23, 2021The 2021 Nuclear Science Symposium and Medical Imaging Conference will be held from October 16 to October 23.Conference website">
-        October 16 - October 23, 2021
-
-      </p>
-    </div>
-  </div>
-</div>
-
-<h3 id="2020">2020</h3>
-
-<div class="post-excerpt-container">
-  <div class="post-excerpt">
-    
-    
-    
-
-    
-      <a href="/2020/10/31/ieee-nss-mic-2020.html" class="post-excerpt-image" aria-label="2020 IEEE NSS MIC Conference, Boston, MA">
-        <img src="/images/news/ieee_nssmic_2020.png" alt="2020 IEEE NSS MIC Conference, Boston, MA" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-      </a>
-    
-
-    <div class="post-excerpt-text">
-      <a href="/2020/10/31/ieee-nss-mic-2020.html">2020 IEEE NSS/MIC Conference, Boston, MA</a>
-
-      <div class="post-info">
-  
-
-  
-  
-
-  
-    <span data-tooltip="Originally published on">
-      <i class="icon fa-regular fa-calendar"></i>
-      <span>October 31, 2020</span>
-    </span>
-  
-
-  
-    <span data-tooltip="Last updated on">
-      <i class="icon fa-solid fa-clock-rotate-left"></i>
-      <span>December 01, 2026</span>
-    </span>
-  
-</div>
-
-
-  
-
-
-  <div class="tags">
-    
-      <a href='/blog?search="tag:%20conference"' class="tag" data-tooltip='Show items with the tag "conference"'>
-        conference
-      </a>
-    
-  </div>
-
-
-
-
-
-      
-      
-      <p data-search="October 31 - November 7, 2020The 2020 Nuclear Science Symposium and Medical Imaging Conference will be held at Boston, MA, from October 31 to November 7.Conference website">
-        October 31 - November 7, 2020
-
-      </p>
-    </div>
-  </div>
+<div class="memorial">
+<img src="/images/photos/chrysanthemum.jpg" alt="" width="700" height="467" loading="lazy">
+<h2>Commemorate</h2>
+<p>It is with profound sadness that we share the tragic new that Dr. Pratiwi Eva, an alumni of this lab, passed on from COVID-19 related complications in Indonesia on 24 August 2021. She was with us from 2014 to 2020 during her MS/Ph.D period, during which showered us with kindness and positiveness. Although we are unable bid her farewell, Eva will be sorely missed. Please pray for her and her family.</p>
+<p class="memorial-quote">"Goodbyes are not forever. Goodbyes are not the end. They simply mean We'll miss you, until we meet again - anonymous."</p>
 </div>
   </section>
 
 
     </main>
-    
+    <footer class="site-footer">
+  <div class="footer-brand">
+    <strong>Molecular Imaging Systems Laboratory</strong>
+    <span>School of Biomedical Engineering, Korea University</span>
+    <span>Hana Science Hall B-261, Korea University, 145, Anam-ro, Seongbuk-gu, Seoul, 02841, Korea</span>
+  </div>
 
-
-<footer class="background" style="--image: url('/images/background.jpg')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
-    </div>
-  -->
-
-  <div>
+  <div class="footer-actions">
     
       
       
@@ -1524,18 +674,12 @@ Please pray for her and her family.</p>
 
 
     
+    <input type="checkbox" class="dark-toggle" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
   </div>
 
-  <div>
-    © 2026
-    Molecular Imaging Systems Laboratory
-      |   Built with
-    <a href="https://github.com/greenelab/lab-website-template">
-      Lab Website Template
-    </a>
+  <div class="footer-legal">
+    ©2016 BY MOLECULAR IMAGING SYSTEM LABORATORY. ALL RIGHTS RESERVED.
   </div>
-
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>

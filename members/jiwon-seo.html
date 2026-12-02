@@ -48,17 +48,17 @@
 <link rel="icon" href="/images/icon.png">
 
 <meta name="title" content="Jiwon Seo">
-<meta name="description" content="School of Biomedical Engineering, Korea University. Ph.D. - Biomedical Engineering, 2026; now Post-DOC, KFE (Korea Institute OF FUSION ENERGY)">
+<meta name="description" content="School of Biomedical Engineering, Korea University. Ph.D. - Biomedical Engineering, 2026">
 
 <meta property="og:title" content="Jiwon Seo">
 <meta property="og:site_title" content="Molecular Imaging Systems Laboratory">
-<meta property="og:description" content="School of Biomedical Engineering, Korea University. Ph.D. - Biomedical Engineering, 2026; now Post-DOC, KFE (Korea Institute OF FUSION ENERGY)">
+<meta property="og:description" content="School of Biomedical Engineering, Korea University. Ph.D. - Biomedical Engineering, 2026">
 <meta property="og:url" content="https://misl-ku.github.io">
 <meta property="og:image" content="/images/share.jpg">
 <meta property="og:locale" content="en_US">
 
 <meta property="twitter:title" content="Jiwon Seo">
-<meta property="twitter:description" content="School of Biomedical Engineering, Korea University. Ph.D. - Biomedical Engineering, 2026; now Post-DOC, KFE (Korea Institute OF FUSION ENERGY)">
+<meta property="twitter:description" content="School of Biomedical Engineering, Korea University. Ph.D. - Biomedical Engineering, 2026">
 <meta property="twitter:url" content="https://misl-ku.github.io">
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:image" content="/images/share.jpg">
@@ -74,7 +74,7 @@
       "@type": "WebSite",
     
     "name": "Jiwon Seo",
-    "description": "School of Biomedical Engineering, Korea University. Ph.D. - Biomedical Engineering, 2026; now Post-DOC, KFE (Korea Institute OF FUSION ENERGY)",
+    "description": "School of Biomedical Engineering, Korea University. Ph.D. - Biomedical Engineering, 2026",
     "headline": "Jiwon Seo",
     "publisher": {
       "@type": "Organization",
@@ -86,11 +86,14 @@
 
 <link rel="alternate" type="application/rss+xml" href="https://misl-ku.github.io/feed.xml">
 
-  <!-- Google Fonts -->
+  <!-- Pretendard (Korean + Latin UI font) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<!-- Google Fonts -->
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&&family=Roboto+Mono:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -286,6 +289,18 @@
     <link href="/_styles/util.css" rel="stylesheet">
   
 
+  
+    <link href="/_styles/zz-pages-home.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/zz-pages-other.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/zz-redesign.css" rel="stylesheet">
+  
+
 
 <!-- include all css in styles folder -->
 
@@ -322,26 +337,19 @@
 
 
 
-
-
-
-<header class="background" style="--image: url('/images/background.jpg')" data-dark="true">
+<header class="site-header">
   <a href="/" class="home">
     
       <span class="logo">
         
-          <img src="/images/logo.png" alt="logo">
+          <img src="/images/logo.png" alt="">
         
       </span>
     
     
-      <span class="title-text" data-tooltip="Home">
-        
-          <span class="title">Molecular Imaging Systems Laboratory</span>
-        
-        
-          <span class="subtitle">School of Biomedical Engineering, Korea University</span>
-        
+      <span class="title-text">
+        <span class="title">Molecular Imaging Systems Laboratory</span>
+        <span class="title-short">MISL</span>
       </span>
     
   </a>
@@ -351,41 +359,29 @@
   <nav>
     
     
-      
-        <a href="/research/" data-tooltip="Research areas">
-          Research
-        </a>
-      
+      <a href="/research/">
+        Research
+      </a>
     
-      
-        <a href="/research/" data-tooltip="Published works">
-          Publications
-        </a>
-      
+      <a href="/publications/">
+        Publications
+      </a>
     
-      
-        <a href="/team/" data-tooltip="About our team">
-          Team
-        </a>
-      
+      <a href="/team/">
+        Team
+      </a>
     
-      
-        <a href="/projects/" data-tooltip="Research projects">
-          Projects
-        </a>
-      
+      <a href="/projects/">
+        Projects
+      </a>
     
-      
-        <a href="/contact/" data-tooltip="Email, address, and location">
-          Contact
-        </a>
-      
+      <a href="/contact/">
+        Contact
+      </a>
     
-      
-        <a href="/blog/" data-tooltip="Lab news">
-          News
-        </a>
-      
+      <a href="/blog/">
+        News
+      </a>
     
   </nav>
 </header>
@@ -406,85 +402,40 @@
   
   
   
+  
 
   <section class="background" data-size="page">
-    <div class="float">
-  
-<div class="portrait-wrapper">
-  <a class="portrait" data-style="" aria-label="Jiwon Seo">
-    
-      <i class="icon fa-solid fa-graduation-cap"></i>
-    
+    <div class="mb">
+<p class="pg-back"><a href="/team/">Team</a></p>
+<div class="mb-grid">
+<div class="mb-photo"><img src="/images/team/jiwon-seo.jpg" alt="Jiwon Seo"></div>
+<div class="mb-main">
+<h1 class="mb-name">Jiwon Seo</h1>
+<p class="mb-pos">Ph.D. - Biomedical Engineering, 2026</p>
 
-    <img src="/images/team/jiwon-seo.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-
-    
-      <span class="portrait-name">
-        Jiwon Seo
-      </span>
-    
-
-    
-      <span class="portrait-description">
-        Ph.D. - Biomedical Engineering, 2026; now Post-DOC, KFE (Korea Institute OF FUSION ENERGY)
-      </span>
-    
-
-    
-  </a>
-</div>
-
-<div>
-  
-</div>
-
-
-</div>
-
-
-<p>Ph.D. - Biomedical Engineering, 2026</p>
-
+<div class="mb-body">
 <h2 id="current-position">Current Position</h2>
 
 <ul>
   <li>Post-DOC, KFE (Korea Institute OF FUSION ENERGY)</li>
 </ul>
 
-
-
-
-
-
-<p class="center">
-  <a href="/research/?search=%22Jiwon%20Seo%22%20">
-    Search for Jiwon Seo's papers on the Research page
-  </a>
-</p>
-
-
-
-<!--
-<p class="center">
-  <a href="/blog/?search=Jiwon%20Seo">
-    See Jiwon Seo's posts on the Blog page
-  </a>
-</p>
--->
+</div>
+</div>
+</div>
+</div>
   </section>
 
 
     </main>
-    
+    <footer class="site-footer">
+  <div class="footer-brand">
+    <strong>Molecular Imaging Systems Laboratory</strong>
+    <span>School of Biomedical Engineering, Korea University</span>
+    <span>Hana Science Hall B-261, Korea University, 145, Anam-ro, Seongbuk-gu, Seoul, 02841, Korea</span>
+  </div>
 
-
-<footer class="background" style="--image: url('/images/background.jpg')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
-    </div>
-  -->
-
-  <div>
+  <div class="footer-actions">
     
       
       
@@ -531,18 +482,12 @@
 
 
     
+    <input type="checkbox" class="dark-toggle" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
   </div>
 
-  <div>
-    © 2026
-    Molecular Imaging Systems Laboratory
-      |   Built with
-    <a href="https://github.com/greenelab/lab-website-template">
-      Lab Website Template
-    </a>
+  <div class="footer-legal">
+    ©2016 BY MOLECULAR IMAGING SYSTEM LABORATORY. ALL RIGHTS RESERVED.
   </div>
-
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>

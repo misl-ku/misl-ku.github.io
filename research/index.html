@@ -86,11 +86,14 @@
 
 <link rel="alternate" type="application/rss+xml" href="https://misl-ku.github.io/feed.xml">
 
-  <!-- Google Fonts -->
+  <!-- Pretendard (Korean + Latin UI font) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<!-- Google Fonts -->
 <!-- automatically get url from fonts used in theme file -->
 
 <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?display=swap&&family=Roboto+Mono:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
@@ -287,6 +290,18 @@
   
 
   
+    <link href="/_styles/zz-pages-home.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/zz-pages-other.css" rel="stylesheet">
+  
+
+  
+    <link href="/_styles/zz-redesign.css" rel="stylesheet">
+  
+
+  
 
   
 
@@ -376,26 +391,19 @@
 
 
 
-
-
-
-<header class="background" style="--image: url('/images/background.jpg')" data-dark="true">
+<header class="site-header">
   <a href="/" class="home">
     
       <span class="logo">
         
-          <img src="/images/logo.png" alt="logo">
+          <img src="/images/logo.png" alt="">
         
       </span>
     
     
-      <span class="title-text" data-tooltip="Home">
-        
-          <span class="title">Molecular Imaging Systems Laboratory</span>
-        
-        
-          <span class="subtitle">School of Biomedical Engineering, Korea University</span>
-        
+      <span class="title-text">
+        <span class="title">Molecular Imaging Systems Laboratory</span>
+        <span class="title-short">MISL</span>
       </span>
     
   </a>
@@ -405,41 +413,29 @@
   <nav>
     
     
-      
-        <a href="/research/" data-tooltip="Research areas">
-          Research
-        </a>
-      
+      <a href="/research/" aria-current="page">
+        Research
+      </a>
     
-      
-        <a href="/research/" data-tooltip="Published works">
-          Publications
-        </a>
-      
+      <a href="/publications/">
+        Publications
+      </a>
     
-      
-        <a href="/team/" data-tooltip="About our team">
-          Team
-        </a>
-      
+      <a href="/team/">
+        Team
+      </a>
     
-      
-        <a href="/projects/" data-tooltip="Research projects">
-          Projects
-        </a>
-      
+      <a href="/projects/">
+        Projects
+      </a>
     
-      
-        <a href="/contact/" data-tooltip="Email, address, and location">
-          Contact
-        </a>
-      
+      <a href="/contact/">
+        Contact
+      </a>
     
-      
-        <a href="/blog/" data-tooltip="Lab news">
-          News
-        </a>
-      
+      <a href="/blog/">
+        News
+      </a>
     
   </nav>
 </header>
@@ -460,14 +456,25 @@
   
   
   
+  
 
   <section class="background" data-size="page">
-    <h1 id="research">
-<i class="icon fa-solid fa-microscope"></i>Research</h1>
+    <div class="page-hero">
+<h1>Research</h1>
+<p class="lede">Our research topics focuses on, but are not limited to, radiation detectors and medical imaging systems with focus on nuclear medicine, x-ray and homeland security applications.</p>
+</div>
 
-<p>Our research topics focuses on, but are not limited to, radiation detectors and medical imaging systems with focus on nuclear medicine, x-ray and homeland security applications.</p>
+<div class="area-index">
+<p class="eyebrow">Ongoing research</p>
+<ol>
+<li><a href="#detectors"><span class="area-index-num">01</span><span>Radiation detector, system design and applications</span></a></li>
+<li><a href="#asic"><span class="area-index-num">02</span><span>Application specific integrated circuit (ASIC) front-end electronics (analog and mixed signal) for radiation detectors</span></a></li>
+<li><a href="#crystals"><span class="area-index-num">03</span><span>Growth and search for new inorganic single crystal scintillators for nuclear medicine and radiation detectors</span></a></li>
+</ol>
+</div>
   </section>
 
+  
   
   
   
@@ -477,151 +484,82 @@
   <background></background>
   <dark></dark>
   <size></size>
+  <bg></bg>
 -->
 
-<h2 id="radiation-detector-system-design-and-applications">Radiation detector, system design and applications</h2>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="figure link">
-    <img src="/images/research/psd1.png" style="
-        width: 300px;
-        max-height: unset;
-      " alt="figure image" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
+<div class="area" id="detectors">
+<p class="area-num">01</p>
+<h2>Radiation detector, system design and applications</h2>
+<div class="topic">
+<h3>High performance (high resolution, timing resolution and depth-of-interaction capable) detector design and prototyping for nuclear medicine</h3>
+<figure class="panel">
+<div class="pair">
+<img src="/images/research/gagg.png" alt="" width="594" height="507" loading="lazy">
+<img src="/images/research/GFAG2.jpg" alt="" width="580" height="491" loading="lazy">
+</div>
+<figcaption>GAGG block detector and GFAG crystal</figcaption>
 </figure>
-
-<ul>
-  <li>High performance (high resolution, timing resolution and depth-of-interaction capable) detector design and prototyping for nuclear medicine</li>
-  <li>Signal processing, Monte Carlo simulation and imaging reconstruction</li>
-  <li>Pulse Shape Discrimination (Neutron, Gamma-ray, Beta particle)</li>
-  <li>High speed x-ray imaging system for electronic component inspection</li>
-</ul>
-
-<h3 id="high-performance-high-resolution-timing-resolution-and-depth-of-interaction-capable-detector-design-and-prototyping-for-nuclear-medicine">High performance (high resolution, timing resolution and depth-of-interaction capable) detector design and prototyping for nuclear medicine</h3>
-
-<div class="cols" style="--cols: 2">
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="figure link">
-    <img src="/images/research/gagg.png" style="
-        width: auto;
-        max-height: unset;
-      " alt="figure image" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
+</div>
+<div class="topic">
+<h3>Signal processing, Monte Carlo simulation and imaging reconstruction</h3>
+<figure class="panel">
+<div class="pair">
+<img src="/images/research/gate_simulation.png" alt="" width="597" height="623" loading="lazy">
+<img src="/images/research/gate_simulation2.png" alt="" width="497" height="570" loading="lazy">
+</div>
+<figcaption>Monte carlo simulation using <a href="http://opengatecollaboration.org/" target="_blank" rel="noopener">GATE</a></figcaption>
 </figure>
-
 </div>
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="figure link">
-    <img src="/images/research/GFAG2.jpg" style="
-        width: auto;
-        max-height: unset;
-      " alt="figure image" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
+<div class="topic">
+<h3>Pulse Shape Discrimination (Neutron, Gamma-ray, Beta particle)</h3>
+<figure class="panel">
+<div class="pair">
+<img src="/images/research/psd1.png" alt="" width="934" height="600" loading="lazy">
+<img src="/images/research/psd2.png" alt="" width="494" height="385" loading="lazy">
+</div>
 </figure>
-
 </div>
-  
+<div class="topic">
+<h3>High speed x-ray imaging system for electronic component inspection</h3>
+<figure class="panel">
+<div class="pair pair-one">
+<img src="/images/research/x-ray.png" alt="" width="1410" height="350" loading="lazy">
 </div>
-
-<p>GAGG block detector and GFAG crystal</p>
-
-<h3 id="signal-processing-monte-carlo-simulation-and-imaging-reconstruction">Signal processing, Monte Carlo simulation and imaging reconstruction</h3>
-
-<div class="cols" style="--cols: 2">
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="figure link">
-    <img src="/images/research/gate_simulation.png" style="
-        width: auto;
-        max-height: unset;
-      " alt="figure image" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
+<figcaption>High speed (&gt;20 fps), high spatial resolution (2.5 micron) x-ray imaging platform for electronic component inspection</figcaption>
 </figure>
-
 </div>
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="figure link">
-    <img src="/images/research/gate_simulation2.png" style="
-        width: auto;
-        max-height: unset;
-      " alt="figure image" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-</figure>
-
 </div>
-  
-</div>
-
-<p>Monte Carlo simulation using <a href="http://opengatecollaboration.org/">GATE</a></p>
-
-<h3 id="pulse-shape-discrimination-neutron-gamma-ray-beta-particle">Pulse Shape Discrimination (Neutron, Gamma-ray, Beta particle)</h3>
-
-<div class="cols" style="--cols: 2">
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="figure link">
-    <img src="/images/research/psd1.png" style="
-        width: auto;
-        max-height: unset;
-      " alt="figure image" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-</figure>
-
-</div>
-  
-    
-    <div>
-<figure class="figure">
-  <a class="figure-image" aria-label="figure link">
-    <img src="/images/research/psd2.png" style="
-        width: auto;
-        max-height: unset;
-      " alt="figure image" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-</figure>
-
-</div>
-  
-</div>
-
-<h3 id="high-speed-x-ray-imaging-system-for-electronic-component-inspection">High speed x-ray imaging system for electronic component inspection</h3>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="High speed 20 fps , high spatial resolution 2.5 micron x-ray imaging platform for electronic component inspection">
-    <img src="/images/research/x-ray.png" style="
-        width: auto;
-        max-height: unset;
-      " alt="High speed 20 fps , high spatial resolution 2.5 micron x-ray imaging platform for electronic component inspection" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-    <figcaption class="figure-caption">
-      High speed (&gt;20 fps), high spatial resolution (2.5 micron) x-ray imaging platform for electronic component inspection
-
-    </figcaption>
-  
-</figure>
   </section>
 
+  
+  
+  
+  
+
+  <section class="background" data-size="1" data-bg="alt">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size>1</size>
+  <bg>alt</bg>
+-->
+
+<div class="area area-split" id="asic">
+<div class="area-text">
+<p class="area-num">02</p>
+<h2>Application specific integrated circuit (ASIC) front-end electronics (analog and mixed signal) for radiation detectors</h2>
+<div class="area-body">
+<p>CMOS front end readout circuits such as preamplifier, shaping amplifier and analog-digital converter for high speed photosensors (avalanche photodiode and silicon photomultiplier) and semiconductor radiation detector (CdTe, CZT, etc).</p>
+<p>Radiation hardened (rad-hard) CMOS circuits employing radiation-hardening-by-design (RHBD) techniques for extreme environment such as critical nuclear power plant failure or space exploration.</p>
+</div>
+</div>
+<div class="area-media">
+<img src="/images/research/circuit-board.jpg" alt="" width="999" height="668" loading="lazy">
+</div>
+</div>
+  </section>
+
+  
   
   
   
@@ -631,26 +569,27 @@
   <background></background>
   <dark></dark>
   <size></size>
+  <bg></bg>
 -->
 
-<h2 id="application-specific-integrated-circuit-asic-front-end-electronics-analog-and-mixed-signal-for-radiation-detectors">Application specific integrated circuit (ASIC) front-end electronics (analog and mixed signal) for radiation detectors</h2>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="figure link">
-    <img src="/images/research/circuit-board.png" style="
-        width: 300px;
-        max-height: unset;
-      " alt="figure image" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
+<div class="area" id="crystals">
+<p class="area-num">03</p>
+<h2>Growth and search for new inorganic single crystal scintillators for nuclear medicine and radiation detectors</h2>
+<div class="area-body">
+<p>Crystal growth by several techniques such as Czochralski method(Cz), Micro-pulling-down(μ-PD) and so on.</p>
+<p>Developed and modified growth process focused on specific characters for initial materials and purity, dimensions, optical homogeneity, crystallographic defects.</p>
+<p>Much interests in developing new scintillation materials which can be used for x-ray, γ-ray detection, medical devices, nuclear physics and so forth.</p>
+</div>
+<figure class="panel">
+<div class="pair">
+<img src="/images/research/czochralski.png" alt="" width="571" height="568" loading="lazy">
+<img src="/images/research/crystal-growth.png" alt="" width="750" height="760" loading="lazy">
+</div>
 </figure>
-
-<ul>
-  <li>CMOS front end readout circuits such as preamplifier, shaping amplifier and analog-digital converter for high speed photosensors (avalanche photodiode and silicon photomultiplier) and semiconductor radiation detector (CdTe, CZT, etc).</li>
-  <li>Radiation hardened (rad-hard) CMOS circuits employing radiation-hardening-by-design (RHBD) techniques for extreme environment such as critical nuclear power plant failure or space exploration.</li>
-</ul>
+</div>
   </section>
 
+  
   
   
   
@@ -660,62 +599,24 @@
   <background></background>
   <dark></dark>
   <size></size>
+  <bg></bg>
 -->
 
-<h2 id="growth-and-search-for-new-inorganic-single-crystal-scintillators-for-nuclear-medicine-and-radiation-detectors">Growth and search for new inorganic single crystal scintillators for nuclear medicine and radiation detectors</h2>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="figure link">
-    <img src="/images/research/czochralski.png" style="
-        width: 300px;
-        max-height: unset;
-      " alt="figure image" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-</figure>
-
-<ul>
-  <li>Crystal growth by several techniques such as Czochralski method(Cz), Micro-pulling-down(μ-PD) and so on.</li>
-  <li>Developed and modified growth process focused on specific characters for initial materials and purity, dimensions, optical homogeneity, crystallographic defects.</li>
-  <li>Much interests in developing new scintillation materials which can be used for x-ray, γ-ray detection, medical devices, nuclear physics and so forth.</li>
+<div class="collab">
+<h2>Collaborations</h2>
+<ul class="collab-list">
+<li><a href="http://mipl.korea.ac.kr/" target="_blank" rel="noopener">MIPL, Korea University</a></li>
+<li><a href="http://mirelab.sogang.ac.kr" target="_blank" rel="noopener">MIRE, Sogang University</a></li>
+<li>RSL, Sejong University</li>
+<li><a href="https://medicine.korea.ac.kr/ko/web/www/-44?p_p_id=ProfessorInfo_WAR_professorInfoportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-1&p_p_col_pos=1&p_p_col_count=2&_ProfessorInfo_WAR_professorInfoportlet_curPage=40&_ProfessorInfo_WAR_professorInfoportlet_action=view_message&_ProfessorInfo_WAR_professorInfoportlet_infoId=04409" target="_blank" rel="noopener">Department of Thoracic Surgery (Korea University Guro Hospital)</a></li>
+<li><a href="http://kubol.korea.ac.kr/" target="_blank" rel="noopener">KUBOL, Korea University</a></li>
+<li><a href="http://profs.provost.nagoya-u.ac.jp/view/html/100006341_en.html" target="_blank" rel="noopener">Yamamoto Lab, Nagoya University</a></li>
+<li><a href="http://yoshikawa-lab.imr.tohoku.ac.jp/index-e.html" target="_blank" rel="noopener">Yoshikawa Lab, Tohoku University</a></li>
+<li><a href="http://radiation.kaist.ac.kr/" target="_blank" rel="noopener">RDMIS, KAIST</a></li>
+<li><a href="http://medicalit.kumoh.ac.kr/main.do" target="_blank" rel="noopener">Kumoh National Institute of Technology</a></li>
+<li><a href="http://www.niche.tohoku.ac.jp/en/" target="_blank" rel="noopener">NICHe, Tohoku University</a></li>
 </ul>
-
-<figure class="figure">
-  <a class="figure-image" aria-label="figure link">
-    <img src="/images/research/crystal-growth.png" style="
-        width: auto;
-        max-height: unset;
-      " alt="figure image" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  
-</figure>
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="page">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size></size>
--->
-
-<h2 id="collaborators">Collaborators</h2>
-
-<ul>
-  <li><a href="http://mipl.korea.ac.kr/">MIPL, Korea University</a></li>
-  <li><a href="http://mirelab.sogang.ac.kr">MIRE, Sogang University</a></li>
-  <li>RSL, Sejong University</li>
-  <li><a href="https://medicine.korea.ac.kr/ko/web/www/-44?p_p_id=ProfessorInfo_WAR_professorInfoportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-1&p_p_col_pos=1&p_p_col_count=2&_ProfessorInfo_WAR_professorInfoportlet_curPage=40&_ProfessorInfo_WAR_professorInfoportlet_action=view_message&_ProfessorInfo_WAR_professorInfoportlet_infoId=04409">Department of Thoracic Surgery (Korea University Guro Hospital)</a></li>
-  <li><a href="http://kubol.korea.ac.kr/">KUBOL, Korea University</a></li>
-  <li><a href="http://profs.provost.nagoya-u.ac.jp/view/html/100006341_en.html">Yamamoto Lab, Nagoya University</a></li>
-  <li><a href="http://yoshikawa-lab.imr.tohoku.ac.jp/index-e.html">Yoshikawa Lab, Tohoku University</a></li>
-  <li><a href="http://radiation.kaist.ac.kr/">RDMIS, KAIST</a></li>
-  <li><a href="http://medicalit.kumoh.ac.kr/main.do">Kumoh National Institute of Technology</a></li>
-  <li><a href="http://www.niche.tohoku.ac.jp/en/">NICHe, Tohoku University</a></li>
-</ul>
+</div>
 
 <!--
 원본 메모 (misl.korea.ac.kr, 2026-12-01 확인):
@@ -725,22 +626,21 @@
   "MIRE, Sogang Univ.", "Sejong University"도 있습니다.
 - research_hist 페이지 원문에서 ASIC의 rad-hard 항목과 섬광결정 성장 제목 앞에 "[NEW]" 표시가 붙어 있었으나 옮기지 않았습니다.
 - 그림 캡션은 원본에 있는 것만 옮겼습니다 (PSD 그림, 결정 성장 그림, 각 분야 대표 그림에는 원본 캡션 없음).
+- research.php의 분야 제목 끝 콜론(:)과 research1.php x-ray 캡션 앞뒤의 "< >" 표시는 옮기지 않았습니다.
+- 01/02/03 번호는 원본에 없는 순서 표시입니다. 섹션 제목 "Ongoing research", "Collaborations"는 원본의 ONGOING RESEARCH, COLLABORATIONS입니다.
 -->
   </section>
 
 
     </main>
-    
+    <footer class="site-footer">
+  <div class="footer-brand">
+    <strong>Molecular Imaging Systems Laboratory</strong>
+    <span>School of Biomedical Engineering, Korea University</span>
+    <span>Hana Science Hall B-261, Korea University, 145, Anam-ro, Seongbuk-gu, Seoul, 02841, Korea</span>
+  </div>
 
-
-<footer class="background" style="--image: url('/images/background.jpg')" data-dark="true" data-size="wide">
-  <!--
-    <div>
-      Extra details like contact info or address
-    </div>
-  -->
-
-  <div>
+  <div class="footer-actions">
     
       
       
@@ -787,18 +687,12 @@
 
 
     
+    <input type="checkbox" class="dark-toggle" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
   </div>
 
-  <div>
-    © 2026
-    Molecular Imaging Systems Laboratory
-      |   Built with
-    <a href="https://github.com/greenelab/lab-website-template">
-      Lab Website Template
-    </a>
+  <div class="footer-legal">
+    ©2016 BY MOLECULAR IMAGING SYSTEM LABORATORY. ALL RIGHTS RESERVED.
   </div>
-
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>
