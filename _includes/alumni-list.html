@@ -1,9 +1,19 @@
 {%- comment -%}
   Alumni as a compact list: name | degree | current position. Newest year first;
   within a year, by `order` (old people.php order).
-  usage: include alumni-list.html
+  usage: include alumni-list.html roles="phd,integrated"
+    roles - optional comma list of roles to show (default: all alumni)
 {%- endcomment -%}
-{%- assign al_list = site.members | data_filter: "group == 'alum'" | sort: "order", "last" -%}
+{%- assign al_all = site.members | data_filter: "group == 'alum'" | sort: "order", "last" -%}
+{%- if include.roles -%}
+{%- assign al_roles = include.roles | split: "," -%}
+{%- assign al_list = "" | split: "," -%}
+{%- for al_m in al_all -%}
+{%- if al_roles contains al_m.role -%}{%- assign al_list = al_list | push: al_m -%}{%- endif -%}
+{%- endfor -%}
+{%- else -%}
+{%- assign al_list = al_all -%}
+{%- endif -%}
 {%- assign al_years = al_list | group_by: "year" | sort: "name" | reverse -%}
 <ul class="tm-alumni">
 {%- for al_y in al_years -%}

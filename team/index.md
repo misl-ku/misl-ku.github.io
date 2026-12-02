@@ -69,11 +69,23 @@ photos:
 
 ## Student
 
-{% include member-grid.html roles="integrated,phd,ms" %}
+### Ph.D. Students
+
+{% include member-grid.html roles="integrated,phd" %}
+
+### M.S. Students
+
+{% include member-grid.html roles="ms" %}
 
 ## Alumni
 
-{% include alumni-list.html %}
+### Ph.D.
+
+{% include alumni-list.html roles="phd,integrated" %}
+
+### M.S.
+
+{% include alumni-list.html roles="ms" %}
 
 ## Group Photos
 
