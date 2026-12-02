@@ -15,6 +15,6 @@
 {%- endunless -%}
 <ul class="pb-rows">
 {%- for pr_c in include.items %}
-<li class="pb-row">{%- if pr_c.link -%}<a class="pb-title" href="{{ pr_c.link }}" target="_blank" rel="noopener">{{ pr_c.title | escape }}</a>{%- else -%}<span class="pb-title">{{ pr_c.title | escape }}</span>{%- endif -%}<span class="pb-authors">{%- for pr_a in pr_c.authors -%}{%- if pr_lab_names contains pr_a -%}<b>{{ pr_a | escape }}</b>{%- else -%}{{ pr_a | escape }}{%- endif -%}{%- unless forloop.last -%}, {% endunless -%}{%- endfor -%}</span>{%- if pr_c.publisher -%}<span class="pb-pub">{{ pr_c.publisher | escape }}</span>{%- endif -%}</li>
+<li class="pb-row">{%- if pr_c.link -%}<a class="pb-title" href="{{ pr_c.link }}" target="_blank" rel="noopener">{{ pr_c.title | escape }}</a>{%- else -%}<span class="pb-title">{{ pr_c.title | escape }}</span>{%- endif -%}{%- if pr_c.authors -%}<span class="pb-authors">{%- for pr_a in pr_c.authors -%}{%- if pr_lab_names contains pr_a -%}<b>{{ pr_a | escape }}</b>{%- else -%}{{ pr_a | escape }}{%- endif -%}{%- unless forloop.last -%}, {% endunless -%}{%- endfor -%}</span>{%- endif -%}{%- if pr_c.publisher -%}<span class="pb-pub">{{ pr_c.publisher | escape }}</span>{%- endif -%}</li>
 {%- endfor %}
 </ul>

@@ -1,19 +1,24 @@
 {%- comment -%}
-  All journal citations grouped by year (newest first), with a row of year jump links.
+  Citations with one tag, grouped by year (newest first), with a row of year jump links.
   `date` values in _data/citations.yaml are strings like '2023-03-07', so the year is slice 0,4.
-  usage: include pub-list.html
+  usage: include pub-list.html tag="journal" anchor="y"
+    tag    - citation tag to show (default "journal")
+    anchor - prefix for the year ids, so two lists on one page don't share ids (default "y")
 {%- endcomment -%}
-{%- assign pl_all = site.data.citations | data_filter: "tags && tags.include?('journal')" -%}
+{%- assign pl_tag = include.tag | default: "journal" -%}
+{%- assign pl_anchor = include.anchor | default: "y" -%}
+{%- assign pl_filter = "tags && tags.include?('" | append: pl_tag | append: "')" -%}
+{%- assign pl_all = site.data.citations | data_filter: pl_filter -%}
 {%- assign pl_years = pl_all | group_by_exp: "c", "c.date | slice: 0, 4" | sort: "name" | reverse -%}
 <div class="pb-jump">
 {%- for pl_y in pl_years %}
-<a href="#y{{ pl_y.name }}">{{ pl_y.name }}</a>
+<a href="#{{ pl_anchor }}{{ pl_y.name }}">{{ pl_y.name }}</a>
 {%- endfor %}
 </div>
 <div class="pb-years">
 {%- for pl_y in pl_years -%}
 {%- assign pl_items = pl_y.items | sort: "date" | reverse %}
-<div class="pb-year" id="y{{ pl_y.name }}">
+<div class="pb-year" id="{{ pl_anchor }}{{ pl_y.name }}">
 <h3 class="pb-year-label">{{ pl_y.name }}</h3>
 {% include pub-rows.html items=pl_items %}
 </div>
